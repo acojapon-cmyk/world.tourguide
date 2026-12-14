@@ -103,12 +103,12 @@ const BUILD_DATE = (() => { const d = new Date(); return `${d.getFullYear()}年$
 
 // ---------- 国ページ ----------
 const countries = new Map(); // slug -> { meta, sections, region, flag }
-for (const r of data.regions) for (const [slug, name, flag] of r.countries) {
+for (const r of data.regions) for (const [slug, name, flag, extra] of r.countries) {
   const file = path.join(ROOT, 'content/countries', `${slug}.md`);
   if (!fs.existsSync(file)) continue;
   const doc = readMd(file); if (!doc) continue;
   if (doc.meta.name && doc.meta.name !== name) errors.push(`${rel(file)}: name「${doc.meta.name}」が一覧の「${name}」と違います。`);
-  countries.set(slug, { ...doc, region: r, flag, name });
+  countries.set(slug, { ...doc, region: r, flag, name, extra: extra === 'extra' });
 }
 for (const f of fs.readdirSync(path.join(ROOT, 'content/countries'))) {
   const slug = f.replace(/\.md$/, '');
@@ -131,7 +131,7 @@ function countryPage(slug, c) {
 <nav class="toc">${toc}</nav>
 ${secs}
 <section class="links">
-<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_blank" rel="noopener">📜 ${esc(c.name)}の歴史（世界史を知ろう）</a>
+${c.extra ? '' : `<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_blank" rel="noopener">📜 ${esc(c.name)}の歴史（世界史を知ろう）</a>`}
 <a class="btn alt" href="${MOFA}" target="_blank" rel="noopener">⚠️ 外務省 海外安全ホームページ</a>
 </section>
 <section class="near"><h2>${c.region.icon} ${esc(c.region.name)}のほかの国</h2><div class="chips">${near}</div></section>`;
@@ -152,7 +152,7 @@ function indexPage() {
   const body = `
 <div class="intro">
 <h1>世界の国々 旅行ガイド</h1>
-<p>「世界史を知ろう」近現代に登場する ${total} の国と地域について、観光スポット・通貨・宗教・ビザ・マナーなど、旅行の前に知っておきたい情報をまとめています。</p>
+<p>「世界史を知ろう」近現代に登場する国々を中心に、${total} の国と地域について、観光スポット・通貨・宗教・ビザ・マナーなど、旅行の前に知っておきたい情報をまとめています。</p>
 </div>
 <div class="search"><input type="search" id="q" placeholder="国名・首都で探す（例：タイ、パリ）" aria-label="国名で探す"></div>
 ${countries.size && countries.size < total ? `<section class="ready"><h2>✅ 公開中の国</h2><div class="chips">${[...countries].map(([s, c]) => `<a href="countries/${s}/">${c.flag} ${esc(c.name)}</a>`).join('')}</div></section>` : ''}
