@@ -1,0 +1,176 @@
+// サイトを組み立てるスクリプト（GitHub が自動で実行します。通常は触る必要はありません）
+// content/countries/ の Markdown ファイルを読み込み、_site/ に HTML を書き出します。
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const OUT = path.join(ROOT, '_site');
+const SITE_NAME = '世界を旅しよう';
+const HISTORY_BASE = 'https://acojapon-cmyk.github.io/world.history/country/';
+const MOFA = 'https://www.anzen.mofa.go.jp/';
+const errors = [];
+
+const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/countries.json'), 'utf8'));
+
+// 基本情報の表に出す項目（この順に並ぶ）
+const FACTS = [
+  ['正式名称', '🏛️'], ['首都', '📍'], ['言語', '🗣️'], ['通貨', '💴'], ['宗教', '🛐'],
+  ['時差', '🕒'], ['飛行時間', '✈️'], ['ビザ', '🛂'], ['電圧・プラグ', '🔌'], ['チップ', '🪙'],
+  ['ベストシーズン', '🌤️'], ['治安の目安', '🛡️'],
+];
+const SECTION_ICON = { '概要': '🌍', '主な観光スポット': '📸', '知っておくべきこと': '💡', 'マナー・タブー': '🙏',
+  '食べ物・名物': '🍽️', '治安・健康': '🩺', 'お金・支払い': '💳', '旅のヒント': '🧳' };
+
+// ---------- 読み込み ----------
+const rel = f => path.relative(ROOT, f);
+function readMd(file) {
+  const raw = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  if (!m) { errors.push(`${rel(file)}: 先頭の「---」で囲まれた部分が見つかりません。`); return null; }
+  const meta = {};
+  for (const line of m[1].split('\n')) {
+    if (!line.trim() || line.trim().startsWith('#')) continue;
+    const i = line.search(/[:：]/);
+    if (i < 0) { errors.push(`${rel(file)}: 「${line}」に「:」がありません。`); continue; }
+    meta[line.slice(0, i).trim()] = line.slice(i + 1).trim();
+  }
+  const sections = []; let cur = null;
+  for (const line of m[2].split('\n')) {
+    const h = line.match(/^##\s+(.+?)\s*$/);
+    if (h) { cur = { heading: h[1], body: '' }; sections.push(cur); continue; }
+    if (cur) cur.body += line + '\n';
+  }
+  return { meta, sections };
+}
+
+// ---------- かんたん Markdown ----------
+const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const inline = s => esc(s)
+  .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+function md(body) {
+  const out = []; let para = []; let list = null;
+  const flush = () => {
+    if (para.length) { out.push(`<p>${inline(para.join(''))}</p>`); para = []; }
+    if (list) { out.push(`<ul>${list.map(li => `<li>${inline(li)}</li>`).join('')}</ul>`); list = null; }
+  };
+  for (const line of body.split('\n')) {
+    const t = line.trim();
+    if (!t) { flush(); continue; }
+    const h3 = t.match(/^###\s+(.+)$/);
+    if (h3) { flush(); out.push(`</div><div class="spot"><h3>${inline(h3[1])}</h3>`); continue; }
+    const li = t.match(/^[-・]\s*(.+)$/);
+    if (li) { if (para.length) flush(); (list ||= []).push(li[1]); continue; }
+    if (list) flush();
+    para.push(t);
+  }
+  flush();
+  let html = out.join('\n');
+  // ### が使われた節は、見出しごとにカードで囲む
+  if (html.includes('<div class="spot">')) html = (`<div class="lead">` + html + `</div>`).replace(/<div class="lead">\s*<\/div>/, '');
+  return html;
+}
+
+// ---------- 共通の枠 ----------
+const ver = f => { let h = 0; for (const x of fs.readFileSync(path.join(ROOT, 'site/assets', f))) h = (h * 31 + x) >>> 0; return h.toString(36); };
+const V = { css: ver('style.css'), js: ver('search.js') };
+function page({ title, base, body, desc }) {
+  return `<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc || '世界各国の観光スポット・通貨・宗教・ビザ・マナーなど、旅行に必要な情報をまとめたガイドです。')}">
+<link rel="stylesheet" href="${base}assets/style.css?v=${V.css}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌏</text></svg>">
+</head>
+<body>
+<header class="site"><a href="${base}"><span class="logo">🌏</span><span><b>${SITE_NAME}</b><small>世界の国々の旅行ガイド</small></span></a></header>
+<main>
+${body}
+</main>
+<footer class="site">
+<p>掲載情報は ${esc(BUILD_DATE)} 時点で確認した目安です。ビザ・治安・入国条件は変わることがあるので、出発前に必ず<a href="${MOFA}" target="_blank" rel="noopener">外務省 海外安全ホームページ</a>や各国大使館の最新情報を確認してください。</p>
+<p>各国の歴史は <a href="https://acojapon-cmyk.github.io/world.history/modern.html" target="_blank" rel="noopener">世界史を知ろう（近現代）</a> もご覧ください。</p>
+</footer>
+<script src="${base}assets/search.js?v=${V.js}"></script>
+</body>
+</html>
+`;
+}
+const BUILD_DATE = (() => { const d = new Date(); return `${d.getFullYear()}年${d.getMonth() + 1}月`; })();
+
+// ---------- 国ページ ----------
+const countries = new Map(); // slug -> { meta, sections, region, flag }
+for (const r of data.regions) for (const [slug, name, flag] of r.countries) {
+  const file = path.join(ROOT, 'content/countries', `${slug}.md`);
+  if (!fs.existsSync(file)) continue;
+  const doc = readMd(file); if (!doc) continue;
+  if (doc.meta.name && doc.meta.name !== name) errors.push(`${rel(file)}: name「${doc.meta.name}」が一覧の「${name}」と違います。`);
+  countries.set(slug, { ...doc, region: r, flag, name });
+}
+for (const f of fs.readdirSync(path.join(ROOT, 'content/countries'))) {
+  const slug = f.replace(/\.md$/, '');
+  if (f.endsWith('.md') && !countries.has(slug)) errors.push(`content/countries/${f}: data/countries.json に「${slug}」がありません。`);
+}
+
+function countryPage(slug, c) {
+  const m = c.meta;
+  const facts = FACTS.filter(([k]) => m[k]).map(([k, ic]) =>
+    `<div class="fact"><dt>${ic} ${esc(k)}</dt><dd>${inline(m[k])}</dd></div>`).join('\n');
+  const toc = c.sections.map((s, i) => `<a href="#s${i}">${SECTION_ICON[s.heading] || '•'} ${esc(s.heading)}</a>`).join('');
+  const secs = c.sections.map((s, i) => `<section id="s${i}" class="sec"><h2>${SECTION_ICON[s.heading] || ''} ${esc(s.heading)}</h2>\n${md(s.body)}</section>`).join('\n');
+  // 同じ地域の国
+  const near = c.region.countries.filter(([s]) => s !== slug).map(([s, n, f]) =>
+    countries.has(s) ? `<a href="../${s}/">${f} ${esc(n)}</a>` : `<span class="soon">${f} ${esc(n)}</span>`).join('');
+  const body = `
+<nav class="crumbs"><a href="../../">トップ</a> › <a href="../../#${c.region.id}">${c.region.icon} ${esc(c.region.name)}</a> › ${esc(c.name)}</nav>
+<div class="hero"><div class="flag">${c.flag}</div><div><h1>${esc(c.name)}</h1><p class="en">${esc(m.name_en || '')}</p></div></div>
+<section class="facts-box"><h2>📋 基本情報</h2><dl class="facts">${facts}</dl></section>
+<nav class="toc">${toc}</nav>
+${secs}
+<section class="links">
+<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_blank" rel="noopener">📜 ${esc(c.name)}の歴史（世界史を知ろう）</a>
+<a class="btn alt" href="${MOFA}" target="_blank" rel="noopener">⚠️ 外務省 海外安全ホームページ</a>
+</section>
+<section class="near"><h2>${c.region.icon} ${esc(c.region.name)}のほかの国</h2><div class="chips">${near}</div></section>`;
+  const summary = (c.sections.find(s => s.heading === '概要')?.body || '').replace(/\s+/g, '').slice(0, 110);
+  return page({ title: `${c.name}の旅行ガイド｜${SITE_NAME}`, base: '../../', body, desc: summary });
+}
+
+// ---------- トップページ ----------
+function indexPage() {
+  const total = data.regions.reduce((a, r) => a + r.countries.length, 0);
+  const regionNav = data.regions.map(r => `<a href="#${r.id}">${r.icon} ${esc(r.name)}</a>`).join('');
+  const regions = data.regions.map(r => {
+    const items = r.countries.map(([s, n, f]) => countries.has(s)
+      ? `<li><a href="countries/${s}/" data-name="${esc(n)} ${esc(countries.get(s).meta.name_en || '')} ${esc(countries.get(s).meta['首都'] || '')}"><span class="f">${f}</span><span class="n">${esc(n)}<small>${esc(countries.get(s).meta['首都'] || '')}</small></span></a></li>`
+      : `<li><span class="card soon" data-name="${esc(n)}"><span class="f">${f}</span><span class="n">${esc(n)}<small>準備中</small></span></span></li>`).join('');
+    return `<section class="region" id="${r.id}"><h2>${r.icon} ${esc(r.name)} <span class="cnt">${r.countries.length}</span></h2><ul class="countries">${items}</ul></section>`;
+  }).join('\n');
+  const body = `
+<div class="intro">
+<h1>世界の国々 旅行ガイド</h1>
+<p>「世界史を知ろう」近現代に登場する ${total} の国と地域について、観光スポット・通貨・宗教・ビザ・マナーなど、旅行の前に知っておきたい情報をまとめています。</p>
+</div>
+<div class="search"><input type="search" id="q" placeholder="国名・首都で探す（例：タイ、パリ）" aria-label="国名で探す"></div>
+${countries.size ? `<section class="ready"><h2>✅ 公開中の国</h2><div class="chips">${[...countries].map(([s, c]) => `<a href="countries/${s}/">${c.flag} ${esc(c.name)}</a>`).join('')}</div></section>` : ''}
+<nav class="regions-nav">${regionNav}</nav>
+${regions}
+<p class="small">公開済み ${countries.size} か国 ／ 全 ${total} か国・地域</p>`;
+  return page({ title: `${SITE_NAME}｜世界の国々の旅行ガイド`, base: '', body });
+}
+
+// ---------- 書き出し ----------
+if (errors.length) { console.error('次の問題を直してください:\n- ' + errors.join('\n- ')); process.exit(1); }
+fs.rmSync(OUT, { recursive: true, force: true });
+fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
+for (const f of fs.readdirSync(path.join(ROOT, 'site/assets'))) fs.copyFileSync(path.join(ROOT, 'site/assets', f), path.join(OUT, 'assets', f));
+fs.writeFileSync(path.join(OUT, 'index.html'), indexPage());
+for (const [slug, c] of countries) {
+  const dir = path.join(OUT, 'countries', slug); fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), countryPage(slug, c));
+}
+fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
+console.log(`完成: ${countries.size} か国のページを書き出しました。`);
