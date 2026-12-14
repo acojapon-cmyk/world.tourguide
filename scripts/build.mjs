@@ -155,10 +155,10 @@ function indexPage() {
 <p>「世界史を知ろう」近現代に登場する ${total} の国と地域について、観光スポット・通貨・宗教・ビザ・マナーなど、旅行の前に知っておきたい情報をまとめています。</p>
 </div>
 <div class="search"><input type="search" id="q" placeholder="国名・首都で探す（例：タイ、パリ）" aria-label="国名で探す"></div>
-${countries.size ? `<section class="ready"><h2>✅ 公開中の国</h2><div class="chips">${[...countries].map(([s, c]) => `<a href="countries/${s}/">${c.flag} ${esc(c.name)}</a>`).join('')}</div></section>` : ''}
+${countries.size && countries.size < total ? `<section class="ready"><h2>✅ 公開中の国</h2><div class="chips">${[...countries].map(([s, c]) => `<a href="countries/${s}/">${c.flag} ${esc(c.name)}</a>`).join('')}</div></section>` : ''}
 <nav class="regions-nav">${regionNav}</nav>
 ${regions}
-<p class="small">公開済み ${countries.size} か国 ／ 全 ${total} か国・地域</p>`;
+${countries.size < total ? `<p class="small">公開済み ${countries.size} か国 ／ 全 ${total} か国・地域</p>` : ''}`;
   return page({ title: `${SITE_NAME}｜世界の国々の旅行ガイド`, base: '', body });
 }
 
