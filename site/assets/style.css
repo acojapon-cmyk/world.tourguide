@@ -49,6 +49,7 @@ dl.facts{display:grid;grid-template-columns:1fr;gap:0;margin:0;background:#fff;b
 .sec ul{padding-left:1.3em}.sec li{margin:.25em 0}
 .spot{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:4px 14px;margin:10px 0}
 .spot h3{font-size:1rem;margin:.5em 0 .2em}
+.spot h3 .en{display:inline-block;font-weight:400;font-size:.8rem;color:#b5651d;margin-left:.2em}
 .spot p{margin:.3em 0 .6em}
 .links{display:flex;flex-direction:column;gap:8px;margin:28px 0 8px}
 .btn{display:block;text-align:center;background:var(--main);color:#fff;text-decoration:none;border-radius:12px;padding:12px;font-weight:700}

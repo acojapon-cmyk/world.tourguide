@@ -59,7 +59,11 @@ function md(body) {
     const t = line.trim();
     if (!t) { flush(); continue; }
     const h3 = t.match(/^###\s+(.+)$/);
-    if (h3) { flush(); out.push(`</div><div class="spot"><h3>${inline(h3[1])}</h3>`); continue; }
+    if (h3) { // 「### 名称｜English name」→ 英語名を小さく併記
+      flush();
+      const [name, en] = h3[1].split(/\s*[｜|]\s*(?=[^｜|]*$)/);
+      out.push(`</div><div class="spot"><h3>${inline(name)}${en ? ` <small class="en">${inline(en)}</small>` : ''}</h3>`); continue;
+    }
     const li = t.match(/^[-・]\s*(.+)$/);
     if (li) { if (para.length) flush(); (list ||= []).push(li[1]); continue; }
     if (list) flush();
