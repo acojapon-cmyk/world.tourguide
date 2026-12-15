@@ -74,3 +74,4 @@ ul.theme-list{list-style:none;padding:0;margin:0;display:grid;grid-template-colu
 .dishes li{padding:5px 0;border-top:1px dashed var(--line);line-height:1.45}
 .dishes li b{display:block;font-size:.95rem}
 .dishes li span{display:block;font-size:.82rem;color:var(--sub)}
+.dishes li b .en{font-style:normal;font-weight:400;font-size:.8rem;color:#b5651d;margin-left:.3em}
