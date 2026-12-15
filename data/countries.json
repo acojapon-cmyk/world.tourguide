@@ -13,7 +13,7 @@
     { "id": "east-asia", "name": "東アジア", "icon": "🐉", "countries": [
       ["china","中国","🇨🇳"],["japan","日本","🇯🇵"],["south-korea","韓国","🇰🇷"],["north-korea","北朝鮮","🇰🇵"],["taiwan","台湾","🇹🇼"]] },
     { "id": "southeast-asia", "name": "東南アジア", "icon": "🌴", "countries": [
-      ["vietnam","ベトナム","🇻🇳"],["thailand","タイ","🇹🇭"],["cambodia","カンボジア","🇰🇭"],["laos","ラオス","🇱🇦"],["myanmar","ミャンマー","🇲🇲"],["malaysia","マレーシア","🇲🇾"],["singapore","シンガポール","🇸🇬"],["indonesia","インドネシア","🇮🇩"],["philippines","フィリピン","🇵🇭"],["brunei","ブルネイ","🇧🇳"],["timor-leste","東ティモール","🇹🇱"]] },
+      ["vietnam","ベトナム","🇻🇳"],["thailand","タイ","🇹🇭"],["cambodia","カンボジア","🇰🇭"],["laos","ラオス","🇱🇦"],["myanmar","ミャンマー","🇲🇲"],["malaysia","マレーシア","🇲🇾"],["singapore","シンガポール","🇸🇬"],["indonesia","インドネシア","🇮🇩"],["philippines","フィリピン","🇵🇭"],["brunei","ブルネイ","🇧🇳"],["timor-leste","東ティモール","🇹🇱"],["hong-kong","香港","🇭🇰","extra"],["macau","マカオ","🇲🇴","extra"]] },
     { "id": "central-eurasia", "name": "中央ユーラシア", "icon": "🐎", "countries": [
       ["mongolia","モンゴル","🇲🇳"],["kazakhstan","カザフスタン","🇰🇿"],["uzbekistan","ウズベキスタン","🇺🇿"],["kyrgyzstan","キルギス","🇰🇬"],["tajikistan","タジキスタン","🇹🇯"],["turkmenistan","トルクメニスタン","🇹🇲"]] },
     { "id": "americas", "name": "南北アメリカ", "icon": "🌽", "countries": [
