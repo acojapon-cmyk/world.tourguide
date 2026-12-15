@@ -581,37 +581,43 @@ lead: 各国・地域の代表的なお祭り・フェスティバルを集め�
 - カンデラリア祭｜Virgen de la Candelaria：【2月】プーノの民族舞踊の大祭（ユネスコ無形文化遺産）
 - 奇跡の主の行列｜Señor de los Milagros：【10月】リマの紫の衣装の大行列
 - コイヨリッティ｜Qoyllur Rit'i：【5〜6月】アンデスの氷河への巡礼
+- フィエスタス・パトリアス（独立記念日）｜Fiestas Patrias：【7月28〜29日】1821年の独立を祝う。リマの軍事パレード、各地で国旗を掲げ、ペーニャ（民族音楽の店）がにぎわう
 
 ## brazil
 - リオのカーニバル｜Rio Carnival：【2〜3月】サンバ・パレードで有名な世界最大級のカーニバル
 - フェスタ・ジュニーナ｜Festa Junina：【6月】農村風の衣装で踊る聖人の祭り
 - パリンチンス祭り｜Parintins Folklore Festival：【6月】アマゾンの島での牛の伝説の祭り
 - サルバドールのカーニバル｜Salvador Carnival：【2〜3月】トラックの上で演奏する「トリオ・エレトリコ」
+- 独立記念日｜Independence Day (Sete de Setembro)：【9月7日】1822年の独立を記念し、ブラジリアなど各地で軍事パレード
 
 ## colombia
 - バランキージャのカーニバル｜Barranquilla Carnival：【2〜3月】南米有数のカーニバル（ユネスコ無形文化遺産）
 - 花祭り（フェリア・デ・ラス・フローレス）｜Feria de las Flores：【8月】メデジンの花の背負い行列
 - 黒と白のカーニバル｜Blacks and Whites' Carnival：【1月】パストの粉を塗り合う祭り
 - カリのサルサ祭り｜Feria de Cali：【12月】サルサの都の大祭
+- 独立記念日｜Independence Day (Grito de Independencia)：【7月20日】1810年の独立宣言を記念する。ボゴタのパレードと国旗の装飾
 
 ## venezuela
 - カーニバル｜Carnival：【2〜3月】エル・カジャオのカーニバル（ユネスコ無形文化遺産）
 - 踊る悪魔（ディアブロス・ダンサンテス）｜Dancing Devils of Corpus Christi：【聖体祭（5〜6月）】赤い悪魔の仮面の踊り
 - ラ・ディビナ・パストーラ｜La Divina Pastora：【1月14日】バルキシメトの大巡礼
+- 独立記念日｜Independence Day：【7月5日】1811年の独立宣言を記念する軍事パレード
 ※ 渡航は情勢を必ず確認
 
 ## paraguay
 - カーニバル｜Encarnación Carnival：【1〜2月】エンカルナシオンの「パラグアイのカーニバルの都」
 - サン・ブラス祭｜San Blas Day：【2月3日】守護聖人の祭り
 - カアクペの聖母祭｜Virgen de Caacupé：【12月8日】国内最大の巡礼
+- 独立記念日｜Independence Day：【5月14〜15日】1811年の独立を祝う。アスンシオンでパレード（5月15日は母の日も兼ねる）
 
 ## argentina
 - ブエノスアイレス・タンゴ祭り｜Tango BA Festival y Mundial：【8月】タンゴの世界大会
 - メンドーサ・ブドウ収穫祭｜Fiesta Nacional de la Vendimia：【3月】ワインの都の収穫祭
 - グアレグアイチュのカーニバル｜Gualeguaychú Carnival：【1〜2月】国内最大のカーニバル
+- 独立記念日｜Independence Day (Día de la Independencia)：【7月9日】1816年にトゥクマンで独立を宣言した日。各地でパレードやロクロ（煮込み）をふるまう
 
 ## chile
-- フィエスタス・パトリアス｜Fiestas Patrias：【9月18〜19日】独立記念日。民族舞踊クエカと屋台
+- フィエスタス・パトリアス（独立記念日）｜Fiestas Patrias：【9月18〜19日】1810年の最初の自治政府樹立を祝う、事実上の独立記念日。民族舞踊クエカと屋台「フォンダ」でにぎわう
 - ラ・ティラナ祭り｜Fiesta de La Tirana：【7月】北部砂漠の村の仮面舞踊の祭り
 - タパティ・ラパ・ヌイ｜Tapati Rapa Nui：【2月】イースター島の伝統文化の祭り
 - ビーニャ・デル・マール国際音楽祭｜Viña del Mar International Song Festival：【2月】中南米最大級の音楽祭
@@ -621,17 +627,20 @@ lead: 各国・地域の代表的なお祭り・フェスティバルを集め�
 - ママ・ネグラ祭り｜Mama Negra：【9月・11月】ラタクンガの仮装行列
 - 果物と花の祭り｜Fiesta de las Frutas y de las Flores：【2月】アンバトのカーニバル
 - 死者の日｜Day of the Dead：【11月2日】紫のトウモロコシの飲み物と人形パン「グアグア・デ・パン」を供える
+- 独立記念日｜Independence Day (Primer Grito de Independencia)：【8月10日】1809年にキトで上がった「独立の最初の叫び」を記念する
 
 ## bolivia
 - オルロのカーニバル｜Carnival of Oruro：【2〜3月】悪魔の踊りディアブラーダで有名（ユネスコ無形文化遺産）
 - アラシタ祭り｜Alasitas：【1月24日】ラパスで願いごとのミニチュアを買う
 - グラン・ポデール｜Gran Poder：【5〜6月】ラパスの民族舞踊の大行列
 - 骸骨の日（ニャティタス）｜Ñatitas：【11月8日】頭蓋骨を花で飾る
+- 独立記念日｜Independence Day：【8月6日】1825年の独立を祝う。ラパスやスクレで市民や学生のパレード
 
 ## uruguay
 - モンテビデオ・カーニバル｜Montevideo Carnival：【1〜3月】世界一長いといわれる約40日間のカーニバル。カンドンベの太鼓
 - ガウチョ祭り（パトリア・ガウチャ）｜Fiesta de la Patria Gaucha：【3月】タクアレンボのガウチョ文化祭
 - セマナ・クリオージャ｜Semana Criolla：【3〜4月】ロデオと屋台
+- 独立記念日｜Independence Day (Declaratoria de la Independencia)：【8月25日】1825年の独立宣言を記念する
 
 ## australia
 - シドニー新年の花火｜Sydney New Year's Eve：【12月31日】オペラハウスとハーバーブリッジの花火
