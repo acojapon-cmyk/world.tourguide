@@ -51,6 +51,10 @@ dl.facts{display:grid;grid-template-columns:1fr;gap:0;margin:0;background:#fff;b
 .spot h3{font-size:1rem;margin:.5em 0 .2em}
 .spot h3 .en{display:inline-block;font-weight:400;font-size:.8rem;color:#b5651d;margin-left:.2em}
 .spot p{margin:.3em 0 .6em}
+.spot p.loc{margin:0 0 .3em;font-size:.82rem;color:var(--sub)}
+.area{margin:26px 0 6px;padding-bottom:4px;border-bottom:2px solid var(--accent)}
+.area h3{font-size:1.1rem;margin:0}
+.area p{margin:.3em 0;font-size:.9rem;color:var(--sub)}
 .links{display:flex;flex-direction:column;gap:8px;margin:28px 0 8px}
 .btn{display:block;text-align:center;background:var(--main);color:#fff;text-decoration:none;border-radius:12px;padding:12px;font-weight:700}
 .btn.alt{background:#fff;color:#b5481c;border:2px solid #e9b49b}

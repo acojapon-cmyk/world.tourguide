@@ -58,6 +58,13 @@ function md(body) {
   for (const line of body.split('\n')) {
     const t = line.trim();
     if (!t) { flush(); continue; }
+    const h4 = t.match(/^####\s+(.+)$/);
+    if (h4) { // 「#### 地域名」→ スポットを地域ごとにまとめる見出し
+      flush();
+      out.push(`</div><div class="area"><h3>📍 ${inline(h4[1])}</h3>`); continue;
+    }
+    const loc = t.match(/^場所[：:]\s*(.+)$/);
+    if (loc) { flush(); out.push(`<p class="loc">📍 ${inline(loc[1])}</p>`); continue; }
     const h3 = t.match(/^###\s+(.+)$/);
     if (h3) { // 「### 名称｜English name」→ 英語名を小さく併記
       flush();
@@ -72,7 +79,7 @@ function md(body) {
   flush();
   let html = out.join('\n');
   // ### が使われた節は、見出しごとにカードで囲む
-  if (html.includes('<div class="spot">')) html = (`<div class="lead">` + html + `</div>`).replace(/<div class="lead">\s*<\/div>/, '');
+  if (html.includes('<div class="spot">') || html.includes('<div class="area">')) html = (`<div class="lead">` + html + `</div>`).replace(/<div class="lead">\s*<\/div>/, '');
   return html;
 }
 
