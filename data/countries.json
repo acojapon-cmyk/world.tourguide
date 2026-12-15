@@ -3,7 +3,7 @@
     { "id": "west-asia", "name": "西アジア", "icon": "🏺", "countries": [
       ["turkey","トルコ","🇹🇷"],["iran","イラン","🇮🇷"],["iraq","イラク","🇮🇶"],["saudi-arabia","サウジアラビア","🇸🇦"],["israel","イスラエル","🇮🇱"],["uae","アラブ首長国連邦","🇦🇪","extra"],["oman","オマーン","🇴🇲","extra"]] },
     { "id": "africa", "name": "アフリカ", "icon": "🐪", "countries": [
-      ["ethiopia","エチオピア","🇪🇹"],["egypt","エジプト","🇪🇬"],["morocco","モロッコ","🇲🇦"],["algeria","アルジェリア","🇩🇿"],["south-africa","南アフリカ","🇿🇦"],["madagascar","マダガスカル","🇲🇬","extra"]] },
+      ["ethiopia","エチオピア","🇪🇹"],["egypt","エジプト","🇪🇬"],["morocco","モロッコ","🇲🇦"],["algeria","アルジェリア","🇩🇿"],["south-africa","南アフリカ","🇿🇦"],["madagascar","マダガスカル","🇲🇬","extra"],["kenya","ケニア","🇰🇪","extra"],["ghana","ガーナ","🇬🇭","extra"],["namibia","ナミビア","🇳🇦","extra"],["botswana","ボツワナ","🇧🇼","extra"]] },
     { "id": "west-europe", "name": "西ヨーロッパ", "icon": "🏰", "countries": [
       ["uk","イギリス","🇬🇧"],["france","フランス","🇫🇷"],["spain","スペイン","🇪🇸"],["gibraltar","ジブラルタル","🇬🇮","extra"],["portugal","ポルトガル","🇵🇹"],["italy","イタリア","🇮🇹"],["malta","マルタ","🇲🇹"],["greece","ギリシャ","🇬🇷"],["germany","ドイツ","🇩🇪"],["switzerland","スイス","🇨🇭"],["austria","オーストリア","🇦🇹"],["belgium","ベルギー","🇧🇪"],["luxembourg","ルクセンブルク","🇱🇺"],["liechtenstein","リヒテンシュタイン","🇱🇮"],["sweden","スウェーデン","🇸🇪"],["norway","ノルウェー","🇳🇴"],["denmark","デンマーク","🇩🇰"],["greenland","グリーンランド","🇬🇱","extra"],["finland","フィンランド","🇫🇮"],["iceland","アイスランド","🇮🇸"]] },
     { "id": "east-europe", "name": "東ヨーロッパ", "icon": "⛪", "countries": [
