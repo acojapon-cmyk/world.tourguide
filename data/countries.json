@@ -1,7 +1,7 @@
 {
   "regions": [
     { "id": "west-asia", "name": "西アジア", "icon": "🏺", "countries": [
-      ["turkey","トルコ","🇹🇷"],["iran","イラン","🇮🇷"],["iraq","イラク","🇮🇶"],["saudi-arabia","サウジアラビア","🇸🇦"],["israel","イスラエル","🇮🇱"]] },
+      ["turkey","トルコ","🇹🇷"],["iran","イラン","🇮🇷"],["iraq","イラク","🇮🇶"],["saudi-arabia","サウジアラビア","🇸🇦"],["israel","イスラエル","🇮🇱"],["uae","アラブ首長国連邦","🇦🇪","extra"],["oman","オマーン","🇴🇲","extra"]] },
     { "id": "africa", "name": "アフリカ", "icon": "🐪", "countries": [
       ["ethiopia","エチオピア","🇪🇹"],["egypt","エジプト","🇪🇬"],["morocco","モロッコ","🇲🇦"],["algeria","アルジェリア","🇩🇿"],["south-africa","南アフリカ","🇿🇦"],["madagascar","マダガスカル","🇲🇬","extra"]] },
     { "id": "west-europe", "name": "西ヨーロッパ", "icon": "🏰", "countries": [
