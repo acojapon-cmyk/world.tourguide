@@ -145,9 +145,10 @@ ${c.extra ? '' : `<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_bla
 }
 
 // ---------- テーマ別ページ ----------
-// content/themes/<slug>.md … 「## 国のスラッグ」の下に「- 料理名｜英語名：説明」を並べる
+// content/themes/<slug>.md … 「## 国のスラッグ」の下に「- 名前｜英語名：説明」（【時期】で始めると時期を強調表示）を並べる
 const THEMES = [ // トップページに並ぶ順
-  { slug: 'food', icon: '🍽️', name: '世界の食事', sub: '各国の代表的な料理・食べ物' },
+  { slug: 'food', icon: '🍽️', name: '世界の食事', sub: '各国の代表的な料理・食べ物', unit: '品', anchor: '食べ物・名物', ph: '料理名・国名で探す（英語でもOK）' },
+  { slug: 'festivals', icon: '🎉', name: '世界のお祭り', sub: '各国の代表的なお祭り・イベント', unit: '件', ph: 'お祭り名・国名で探す（英語でもOK）' },
 ];
 const themes = THEMES.filter(t => fs.existsSync(path.join(ROOT, 'content/themes', `${t.slug}.md`))).map(t => {
   const file = path.join(ROOT, 'content/themes', `${t.slug}.md`);
@@ -160,6 +161,7 @@ const themes = THEMES.filter(t => fs.existsSync(path.join(ROOT, 'content/themes'
       const [name, en = ''] = (i < 0 ? l.slice(2) : l.slice(2, i)).split(/[｜|]/).map(x => x.trim());
       return { name, en, desc: i < 0 ? '' : l.slice(i + 1).trim() };
     });
+    items.notes = s.body.split('\n').map(l => l.trim()).filter(l => l.startsWith('※'));
     bySlug.set(s.heading, items);
   }
   return { ...t, meta: doc?.meta || {}, bySlug };
@@ -171,11 +173,11 @@ function themePage(t) {
     if (!list.length) return '';
     const items = list.map(([s, n, f]) => {
       const c = countries.get(s); const items = t.bySlug.get(s);
-      const sec = c.sections.findIndex(x => x.heading === '食べ物・名物');
-      const href = `../../countries/${s}/${t.slug === 'food' && sec >= 0 ? '#s' + sec : ''}`;
+      const sec = t.anchor ? c.sections.findIndex(x => x.heading === t.anchor) : -1;
+      const href = `../../countries/${s}/${sec >= 0 ? '#s' + sec : ''}`;
       return `<li><div class="dishes" data-name="${esc([n, c.meta.name_en || '', ...items.flatMap(x => [x.name, x.en, x.desc])].join(' '))}">
 <a class="who" href="${href}"><span class="f">${f}</span>${esc(n)}${c.meta.name_en ? ` <small class="en">${esc(c.meta.name_en)}</small>` : ''}</a>
-<ul>${items.map(x => `<li><b>${inline(x.name)}${x.en ? ` <i class="en">${inline(x.en)}</i>` : ''}</b>${x.desc ? `<span>${inline(x.desc)}</span>` : ''}</li>`).join('')}</ul></div></li>`;
+<ul>${items.map(x => `<li><b>${inline(x.name)}${x.en ? ` <i class="en">${inline(x.en)}</i>` : ''}</b>${x.desc ? `<span>${inline(x.desc).replace(/^【(.+?)】/, '<em class="when">$1</em>')}</span>` : ''}</li>`).join('')}</ul>${items.notes.map(n => `<p class="note">${inline(n)}</p>`).join('')}</div></li>`;
     }).join('\n');
     return `<section class="region" id="${r.id}"><h2>${r.icon} ${esc(r.name)} <span class="cnt">${list.length}</span></h2><ul class="theme-list">${items}</ul></section>`;
   }).join('\n');
@@ -183,8 +185,8 @@ function themePage(t) {
   const dishCount = [...t.bySlug.values()].reduce((a, x) => a + x.length, 0);
   const body = `
 <nav class="crumbs"><a href="../../">トップ</a> › テーマ別 › ${esc(t.name)}</nav>
-<div class="intro theme"><h1>${t.icon} ${esc(t.meta.title || t.name)}</h1><p>${inline(t.meta.lead || '')}</p><p class="small-w">${t.bySlug.size} の国と地域 ／ ${dishCount} 品</p></div>
-<div class="search"><input type="search" id="q" placeholder="料理名・国名で探す（英語でもOK）" aria-label="料理名・国名で探す"></div>
+<div class="intro theme"><h1>${t.icon} ${esc(t.meta.title || t.name)}</h1><p>${inline(t.meta.lead || '')}</p><p class="small-w">${t.bySlug.size} の国と地域 ／ ${dishCount} ${t.unit || '件'}</p></div>
+<div class="search"><input type="search" id="q" placeholder="${esc(t.ph)}" aria-label="${esc(t.ph)}"></div>
 <nav class="regions-nav">${nav}</nav>
 ${regions}`;
   return page({ title: `${t.name}｜${SITE_NAME}`, base: '../../', body, desc: `${t.name}：${t.sub}。${t.meta.lead || ''}`.slice(0, 120) });
