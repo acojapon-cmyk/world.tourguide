@@ -170,7 +170,7 @@ function themePage(t) {
       const sec = c.sections.findIndex(x => x.heading === '食べ物・名物');
       const href = `../../countries/${s}/${t.slug === 'food' && sec >= 0 ? '#s' + sec : ''}`;
       return `<li><div class="dishes" data-name="${esc([n, c.meta.name_en || '', ...items.flatMap(x => [x.name, x.en, x.desc])].join(' '))}">
-<a class="who" href="${href}"><span class="f">${f}</span>${esc(n)}</a>
+<a class="who" href="${href}"><span class="f">${f}</span>${esc(n)}${c.meta.name_en ? ` <small class="en">${esc(c.meta.name_en)}</small>` : ''}</a>
 <ul>${items.map(x => `<li><b>${inline(x.name)}${x.en ? ` <i class="en">${inline(x.en)}</i>` : ''}</b>${x.desc ? `<span>${inline(x.desc)}</span>` : ''}</li>`).join('')}</ul></div></li>`;
     }).join('\n');
     return `<section class="region" id="${r.id}"><h2>${r.icon} ${esc(r.name)} <span class="cnt">${list.length}</span></h2><ul class="theme-list">${items}</ul></section>`;
@@ -192,7 +192,7 @@ function indexPage() {
   const regionNav = data.regions.map(r => `<a href="#${r.id}">${r.icon} ${esc(r.name)}</a>`).join('');
   const regions = data.regions.map(r => {
     const items = r.countries.map(([s, n, f]) => countries.has(s)
-      ? `<li><a href="countries/${s}/" data-name="${esc(n)} ${esc(countries.get(s).meta.name_en || '')} ${esc(countries.get(s).meta['首都'] || '')}"><span class="f">${f}</span><span class="n">${esc(n)}<small>${esc(countries.get(s).meta['首都'] || '')}</small></span></a></li>`
+      ? `<li><a href="countries/${s}/" data-name="${esc(n)} ${esc(countries.get(s).meta.name_en || '')} ${esc(countries.get(s).meta['首都'] || '')}"><span class="f">${f}</span><span class="n">${esc(n)}${countries.get(s).meta.name_en ? `<small class="en">${esc(countries.get(s).meta.name_en)}</small>` : ''}<small>${esc(countries.get(s).meta['首都'] || '')}</small></span></a></li>`
       : `<li><span class="card soon" data-name="${esc(n)}"><span class="f">${f}</span><span class="n">${esc(n)}<small>準備中</small></span></span></li>`).join('');
     return `<section class="region" id="${r.id}"><h2>${r.icon} ${esc(r.name)} <span class="cnt">${r.countries.length}</span></h2><ul class="countries">${items}</ul></section>`;
   }).join('\n');
