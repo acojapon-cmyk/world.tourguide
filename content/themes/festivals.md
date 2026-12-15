@@ -419,6 +419,7 @@ lead: 各国・地域の代表的なお祭り・フェスティバルを集め�
 - ハルビン氷祭り｜Harbin Ice and Snow Festival：【12〜2月】巨大な氷の建築物がライトアップされる
 - 端午節（ドラゴンボートレース）｜Dragon Boat Festival：【旧暦5月5日】竜の形のボートのレース
 - 中秋節｜Mid-Autumn Festival：【旧暦8月15日】月見と月餅
+- 抗日戦争勝利記念日｜Victory Day of the War of Resistance：【9月3日】1945年の日中戦争の終結を記念する日。休日ではないが式典が行われ、節目の年（2015年・2025年）には北京で大規模な軍事パレード
 
 ## japan
 - 祇園祭｜Gion Matsuri：【7月】京都の山鉾巡行で知られる日本三大祭の一つ
@@ -433,11 +434,15 @@ lead: 各国・地域の代表的なお祭り・フェスティバルを集め�
 - 晋州南江流灯祭り｜Jinju Namgang Yudeung Festival：【10月】川に灯籠を浮かべる
 - 秋夕（チュソク）｜Chuseok：【旧暦8月15日】韓国のお盆。家族で先祖を祀る
 - 釜山国際映画祭｜Busan International Film Festival：【10月】アジア最大級の映画祭
+- 光復節｜National Liberation Day (Gwangbokjeol)：【8月15日】1945年に日本の統治から解放されたことを祝う祝日。各地で式典が行われ、町に太極旗が掲げられる
+- 三一節｜Independence Movement Day (Samiljeol)：【3月1日】1919年の三・一独立運動を記念する祝日。ソウルのタプコル公園などで式典
 
 ## north-korea
 - アリラン祭（集団体操）｜Mass Games：【不定期】数万人の一糸乱れぬマスゲーム（近年は不定期）
 - 太陽節｜Day of the Sun：【4月15日】金日成の誕生日
 - 平壌マラソン｜Pyongyang Marathon：【4月】外国人も参加できる国際マラソン
+- 祖国解放記念日｜Liberation Day：【8月15日】1945年の日本統治からの解放を記念する祝日
+- 戦勝記念日｜Victory Day：【7月27日】1953年の朝鮮戦争休戦協定の日を「勝利の日」として祝う。節目の年には平壌で軍事パレード
 ※ 日本政府は渡航自粛を要請
 
 ## taiwan
@@ -445,6 +450,7 @@ lead: 各国・地域の代表的なお祭り・フェスティバルを集め�
 - 台湾ランタンフェスティバル｜Taiwan Lantern Festival：【元宵節】年ごとに開催地が変わる巨大ランタンの祭典
 - 大甲媽祖遶境｜Dajia Mazu Pilgrimage：【3〜4月】9日間かけて媽祖神を担いで巡る宗教行事
 - 端午節（ドラゴンボートレース）｜Dragon Boat Festival：【旧暦5月5日】各地でボートレース
+- 光復節｜Retrocession Day：【10月25日】1945年に日本の統治が終わったことを記念する日。2025年に国の祝日として復活した
 
 ## vietnam
 - テト｜Tết (Lunar New Year)：【1〜2月】ベトナムの旧正月。一年で最大の祝日
