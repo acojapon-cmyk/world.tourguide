@@ -140,6 +140,51 @@ ${c.extra ? '' : `<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_bla
   return page({ title: `${c.name}の旅行ガイド｜${SITE_NAME}`, base: '../../', body, desc: summary });
 }
 
+// ---------- テーマ別ページ ----------
+// content/themes/<slug>.md … 「## 国のスラッグ」の下に「- 料理名：説明」を並べる
+const THEMES = [ // トップページに並ぶ順
+  { slug: 'food', icon: '🍽️', name: '世界の食事', sub: '各国の代表的な料理・食べ物' },
+];
+const themes = THEMES.filter(t => fs.existsSync(path.join(ROOT, 'content/themes', `${t.slug}.md`))).map(t => {
+  const file = path.join(ROOT, 'content/themes', `${t.slug}.md`);
+  const doc = readMd(file);
+  const bySlug = new Map();
+  for (const s of doc?.sections || []) {
+    if (!countries.has(s.heading)) { errors.push(`${rel(file)}: 「## ${s.heading}」は国のスラッグではありません。`); continue; }
+    const items = s.body.split('\n').map(l => l.trim()).filter(l => l.startsWith('- ')).map(l => {
+      const i = l.search(/[:：]/);
+      return i < 0 ? { name: l.slice(2).trim(), desc: '' } : { name: l.slice(2, i).trim(), desc: l.slice(i + 1).trim() };
+    });
+    bySlug.set(s.heading, items);
+  }
+  return { ...t, meta: doc?.meta || {}, bySlug };
+});
+
+function themePage(t) {
+  const regions = data.regions.map(r => {
+    const list = r.countries.filter(([s]) => t.bySlug.has(s));
+    if (!list.length) return '';
+    const items = list.map(([s, n, f]) => {
+      const c = countries.get(s); const items = t.bySlug.get(s);
+      const sec = c.sections.findIndex(x => x.heading === '食べ物・名物');
+      const href = `../../countries/${s}/${t.slug === 'food' && sec >= 0 ? '#s' + sec : ''}`;
+      return `<li><div class="dishes" data-name="${esc([n, c.meta.name_en || '', ...items.flatMap(x => [x.name, x.desc])].join(' '))}">
+<a class="who" href="${href}"><span class="f">${f}</span>${esc(n)}</a>
+<ul>${items.map(x => `<li><b>${inline(x.name)}</b>${x.desc ? `<span>${inline(x.desc)}</span>` : ''}</li>`).join('')}</ul></div></li>`;
+    }).join('\n');
+    return `<section class="region" id="${r.id}"><h2>${r.icon} ${esc(r.name)} <span class="cnt">${list.length}</span></h2><ul class="theme-list">${items}</ul></section>`;
+  }).join('\n');
+  const nav = data.regions.filter(r => r.countries.some(([s]) => t.bySlug.has(s))).map(r => `<a href="#${r.id}">${r.icon} ${esc(r.name)}</a>`).join('');
+  const dishCount = [...t.bySlug.values()].reduce((a, x) => a + x.length, 0);
+  const body = `
+<nav class="crumbs"><a href="../../">トップ</a> › テーマ別 › ${esc(t.name)}</nav>
+<div class="intro theme"><h1>${t.icon} ${esc(t.meta.title || t.name)}</h1><p>${inline(t.meta.lead || '')}</p><p class="small-w">${t.bySlug.size} の国と地域 ／ ${dishCount} 品</p></div>
+<div class="search"><input type="search" id="q" placeholder="料理名・国名で探す（例：カレー、餃子）" aria-label="料理名・国名で探す"></div>
+<nav class="regions-nav">${nav}</nav>
+${regions}`;
+  return page({ title: `${t.name}｜${SITE_NAME}`, base: '../../', body, desc: `${t.name}：${t.sub}。${t.meta.lead || ''}`.slice(0, 120) });
+}
+
 // ---------- トップページ ----------
 function indexPage() {
   const total = data.regions.reduce((a, r) => a + r.countries.length, 0);
@@ -157,6 +202,7 @@ function indexPage() {
 </div>
 <div class="search"><input type="search" id="q" placeholder="国名・首都で探す（例：タイ、パリ）" aria-label="国名で探す"></div>
 ${countries.size && countries.size < total ? `<section class="ready"><h2>✅ 公開中の国</h2><div class="chips">${[...countries].map(([s, c]) => `<a href="countries/${s}/">${c.flag} ${esc(c.name)}</a>`).join('')}</div></section>` : ''}
+${themes.length ? `<section class="themes"><h2>🗂️ テーマ別</h2><div class="theme-btns">${themes.map(t => `<a class="theme-btn" href="themes/${t.slug}/"><span class="ic">${t.icon}</span><span><b>${esc(t.name)}</b><small>${esc(t.sub)}</small></span></a>`).join('')}</div></section>` : ''}
 <nav class="regions-nav">${regionNav}</nav>
 ${regions}
 ${countries.size < total ? `<p class="small">公開済み ${countries.size} か国 ／ 全 ${total} か国・地域</p>` : ''}`;
@@ -172,6 +218,10 @@ fs.writeFileSync(path.join(OUT, 'index.html'), indexPage());
 for (const [slug, c] of countries) {
   const dir = path.join(OUT, 'countries', slug); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), countryPage(slug, c));
+}
+for (const t of themes) {
+  const dir = path.join(OUT, 'themes', t.slug); fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), themePage(t));
 }
 fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
 console.log(`完成: ${countries.size} か国のページを書き出しました。`);
