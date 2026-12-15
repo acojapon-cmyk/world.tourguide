@@ -75,3 +75,5 @@ ul.theme-list{list-style:none;padding:0;margin:0;display:grid;grid-template-colu
 .dishes li b{display:block;font-size:.95rem}
 .dishes li span{display:block;font-size:.82rem;color:var(--sub)}
 .dishes li b .en{font-style:normal;font-weight:400;font-size:.8rem;color:#b5651d;margin-left:.3em}
+.dishes .who .en{font-weight:400;font-size:.8rem;color:var(--sub)}
+ul.countries small.en{color:#b5651d}
