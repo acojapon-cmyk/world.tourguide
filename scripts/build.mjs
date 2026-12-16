@@ -20,7 +20,7 @@ const FACTS = [
 ];
 const SECTION_ICON = { '概要': '🌍', '主な観光スポット': '📸', 'ゲル体験': '⛺', '星空体験': '🌌', '知っておくべきこと': '💡', 'マナー・タブー': '🙏',
   '食べ物・名物': '🍽️', '治安・健康': '🩺', 'お金・支払い': '💳', '旅のヒント': '🧳',
-  'ロード・オブ・ザ・リングのロケ地': '💍', 'グルメエリア': '🍜' };
+  'ロード・オブ・ザ・リングのロケ地': '💍', 'グルメエリア': '🍜', 'お祭り': '🎉' };
 
 // ---------- 読み込み ----------
 const rel = f => path.relative(ROOT, f);
@@ -155,7 +155,7 @@ ${c.extra ? '' : `<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_bla
 // content/themes/<slug>.md … 「## 国のスラッグ」の下に「- 名前｜英語名：説明」（【時期】で始めると時期を強調表示）を並べる
 const THEMES = [ // トップページに並ぶ順
   { slug: 'food', icon: '🍽️', name: '世界の食事', sub: '各国の代表的な料理・食べ物', unit: '品', anchor: '食べ物・名物', ph: '料理名・国名で探す（英語でもOK）' },
-  { slug: 'festivals', icon: '🎉', name: '世界のお祭り', sub: '各国の代表的なお祭り・イベント', unit: '件', ph: 'お祭り名・国名で探す（英語でもOK）' },
+  { slug: 'festivals', icon: '🎉', name: '世界のお祭り', sub: '各国の代表的なお祭り・イベント', unit: '件', anchor: 'お祭り', ph: 'お祭り名・国名で探す（英語でもOK）' },
 ];
 const themes = THEMES.filter(t => fs.existsSync(path.join(ROOT, 'content/themes', `${t.slug}.md`))).map(t => {
   const file = path.join(ROOT, 'content/themes', `${t.slug}.md`);
