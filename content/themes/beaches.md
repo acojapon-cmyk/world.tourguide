@@ -198,12 +198,12 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - 澎湖・山水ビーチ｜Shanshui Beach (Penghu)：【4〜9月】台湾海峡の澎湖諸島の白砂の浜。冬は季節風が強い [公式観光サイト](https://www.penghu-nsa.gov.tw/TravelInformationSceneryDetailC001200.aspx?Cond=eb226be1-d129-473b-bf39-d9b2e6ccf0e2&SortType=1&SearchAdvanced=False&Language=1028)
 
 ## vietnam
-- ミーケー・ビーチ｜My Khe Beach：【4〜8月】ダナン市街のすぐそばに長く続く白砂の浜。世界遺産の古都ホイアンにも近い [公式観光サイト](https://danangfantasticity.com/en/discovery/my-khe-beach-one-of-the-ten-most-beautiful-beaches-in-asia)
-- サオ・ビーチ｜Bai Sao：【11〜4月】フーコック島南部の、粉のような白砂と浅い海 [公式観光サイト](https://vietnam.travel/things-to-do/ten-reasons-to-love-phu-quoc/)
+- ミーケー・ビーチ（ダナン）｜My Khe Beach (Da Nang)：【4〜8月】ダナン市街のすぐそばに長く続く白砂の浜。世界遺産の古都ホイアンにも近い [公式観光サイト](https://danangfantasticity.com/en/discovery/my-khe-beach-one-of-the-ten-most-beautiful-beaches-in-asia)
+- サオ・ビーチ（フーコック島）｜Bai Sao (Phu Quoc)：【11〜4月】フーコック島南部の、粉のような白砂と浅い海 [公式観光サイト](https://vietnam.travel/things-to-do/ten-reasons-to-love-phu-quoc/)
 - コンダオ諸島｜Con Dao Islands：【3〜9月】ウミガメが産卵する、静かな国立公園の島々 [公式観光サイト](https://vietnam.travel/things-to-do/your-beach-break-guide-con-dao/)
 - ニャチャン｜Nha Trang：【2〜8月】高層ホテルが並ぶ、国内を代表する海のリゾート都市。沖の島めぐりも人気 [公式観光サイト](https://vietnam.travel/places-to-go/central-vietnam/nha-trang)
-- ケム・ビーチ｜Bai Khem：【11〜4月】フーコック島南部の、白く細かな砂の弓形の浜。高級リゾートが並ぶ [公式観光サイト](https://vietnam.travel/things-to-do/nature-culture-and-adventure-vietnam-top-5-beach-islands/)
-- アンバン・ビーチ｜An Bang Beach：【4〜8月】世界遺産の古都ホイアンから自転車でも行ける、くつろいだ雰囲気の浜 [公式観光サイト](https://vietnam.travel/things-to-do/holistic-wellness-hoi-an-beaches-and-resorts/)
+- ケム・ビーチ（フーコック島）｜Bai Khem (Phu Quoc)：【11〜4月】フーコック島南部の、白く細かな砂の弓形の浜。高級リゾートが並ぶ [公式観光サイト](https://vietnam.travel/things-to-do/nature-culture-and-adventure-vietnam-top-5-beach-islands/)
+- アンバン・ビーチ（ホイアン）｜An Bang Beach (Hoi An)：【4〜8月】世界遺産の古都ホイアンから自転車でも行ける、くつろいだ雰囲気の浜 [公式観光サイト](https://vietnam.travel/things-to-do/holistic-wellness-hoi-an-beaches-and-resorts/)
 - キーコー・ビーチ（クイニョン）｜Ky Co Beach (Quy Nhon)：【3〜8月】中部の港町クイニョン近郊の、岩山に囲まれた青い海と金色の砂浜 [公式観光サイト](https://vietnam.travel/things-to-do/binh-dinh-where-surf-meets-soul/)
 - ムイネー｜Mui Ne：【11〜4月】赤と白の砂丘が近い海辺の町。風が強く、カイトサーフィンの名所 [公式観光サイト](https://vietnam.travel/things-to-do/wind-sand-and-sea-mui-nes-must-do-list/)
 - ブンタウ｜Vung Tau：【11〜4月】ホーチミン市街から日帰りもできる海辺の町。丘の上のキリスト像が目印 [公式観光サイト](https://vietnam.travel/things-to-do/essential-vung-tau-guide/)
