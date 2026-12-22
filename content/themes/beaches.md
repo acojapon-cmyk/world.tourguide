@@ -211,13 +211,14 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 ## thailand
 - ドナルドダック・ベイ｜Donald Duck Bay：【11〜4月】シミラン諸島8番目の島の、巨岩と白砂の湾。国立公園は雨季に閉まる（2026年は5月15日〜10月15日）（🏆10位） [公式観光サイト](https://www.tourismthailand.org/Attraction/mu-ko-similan-national-park)
 - パラダイス・ビーチ（クラダン島）｜Paradise Beach (Koh Kradan)：【11〜4月】トラン県沖の、道路も車もない島の静かな遠浅の浜（🏆23位） [公式観光サイト](https://www.tourismthailand.org/Attraction/ko-kradan)
-- フリーダム・ビーチ｜Freedom Beach：【11〜4月】プーケット島パトン近くの隠れ家。小舟か、森の道を25〜30分歩いて行く（🏆27位）
-- マヤ・ベイ｜Maya Bay：【11〜4月】ピピ・レイ島の、断崖に囲まれた映画『ザ・ビーチ』の舞台。サンゴ保護のため遊泳は禁止で、毎年8〜9月は閉鎖される [公式観光サイト](https://www.thailandtravel.or.jp/ko-phi-phi/)
-- ライレイ・ビーチ｜Railay Beach：【11〜4月】クラビの、石灰岩の絶壁に囲まれ船でしか行けない浜。ロッククライミングの名所 [公式観光サイト](https://www.tourismthailand.org/Attraction/railay-beach)
-- チャウエン・ビーチ｜Chaweng Beach：【1〜8月】サムイ島で最もにぎやかな、約6kmの白砂の浜 [公式観光サイト](https://www.tourismthailand.org/Attraction/ko-samui)
-- パトン・ビーチ｜Patong Beach：【11〜4月】プーケット島で最もにぎやかな浜。店やレストランが多く、夜まで遊べる [公式観光サイト](https://www.tourismthailand.org/Attraction/hat-patong)
-- カロン・ビーチ｜Karon Beach：【11〜4月】プーケット島の、パトンの南に長く延びる広々とした白砂の浜 [公式観光サイト](https://www.thailandtravel.or.jp/karon-beach/)
-- カマラ・ビーチ｜Kamala Beach：【11〜4月】プーケット島の、パトンの北にある落ち着いた浜。家族連れや長期滞在に人気 [公式観光サイト](https://www.tourismthailand.org/Attraction/hat-kamala)
+- フリーダム・ビーチ（プーケット）｜Freedom Beach (Phuket)：【11〜4月】プーケット島パトン近くの隠れ家。小舟か、森の道を25〜30分歩いて行く（🏆27位）
+- マヤ・ベイ（ピピ・レイ島）｜Maya Bay (Ko Phi Phi Le)：【11〜4月】ピピ・レイ島の、断崖に囲まれた映画『ザ・ビーチ』の舞台。サンゴ保護のため遊泳は禁止で、毎年8〜9月は閉鎖される [公式観光サイト](https://www.thailandtravel.or.jp/ko-phi-phi/)
+- ライレイ・ビーチ（クラビ）｜Railay Beach (Krabi)：【11〜4月】クラビの、石灰岩の絶壁に囲まれ船でしか行けない浜。ロッククライミングの名所 [公式観光サイト](https://www.tourismthailand.org/Attraction/railay-beach)
+- アオナン・ビーチ（クラビ）｜Ao Nang Beach (Krabi)：【11〜4月】クラビで最もにぎやかな浜。レストランや店が並び、近くのビーチや沖の島々への船が出る。夕日も美しい [公式観光サイト](https://www.thailandtravel.or.jp/ao-nang-beach/)
+- チャウエン・ビーチ（サムイ島）｜Chaweng Beach (Ko Samui)：【1〜8月】サムイ島で最もにぎやかな、約6kmの白砂の浜 [公式観光サイト](https://www.tourismthailand.org/Attraction/ko-samui)
+- パトン・ビーチ（プーケット）｜Patong Beach (Phuket)：【11〜4月】プーケット島で最もにぎやかな浜。店やレストランが多く、夜まで遊べる [公式観光サイト](https://www.tourismthailand.org/Attraction/hat-patong)
+- カロン・ビーチ（プーケット）｜Karon Beach (Phuket)：【11〜4月】プーケット島の、パトンの南に長く延びる広々とした白砂の浜 [公式観光サイト](https://www.thailandtravel.or.jp/karon-beach/)
+- カマラ・ビーチ（プーケット）｜Kamala Beach (Phuket)：【11〜4月】プーケット島の、パトンの北にある落ち着いた浜。家族連れや長期滞在に人気 [公式観光サイト](https://www.tourismthailand.org/Attraction/hat-kamala)
 - カオラック｜Khao Lak：【11〜4月】プーケットの北、パンガー県に浜が連なる静かなリゾート。シミラン諸島への拠点 [公式観光サイト](https://www.tourismthailand.org/Attraction/khao-lak-coast)
 - スリン諸島｜Surin Islands：【11〜4月】アンダマン海の国立公園。浅いサンゴ礁でのシュノーケリングが人気。雨季は閉まる [公式観光サイト](https://www.tourismthailand.org/Attraction/mu-ko-surin-national-park)
 - ピピ・ドン島｜Ko Phi Phi Don：【11〜4月】背中合わせの2つの湾を細い陸地がつなぐ、ピピ諸島の宿泊拠点 [公式観光サイト](https://www.tourismthailand.org/Attraction/phi-phi-don-island)
