@@ -153,6 +153,7 @@ ${c.extra ? '' : `<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_bla
 
 // ---------- テーマ別ページ ----------
 // content/themes/<slug>.md … 「## 国のスラッグ」の下に「- 名前｜英語名：説明」（【時期】で始めると時期を強調表示）を並べる
+// 行末に「[公式サイト](URL)」を付けると、説明の下に公式リンクとして表示する
 // このサイトに国ページがない国・地域は「## + 国旗 名前｜英語名」と書くと、最後の「そのほかの国・地域」に並ぶ
 const THEMES = [ // トップページに並ぶ順
   { slug: 'food', icon: '🍽️', name: '世界の食事', sub: '各国の代表的な料理・食べ物', unit: '品', anchor: '食べ物・名物', ph: '料理名・国名で探す（英語でもOK）' },
@@ -172,7 +173,9 @@ const themes = THEMES.filter(t => fs.existsSync(path.join(ROOT, 'content/themes'
       const k = l.indexOf('：【'); // 英語名に「:」が入る場合は「：【」で区切る
       const i = k >= 0 ? k : l.search(/[:：]/);
       const [name, en = ''] = (i < 0 ? l.slice(2) : l.slice(2, i)).split(/[｜|]/).map(x => x.trim());
-      return { name, en, desc: i < 0 ? '' : l.slice(i + 1).trim() };
+      const desc = i < 0 ? '' : l.slice(i + 1).trim();
+      const link = desc.match(/\s*\[(公式[^\]]*)\]\((https?:\/\/[^)\s]+)\)$/); // 行末の「[公式サイト](URL)」は独立したリンクにする
+      return { name, en, desc: link ? desc.slice(0, link.index) : desc, link: link && { label: link[1], url: link[2] } };
     });
     items.notes = s.body.split('\n').map(l => l.trim()).filter(l => l.startsWith('※'));
     if (other) others.push({ flag: other[1], name: other[2], en: other[3] || '', items });
@@ -186,7 +189,7 @@ function themeCard({ name, en, flag, items, href }) {
   const who = `<span class="f">${flag}</span>${esc(name)}${en ? ` <small class="en">${esc(en)}</small>` : ''}`;
   return `<li><div class="dishes" data-name="${esc([name, en, ...items.flatMap(x => [x.name, x.en, x.desc])].join(' '))}">
 ${href ? `<a class="who" href="${href}">${who}</a>` : `<span class="who">${who}</span>`}
-<ul>${items.map(x => `<li><b>${inline(x.name)}${x.en ? ` <i class="en">${inline(x.en)}</i>` : ''}</b>${x.desc ? `<span>${inline(x.desc).replace(/^【(.+?)】/, '<em class="when">$1</em>')}</span>` : ''}</li>`).join('')}</ul>${items.notes.map(n => `<p class="note">${inline(n)}</p>`).join('')}</div></li>`;
+<ul>${items.map(x => `<li><b>${inline(x.name)}${x.en ? ` <i class="en">${inline(x.en)}</i>` : ''}</b>${x.desc ? `<span>${inline(x.desc).replace(/^【(.+?)】/, '<em class="when">$1</em>')}</span>` : ''}${x.link ? `<a class="official" href="${esc(x.link.url)}" target="_blank" rel="noopener" aria-label="${esc(`${x.name}の${x.link.label}`)}">🔗 ${esc(x.link.label)}</a>` : ''}</li>`).join('')}</ul>${items.notes.map(n => `<p class="note">${inline(n)}</p>`).join('')}</div></li>`;
 }
 
 function themePage(t) {
