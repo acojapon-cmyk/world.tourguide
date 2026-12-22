@@ -156,6 +156,7 @@ ${c.extra ? '' : `<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_bla
 const THEMES = [ // トップページに並ぶ順
   { slug: 'food', icon: '🍽️', name: '世界の食事', sub: '各国の代表的な料理・食べ物', unit: '品', anchor: '食べ物・名物', ph: '料理名・国名で探す（英語でもOK）' },
   { slug: 'festivals', icon: '🎉', name: '世界のお祭り', sub: '各国の代表的なお祭り・イベント', unit: '件', anchor: 'お祭り', ph: 'お祭り名・国名で探す（英語でもOK）' },
+  { slug: 'heritage', icon: '🏛️', name: '世界遺産', sub: '各国のユネスコ世界遺産を地域別・国別に一覧', unit: '件', anchor: '主な観光スポット', ph: '世界遺産名・国名で探す（英語でもOK）', page: heritagePage },
 ];
 const themes = THEMES.filter(t => fs.existsSync(path.join(ROOT, 'content/themes', `${t.slug}.md`))).map(t => {
   const file = path.join(ROOT, 'content/themes', `${t.slug}.md`);
@@ -164,7 +165,8 @@ const themes = THEMES.filter(t => fs.existsSync(path.join(ROOT, 'content/themes'
   for (const s of doc?.sections || []) {
     if (!countries.has(s.heading)) { errors.push(`${rel(file)}: 「## ${s.heading}」は国のスラッグではありません。`); continue; }
     const items = s.body.split('\n').map(l => l.trim()).filter(l => l.startsWith('- ')).map(l => {
-      const i = l.search(/[:：]/);
+      const k = l.indexOf('：【'); // 英語名に「:」が入る場合は「：【」で区切る
+      const i = k >= 0 ? k : l.search(/[:：]/);
       const [name, en = ''] = (i < 0 ? l.slice(2) : l.slice(2, i)).split(/[｜|]/).map(x => x.trim());
       return { name, en, desc: i < 0 ? '' : l.slice(i + 1).trim() };
     });
@@ -199,6 +201,42 @@ ${regions}`;
   return page({ title: `${t.name}｜${SITE_NAME}`, base: '../../', body, desc: `${t.name}：${t.sub}。${t.meta.lead || ''}`.slice(0, 120) });
 }
 
+// 世界遺産：地域 → 国（タップで開く）→ 遺産カード の順に表示する
+const WH_TYPES = { 文化: 'c', 自然: 'n', 複合: 'm' };
+function heritagePage(t) {
+  const parse = x => {
+    const m = x.desc.match(/^【(文化|自然|複合)・(\d{4})】(.*)$/);
+    if (!m) { errors.push(`content/themes/${t.slug}.md: 「${x.name}」は「：【文化・1990】説明」の形で書いてください。`); return { ...x, type: '文化', year: '' }; }
+    return { ...x, type: m[1], year: m[2], desc: m[3] };
+  };
+  const num = { 文化: 0, 自然: 0, 複合: 0 };
+  const shown = data.regions.map(r => ({ r, list: r.countries.filter(([s]) => t.bySlug.has(s)) })).filter(x => x.list.length);
+  const regions = shown.map(({ r, list }) => {
+    let sum = 0;
+    const items = list.map(([s, n, f]) => {
+      const c = countries.get(s); const raw = t.bySlug.get(s); const items = raw.map(parse);
+      sum += items.length; for (const x of items) num[x.type]++;
+      const sec = c.sections.findIndex(x => x.heading === t.anchor);
+      const cards = items.map(x => `<li data-item="${esc(`${x.name} ${x.en} ${x.desc}`)}"><p class="wh-tag"><span class="wh-${WH_TYPES[x.type]}">${x.type}遺産</span>${x.year}年</p><b>${inline(x.name)}</b><i class="en">${inline(x.en)}</i><span class="d">${inline(x.desc)}</span></li>`).join('');
+      return `<li><details class="wh" id="${s}" data-name="${esc([n, c.meta.name_en || '', ...items.flatMap(x => [x.name, x.en, x.desc])].join(' '))}" data-country="${esc(`${n} ${c.meta.name_en || ''}`)}">
+<summary><span class="f">${f}</span><span class="n">${esc(n)}${c.meta.name_en ? `<small class="en">${esc(c.meta.name_en)}</small>` : ''}</span><span class="num">${items.length}件</span></summary>
+<ul class="wh-list">${cards}</ul>${raw.notes.map(n => `<p class="note">${inline(n)}</p>`).join('')}
+<p class="more"><a href="../../countries/${s}/${sec >= 0 ? '#s' + sec : ''}">${f} ${esc(n)}の旅行ガイドを見る →</a></p></details></li>`;
+    }).join('\n');
+    const none = r.countries.filter(([s]) => countries.has(s) && !t.bySlug.has(s)).map(([, n]) => n);
+    return `<section class="region" id="${r.id}"><h2>${r.icon} ${esc(r.name)} <span class="cnt">${list.length}の国と地域・${sum}件</span></h2><ul class="wh-countries">${items}</ul>${none.length ? `<p class="small">登録なし：${none.map(esc).join('、')}</p>` : ''}</section>`;
+  }).join('\n');
+  const total = num['文化'] + num['自然'] + num['複合'];
+  const body = `
+<nav class="crumbs"><a href="../../">トップ</a> › テーマ別 › ${esc(t.name)}</nav>
+<div class="intro theme"><h1>${t.icon} ${esc(t.meta.title || t.name)}</h1><p>${inline(t.meta.lead || '')}</p><p class="small-w">${t.bySlug.size} の国と地域 ／ のべ ${total} 件（文化遺産 ${num['文化']}・自然遺産 ${num['自然']}・複合遺産 ${num['複合']}）。2026年の新規登録まで反映しています。複数の国で共同登録された遺産は、それぞれの国に載せています。年は、その国での登録年です。</p></div>
+<div class="search"><input type="search" id="q" placeholder="${esc(t.ph)}" aria-label="${esc(t.ph)}"></div>
+<nav class="regions-nav">${shown.map(({ r }) => `<a href="#${r.id}">${r.icon} ${esc(r.name)}</a>`).join('')}</nav>
+<p class="wh-tools"><button type="button" id="wh-open">すべて開く</button><button type="button" id="wh-close">すべて閉じる</button></p>
+${regions}`;
+  return page({ title: `${t.name}｜${SITE_NAME}`, base: '../../', body, desc: `${t.name}：${t.sub}。${t.meta.lead || ''}`.slice(0, 120) });
+}
+
 // ---------- トップページ ----------
 function indexPage() {
   const total = data.regions.reduce((a, r) => a + r.countries.length, 0);
@@ -224,6 +262,7 @@ ${countries.size < total ? `<p class="small">公開済み ${countries.size} か�
 }
 
 // ---------- 書き出し ----------
+const themeHtml = themes.map(t => [t.slug, (t.page || themePage)(t)]);
 if (errors.length) { console.error('次の問題を直してください:\n- ' + errors.join('\n- ')); process.exit(1); }
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
@@ -233,9 +272,9 @@ for (const [slug, c] of countries) {
   const dir = path.join(OUT, 'countries', slug); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), countryPage(slug, c));
 }
-for (const t of themes) {
-  const dir = path.join(OUT, 'themes', t.slug); fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, 'index.html'), themePage(t));
+for (const [slug, html] of themeHtml) {
+  const dir = path.join(OUT, 'themes', slug); fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), html);
 }
 fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
 console.log(`完成: ${countries.size} か国のページを書き出しました。`);
