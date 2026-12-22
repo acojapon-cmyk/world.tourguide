@@ -8,7 +8,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 
 ## turkey
 - カプタシュ・ビーチ｜Kaputaş Beach：【6〜9月】カルカンとカシュの間、断崖の谷間に開いた小さな入り江。道路から長い階段で下りる（🏆29位） [公式観光サイト](https://goturkiye.com/blog/kaputas-beach)
-- オルデニズ｜Ölüdeniz：【5〜10月】波静かな青いラグーンと砂州。背後のババ山から飛ぶパラグライダーでも有名 [公式観光サイト](https://fethiye.goturkiye.com/oludeniz)
+- オルデニズ｜Ölüdeniz：【5〜10月】波静かな青いラグーンと砂州。背後のババ山から飛ぶパラグライダーでも有名 [公式観光サイト](https://goturkiye.com/fethiye/oludeniz)
 - イズトゥズ・ビーチ｜İztuzu Beach：【5〜10月】ダルヤン近くの細長い砂浜。アカウミガメの産卵地として保護されている [公式観光サイト](https://goturkiye.com/fethiye/blog/best-beaches-in-turkiye)
 - パタラ・ビーチ｜Patara Beach：【5〜10月】古代都市の遺跡のそばに、砂丘と長い砂浜が続く。ウミガメの産卵地 [公式観光サイト](https://goturkiye.com/patara)
 
@@ -26,7 +26,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 
 ## morocco
 - エッサウィラ・ビーチ｜Essaouira Beach：【4〜10月】世界遺産の港町に続く広い砂浜。風が強く、カイトサーフィンやウィンドサーフィンの名所 [公式観光サイト](https://www.visitmorocco.com/en/travel/essaouira-mogador)
-- レグジラ・ビーチ｜Legzira Beach：【4〜10月】シディ・イフニ近くの赤い岩のアーチで知られる浜。2つあったアーチの1つは2016年に崩れた
+- レグジラ・ビーチ｜Legzira Beach：【4〜10月】シディ・イフニ近くの赤い岩のアーチで知られる浜。2つあったアーチの1つは2016年に崩れた [公式観光サイト](https://www.visitmorocco.com/en/blog/5-beaches-you-must-absolutely-visit-morocco)
 - アガディール・ビーチ｜Agadir Beach：【4〜10月】大西洋に面した国内有数のリゾート都市の、弓形の広い砂浜 [公式観光サイト](https://www.visitmorocco.com/en/travel/agadir-taghazout)
 
 ## south-africa
@@ -97,7 +97,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 
 ## malta
 - ブルー・ラグーン｜Blue Lagoon：【5〜10月】コミノ島とコミノット島の間の、明るい水色の浅い海。上陸には事前のオンライン予約（無料）が必要 [公式観光サイト](https://www.visitmalta.com/en/attraction/the-blue-lagoon)
-- ラムラ・ベイ｜Ramla Bay：【5〜10月】ゴゾ島の赤みを帯びた砂浜。ニンフのカリプソの伝説が残る洞窟が近い
+- ラムラ・ベイ｜Ramla Bay：【5〜10月】ゴゾ島の赤みを帯びた砂浜。ニンフのカリプソの伝説が残る洞窟が近い [公式観光サイト](https://www.visitmalta.com/en/attraction/ramla-bay-gozo)
 
 ## greece
 - フテリ・ビーチ｜Fteri Beach：【6〜9月】ケファロニア島の、白い崖に囲まれた秘境の浜。船か険しい山道で行く（🏆2位） [公式観光サイト](https://www.discovergreece.com/travel-ideas/best-of/13-best-beaches-kefalonia)
@@ -118,7 +118,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - ハウクランド・ビーチ｜Haukland Beach：【6〜8月】ロフォーテン諸島の、鋭い山々に囲まれた白砂の浜。夏は白夜、冬はオーロラの名所。水は冷たい [公式観光サイト](https://visitlofoten.com/en/topic/beaches-in-lofoten/haukland-beach/)
 
 ## poland
-- ソポト｜Sopot：【6〜8月】バルト海のリゾート。長さ500mを超える木造の桟橋が海へ延びる [公式サイト](https://molo.sopot.pl/molo/?lang=en)
+- ソポト｜Sopot：【6〜8月】バルト海のリゾート。長さ500mを超える木造の桟橋が海へ延びる [公式サイト](https://mosirsopot.pl/obiekt/molo-w-sopocie/?lang=en)
 
 ## bulgaria
 - サニー・ビーチ｜Sunny Beach：【6〜9月】黒海沿岸で国内最大のリゾート。世界遺産の古都ネセバルがすぐ近く
@@ -172,7 +172,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - レパルス・ベイ｜Repulse Bay：【4〜11月】香港島の南側にある、市街からバスで行ける定番の浜 [公式観光サイト](https://www.discoverhongkong.com/eng/place-to-go/travel.guide-repulse-bay-beach.html)
 
 ## macau
-- ハクサ・ビーチ｜Hac Sa Beach：【5〜10月】コロアン島にある黒っぽい砂の浜。近くのポルトガル料理店も人気
+- ハクサ・ビーチ｜Hac Sa Beach：【5〜10月】コロアン島にある黒っぽい砂の浜。近くのポルトガル料理店も人気 [公式観光サイト](https://www.macaotourism.gov.mo/en/shows-and-entertainment/sports-and-recreation)
 
 ## japan
 - 与那覇前浜｜Yonaha Maehama Beach：【4〜10月】沖縄県宮古島の、約7km続くきめ細かな白砂の浜。来間島と大橋を望む [公式観光サイト](https://mice.okinawastory.jp/contents/after-mice/c-287/)
@@ -198,12 +198,12 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - 澎湖・山水ビーチ｜Shanshui Beach (Penghu)：【4〜9月】台湾海峡の澎湖諸島の白砂の浜。冬は季節風が強い [公式観光サイト](https://www.penghu-nsa.gov.tw/TravelInformationSceneryDetailC001200.aspx?Cond=eb226be1-d129-473b-bf39-d9b2e6ccf0e2&SortType=1&SearchAdvanced=False&Language=1028)
 
 ## vietnam
-- ミーケー・ビーチ｜My Khe Beach：【4〜8月】ダナン市街のすぐそばに長く続く白砂の浜。世界遺産の古都ホイアンにも近い [公式観光サイト](https://danangfantasticity.com/en/discovery/my-khe-beach-one-of-the-ten-most-beautiful-beaches-in-asia)
-- サオ・ビーチ｜Bai Sao：【11〜4月】フーコック島南部の、粉のような白砂と浅い海 [公式観光サイト](https://vietnam.travel/things-to-do/ten-reasons-to-love-phu-quoc/)
+- ミーケー・ビーチ（ダナン）｜My Khe Beach (Da Nang)：【4〜8月】ダナン市街のすぐそばに長く続く白砂の浜。世界遺産の古都ホイアンにも近い [公式観光サイト](https://danangfantasticity.com/en/discovery/my-khe-beach-one-of-the-ten-most-beautiful-beaches-in-asia)
+- サオ・ビーチ（フーコック島）｜Bai Sao (Phu Quoc)：【11〜4月】フーコック島南部の、粉のような白砂と浅い海 [公式観光サイト](https://vietnam.travel/things-to-do/ten-reasons-to-love-phu-quoc/)
 - コンダオ諸島｜Con Dao Islands：【3〜9月】ウミガメが産卵する、静かな国立公園の島々 [公式観光サイト](https://vietnam.travel/things-to-do/your-beach-break-guide-con-dao/)
 - ニャチャン｜Nha Trang：【2〜8月】高層ホテルが並ぶ、国内を代表する海のリゾート都市。沖の島めぐりも人気 [公式観光サイト](https://vietnam.travel/places-to-go/central-vietnam/nha-trang)
-- ケム・ビーチ｜Bai Khem：【11〜4月】フーコック島南部の、白く細かな砂の弓形の浜。高級リゾートが並ぶ
-- アンバン・ビーチ｜An Bang Beach：【4〜8月】世界遺産の古都ホイアンから自転車でも行ける、くつろいだ雰囲気の浜 [公式観光サイト](https://vietnam.travel/things-to-do/holistic-wellness-hoi-an-beaches-and-resorts/)
+- ケム・ビーチ（フーコック島）｜Bai Khem (Phu Quoc)：【11〜4月】フーコック島南部の、白く細かな砂の弓形の浜。高級リゾートが並ぶ [公式観光サイト](https://vietnam.travel/things-to-do/nature-culture-and-adventure-vietnam-top-5-beach-islands/)
+- アンバン・ビーチ（ホイアン）｜An Bang Beach (Hoi An)：【4〜8月】世界遺産の古都ホイアンから自転車でも行ける、くつろいだ雰囲気の浜 [公式観光サイト](https://vietnam.travel/things-to-do/holistic-wellness-hoi-an-beaches-and-resorts/)
 - キーコー・ビーチ（クイニョン）｜Ky Co Beach (Quy Nhon)：【3〜8月】中部の港町クイニョン近郊の、岩山に囲まれた青い海と金色の砂浜 [公式観光サイト](https://vietnam.travel/things-to-do/binh-dinh-where-surf-meets-soul/)
 - ムイネー｜Mui Ne：【11〜4月】赤と白の砂丘が近い海辺の町。風が強く、カイトサーフィンの名所 [公式観光サイト](https://vietnam.travel/things-to-do/wind-sand-and-sea-mui-nes-must-do-list/)
 - ブンタウ｜Vung Tau：【11〜4月】ホーチミン市街から日帰りもできる海辺の町。丘の上のキリスト像が目印 [公式観光サイト](https://vietnam.travel/things-to-do/essential-vung-tau-guide/)
@@ -212,11 +212,11 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - ドナルドダック・ベイ｜Donald Duck Bay：【11〜4月】シミラン諸島8番目の島の、巨岩と白砂の湾。国立公園は雨季に閉まる（2026年は5月15日〜10月15日）（🏆10位） [公式観光サイト](https://www.tourismthailand.org/Attraction/mu-ko-similan-national-park)
 - パラダイス・ビーチ（クラダン島）｜Paradise Beach (Koh Kradan)：【11〜4月】トラン県沖の、道路も車もない島の静かな遠浅の浜（🏆23位） [公式観光サイト](https://www.tourismthailand.org/Attraction/ko-kradan)
 - フリーダム・ビーチ｜Freedom Beach：【11〜4月】プーケット島パトン近くの隠れ家。小舟か、森の道を25〜30分歩いて行く（🏆27位）
-- マヤ・ベイ｜Maya Bay：【11〜4月】ピピ・レイ島の、断崖に囲まれた映画『ザ・ビーチ』の舞台。サンゴ保護のため遊泳は禁止で、毎年8〜9月は閉鎖される
+- マヤ・ベイ｜Maya Bay：【11〜4月】ピピ・レイ島の、断崖に囲まれた映画『ザ・ビーチ』の舞台。サンゴ保護のため遊泳は禁止で、毎年8〜9月は閉鎖される [公式観光サイト](https://www.thailandtravel.or.jp/ko-phi-phi/)
 - ライレイ・ビーチ｜Railay Beach：【11〜4月】クラビの、石灰岩の絶壁に囲まれ船でしか行けない浜。ロッククライミングの名所 [公式観光サイト](https://www.tourismthailand.org/Attraction/railay-beach)
 - チャウエン・ビーチ｜Chaweng Beach：【1〜8月】サムイ島で最もにぎやかな、約6kmの白砂の浜 [公式観光サイト](https://www.tourismthailand.org/Attraction/ko-samui)
 - パトン・ビーチ｜Patong Beach：【11〜4月】プーケット島で最もにぎやかな浜。店やレストランが多く、夜まで遊べる [公式観光サイト](https://www.tourismthailand.org/Attraction/hat-patong)
-- カロン・ビーチ｜Karon Beach：【11〜4月】プーケット島の、パトンの南に長く延びる広々とした白砂の浜
+- カロン・ビーチ｜Karon Beach：【11〜4月】プーケット島の、パトンの南に長く延びる広々とした白砂の浜 [公式観光サイト](https://www.thailandtravel.or.jp/karon-beach/)
 - カマラ・ビーチ｜Kamala Beach：【11〜4月】プーケット島の、パトンの北にある落ち着いた浜。家族連れや長期滞在に人気 [公式観光サイト](https://www.tourismthailand.org/Attraction/hat-kamala)
 - カオラック｜Khao Lak：【11〜4月】プーケットの北、パンガー県に浜が連なる静かなリゾート。シミラン諸島への拠点 [公式観光サイト](https://www.tourismthailand.org/Attraction/khao-lak-coast)
 - スリン諸島｜Surin Islands：【11〜4月】アンダマン海の国立公園。浅いサンゴ礁でのシュノーケリングが人気。雨季は閉まる [公式観光サイト](https://www.tourismthailand.org/Attraction/mu-ko-surin-national-park)
@@ -226,7 +226,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - ガイ島｜Ko Ngai：【11〜4月】トラン沖の、サンゴ礁に囲まれた小さな島。静かに過ごしたい人向け [公式観光サイト](https://www.tourismthailand.org/Attraction/ko-ngai)
 - リペ島｜Ko Lipe：【11〜4月】マレーシアとの国境に近い、澄んだ海と白砂の小島 [公式観光サイト](https://www.tourismthailand.org/Attraction/ko-lipe)
 - パンガン島｜Ko Pha-ngan：【1〜8月】満月の夜のパーティーで有名な島。北部や東部には静かな入り江も多い [公式観光サイト](https://www.tourismthailand.org/Attraction/ko-pha-ngan)
-- タオ島｜Ko Tao：【3〜9月】ダイビングのライセンス取得で世界的に人気の小島
+- タオ島｜Ko Tao：【3〜9月】ダイビングのライセンス取得で世界的に人気の小島 [公式観光サイト](https://www.thailandtravel.or.jp/areainfo/tao/)
 - ナンユアン島｜Ko Nang Yuan：【3〜9月】タオ島のすぐ沖、3つの小島を白い砂州が結ぶ絶景 [公式観光サイト](https://www.tourismthailand.org/Attraction/ko-nang-yuan)
 - アーントーン諸島｜Ang Thong Islands：【3〜9月】サムイ島から船で行く、石灰岩の島々が浮かぶ海洋国立公園 [公式観光サイト](https://www.tourismthailand.org/Attraction/muko-ang-thong-marine-national-park)
 - サイケーオ・ビーチ（サメット島）｜Sai Kaeo Beach (Ko Samet)：【11〜4月】バンコクから比較的近い島の、きめ細かな白砂の浜 [公式観光サイト](https://www.tourismthailand.org/Attraction/sai-kaeo-beach)
@@ -257,13 +257,13 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 ## indonesia
 - ピンク・ビーチ｜Pink Beach：【4〜11月】コモド国立公園の、赤いサンゴのかけらで砂が桃色に見える浜。公園には1日の入場者数の上限がある（🏆22位） [公式観光サイト](https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/east-nusa-tenggara/pink-beach)
 - ギリ諸島｜Gili Islands：【5〜10月】ロンボク島沖の、車もバイクも走らない3つの小島。ウミガメと泳げる [公式観光サイト](https://www.indonesia.travel/us/en/travel-ideas/adventure/gili-trawangan)
-- ヌサドゥア｜Nusa Dua：【5〜10月】バリ島南部の、高級リゾートが集まる穏やかな白砂の浜
+- ヌサドゥア｜Nusa Dua：【5〜10月】バリ島南部の、高級リゾートが集まる穏やかな白砂の浜 [公式観光サイト](https://www.indonesia.travel/us/en/travel-ideas/marine/7-pantai-pasir-putih-di-bali-ini-wajib-masuk-daftar-liburan)
 - ケリンキン・ビーチ｜Kelingking Beach：【5〜10月】バリ沖ペニダ島の、恐竜のような形の断崖の絶景。浜への道は急で危険、波も強いため、展望台から眺めるのが無難 [公式観光サイト](https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/kelingking-beach-a-marvelous-wonder-in-the-southwest-of-nusa-penida)
-- クタ・ビーチ｜Kuta Beach：【5〜10月】バリ島の、サーフィンと夕日で知られる定番の浜。空港に近い
+- クタ・ビーチ｜Kuta Beach：【5〜10月】バリ島の、サーフィンと夕日で知られる定番の浜。空港に近い [公式観光サイト](https://www.indonesia.travel/us/en/travel-ideas/marine/pantai-bali)
 - スミニャック｜Seminyak：【5〜10月】バリ島の、しゃれたビーチクラブやレストランが集まる浜 [公式観光サイト](https://www.indonesia.travel/us/en/destination/bali-nusa-tenggara/bali/seminyak-the-truly-best-experiences-on-the-enchanting-island-of-bali)
 - ジンバラン｜Jimbaran：【5〜10月】バリ島の、夕日を見ながら砂浜の食堂で魚介のグリルを味わえる湾 [公式観光サイト](https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/jimbaran)
 - サヌール｜Sanur：【5〜10月】バリ島東岸の、波が穏やかで朝日の美しい浜。レンボンガン島などへの船も出る [公式観光サイト](https://www.indonesia.travel/id/id/destination/bali-nusa-tenggara/bali/pantai-sanur)
-- パダンパダン・ビーチ｜Padang Padang Beach：【5〜10月】バリ島南部ウルワツ地区の、岩の間を抜けて下りる小さな浜。サーフィンの名所
+- パダンパダン・ビーチ｜Padang Padang Beach：【5〜10月】バリ島南部ウルワツ地区の、岩の間を抜けて下りる小さな浜。サーフィンの名所 [公式観光サイト](https://www.indonesia.travel/us/en/travel-ideas/marine/7-pantai-pasir-putih-di-bali-ini-wajib-masuk-daftar-liburan)
 - タンジュン・アアン｜Tanjung Aan：【5〜10月】ロンボク島南部の、丘に囲まれた白砂と青緑の湾 [公式観光サイト](https://www.indonesia.travel/us/en/destination/bali-nusa-tenggara/west-nusa-tenggara/tanjung-aan-beach-a-hidden-gem-waiting-for-you-to-explore)
 - ブリトゥン島｜Belitung Island：【4〜10月】スマトラ島の東にある、白砂と巨大な花こう岩が並ぶ島 [公式観光サイト](https://www.indonesia.travel/gb/en/travel-ideas/marine/top-9-special-places-to-enjoy-your-belitung-island-holiday)
 - デラワン諸島｜Derawan Islands：【4〜10月】ボルネオ島の東の沖、ウミガメやマンタに会える島々 [公式観光サイト](https://www.indonesia.travel/cn/en/destination/kalimantan/east-kalimantan/derawan-archipelago)
@@ -304,7 +304,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - ハナレイ湾｜Hanalei Bay：【5〜9月】カウアイ島北岸の、緑の山に抱かれた三日月形の湾。冬は大波になる [公式観光サイト](https://www.gohawaii.com/islands/kauai/things-to-do/beaches)
 - クリアウォーター・ビーチ｜Clearwater Beach：【3〜5月、10〜11月】フロリダ州のメキシコ湾岸、白い砂と桟橋の夕日で人気 [公式観光サイト](https://www.visitstpeteclearwater.com/things-to-do/beaches)
 - バイア・ホンダ州立公園｜Bahia Honda State Park：【12〜5月】フロリダ・キーズの、古い鉄道橋を望む遠浅の浜 [公式サイト](https://www.floridastateparks.org/BahiaHonda)
-- サンタモニカ・ビーチ｜Santa Monica Beach：【6〜10月】カリフォルニア州ロサンゼルス近郊の、遊園地のある桟橋で有名な広い浜
+- サンタモニカ・ビーチ｜Santa Monica Beach：【6〜10月】カリフォルニア州ロサンゼルス近郊の、遊園地のある桟橋で有名な広い浜 [公式サイト](https://www.santamonica.gov/places/parks/santa-monica-state-beach)
 
 ## canada
 - キャベンディッシュ・ビーチ｜Cavendish Beach：【7〜8月】プリンス・エドワード島の、赤い砂岩の崖と砂丘の浜。『赤毛のアン』の舞台に近い [公式サイト](https://parks.canada.ca/pn-np/pe/pei-ipe/activ/natation-swim/cavendish-main)
@@ -316,8 +316,8 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - プラヤ・デルフィネス｜Playa Delfines：【12〜4月】カンクンのホテル地区南部にある、広々とした公共の浜 [公式観光サイト](https://mexicancaribbean.travel/the-best-beaches-in-cancun-for-an-exclusive-getaway/)
 - トゥルム｜Tulum：【12〜4月】カリブ海の崖に立つマヤ遺跡の下に、白砂の浜が広がる [公式サイト](https://lugares.inah.gob.mx/en/node/4361)
 - イスラ・パシオン｜Isla Pasión：【12〜4月】コスメル島の北に浮かぶ小島。船のツアーで訪れる
-- プラヤ・ノルテ｜Playa Norte：【12〜4月】カンクン沖のイスラ・ムヘーレス島の、浅く穏やかな白砂の浜
-- プラヤ・デル・アモール｜Playa del Amor (Lover's Beach)：【11〜5月】ロス・カボスの、岩のアーチ「エル・アルコ」のそばの浜。船で行く。太平洋側は流れが強く泳げない
+- プラヤ・ノルテ｜Playa Norte：【12〜4月】カンクン沖のイスラ・ムヘーレス島の、浅く穏やかな白砂の浜 [公式観光サイト](https://mexicancaribbean.travel/the-best-beaches-in-isla-mujeres-a-paradise-in-the-caribbean/)
+- プラヤ・デル・アモール｜Playa del Amor (Lover's Beach)：【11〜5月】ロス・カボスの、岩のアーチ「エル・アルコ」のそばの浜。船で行く。太平洋側は流れが強く泳げない [公式観光サイト](https://www.visitloscabos.travel/things-to-do/beaches/lovers-beach/)
 ※ カリブ海側では、春から秋にかけて海藻（サルガッサム）が大量に流れ着くことがあり、2026年は記録的な量でした。
 
 ## peru
@@ -327,14 +327,14 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - バイーア・ド・サンチョ｜Baía do Sancho：【8〜12月】世界遺産フェルナンド・デ・ノローニャ諸島の、岩の割れ目のはしごを下りる湾。国立公園の入場券が必要（🏆33位） [公式サイト](https://www.noronha.pe.gov.br/turismo/praias-e-baias/baia-do-sancho-2/)
 - ポンタル・ド・アタライア｜Pontal do Atalaia：【12〜4月】リオデジャネイロ州アライアル・ド・カボの、長い階段の先に広がる白砂と青い海（🏆44位） [公式観光サイト](https://www.visitbrasil.com/attractions/pontal-do-atalaia-beach.html)
 - コパカバーナとイパネマ｜Copacabana and Ipanema：【12〜4月】リオデジャネイロの、山と街に挟まれた世界的に有名な浜 [公式観光サイト](https://riotur.rio/en/que_fazer/rio-beaches)
-- ジェリコアコアラ｜Jericoacoara：【7〜12月】北東部セアラー州の、砂丘に囲まれた村。ラグーンに張ったハンモックと風のスポーツで人気
-- ポルト・デ・ガリーニャス｜Porto de Galinhas：【9〜3月】ペルナンブーコ州の、干潮時に岩礁の天然プールができる浜。小舟で魚を見に行く
-- レンソイス・マラニャンセス｜Lençóis Maranhenses：【6〜9月】マラニョン州の世界遺産。白い大砂丘の間に、雨季の水がたまった青い湖が無数に現れる
+- ジェリコアコアラ｜Jericoacoara：【7〜12月】北東部セアラー州の、砂丘に囲まれた村。ラグーンに張ったハンモックと風のスポーツで人気 [公式観光サイト](https://marcanordeste.visitbrasil.com/en/)
+- ポルト・デ・ガリーニャス｜Porto de Galinhas：【9〜3月】ペルナンブーコ州の、干潮時に岩礁の天然プールができる浜。小舟で魚を見に行く [公式観光サイト](https://visitbrasil.com/es/location/porto-de-galinhas-es/)
+- レンソイス・マラニャンセス｜Lençóis Maranhenses：【6〜9月】マラニョン州の世界遺産。白い大砂丘の間に、雨季の水がたまった青い湖が無数に現れる [公式観光サイト](https://marcanordeste.visitbrasil.com/en/)
 
 ## colombia
 - カボ・サン・フアン｜Cabo San Juan del Guía：【12〜3月、7〜8月】タイロナ国立公園の、ジャングルを歩いた先にある双子の入り江。公園は毎年2月・6月・10〜11月ごろに休園期間がある（🏆32位） [公式観光サイト](https://colombia.travel/en/santa-marta/cape-san-juan-de-guia)
 - サン・アンドレス島｜San Andrés Island：【1〜5月】「七色の海」と呼ばれるカリブ海の島。沖の小島ジョニー・ケイが人気 [公式観光サイト](https://colombia.travel/en/san-andres-island)
-- プラヤ・ブランカ（バルー）｜Playa Blanca (Barú)：【12〜3月】カルタヘナから日帰りできる、白砂とカリブ海の浜
+- プラヤ・ブランカ（バルー）｜Playa Blanca (Barú)：【12〜3月】カルタヘナから日帰りできる、白砂とカリブ海の浜 [公式観光サイト](https://colombia.travel/en/cartagena-de-indias/visit-beach-baru)
 
 ## venezuela
 - カヨ・デ・アグア｜Cayo de Agua：【12〜4月】ロス・ロケス諸島の、2つの小島を白い砂州が結ぶ無人の浜（🏆11位）
@@ -345,11 +345,11 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 
 ## chile
 - アナケナ・ビーチ｜Anakena Beach：【11〜4月】イースター島の、モアイ像が背を向けて立つ白砂の浜 [公式観光サイト](https://chile.travel/en/attractions/anakena/)
-- バイア・イングレサ｜Bahía Inglesa：【12〜3月】北部アタカマ州の、砂漠のそばにある白砂と青緑の静かな湾
+- バイア・イングレサ｜Bahía Inglesa：【12〜3月】北部アタカマ州の、砂漠のそばにある白砂と青緑の静かな湾 [公式観光サイト](https://chile.travel/en/attractions/beaches-of-bahia-inglesa/)
 
 ## uruguay
-- プンタ・デル・エステ｜Punta del Este：【12〜3月】大西洋側の「ブラバ」と河口側の「マンサ」、表情の違う2つの浜を持つ高級リゾート [公式観光サイト](https://turismo.gub.uy/index.php/en/places-to-go/east-region/cities/punta-del-este)
-- カボ・ポロニオ｜Cabo Polonio：【12〜3月】砂丘を専用の車で越えて行く、灯台とアシカのいる素朴な海辺の村
+- プンタ・デル・エステ｜Punta del Este：【12〜3月】大西洋側の「ブラバ」と河口側の「マンサ」、表情の違う2つの浜を持つ高級リゾート [公式サイト](https://www.maldonado.gub.uy/descubre-maldonado/playas)
+- カボ・ポロニオ｜Cabo Polonio：【12〜3月】砂丘を専用の車で越えて行く、灯台とアシカのいる素朴な海辺の村 [公式観光サイト](https://turismorocha.gub.uy/en/places/cabo-polonio)
 
 ## australia
 - ウォートン・ビーチ｜Wharton Beach：【11〜4月】西オーストラリア州エスペランスから東へ車で約1時間の、真っ白な砂と青い海の浜（🏆3位） [公式観光サイト](https://www.westernaustralia.com/au/attraction/wharton-beach/61ee49365129ddd93e4ea86a)
@@ -358,13 +358,13 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - ホワイトヘブン・ビーチ｜Whitehaven Beach：【6〜10月】クイーンズランド州ウィットサンデー諸島の、約7kmの純白の浜。11〜5月ごろは毒クラゲ対策のスーツを着る [公式サイト](https://parks.qld.gov.au/parks/whitsunday-islands/attractions/whitehaven-beach-day-use-area)
 - ラッキー・ベイ｜Lucky Bay：【11〜4月】西オーストラリア州ケープ・ル・グラン国立公園の、カンガルーが現れることで有名な白い浜 [公式サイト](https://exploreparks.dbca.wa.gov.au/park/cape-le-grand-national-park)
 - ケーブル・ビーチ｜Cable Beach：【5〜10月】西オーストラリア州ブルームの、夕日の中をラクダが歩く約22kmの浜 [公式観光サイト](https://www.westernaustralia.com/au/attraction/cable-beach/56b2669daeeeaaf773cf9303)
-- ボンダイ・ビーチ｜Bondi Beach：【11〜3月】シドニーの、サーフィン文化を象徴する浜 [公式観光サイト](https://www.sydney.com/sg/destinations/sydney/sydney-east/bondi/attractions/bondi-beach)
-- バイロン・ベイ｜Byron Bay：【11〜4月】ニューサウスウェールズ州の、豪州本土の最東端に近いサーフィンと自然派の町
-- ハイアムズ・ビーチ｜Hyams Beach：【11〜4月】シドニーの南、ジャービス湾の、砂の白さで知られる浜
-- サーファーズ・パラダイス｜Surfers Paradise：【9〜5月】クイーンズランド州ゴールドコーストの、高層ビルの前に広がる長い浜
-- 75マイル・ビーチ（ガリ）｜75 Mile Beach (K'gari)：【4〜10月】世界遺産の砂の島ガリ（旧フレーザー島）の、四輪駆動車で走れる長い浜。海での遊泳は危険
-- ザ・ベイスン（ロットネスト島）｜The Basin (Rottnest Island)：【11〜4月】パース沖の、クオッカの暮らす島にある天然プールのような入り江
-- ベイ・オブ・ファイヤーズ｜Bay of Fires：【12〜3月】タスマニア州北東部の、オレンジ色の地衣類に覆われた岩と白砂の海岸
+- ボンダイ・ビーチ｜Bondi Beach：【11〜3月】シドニーの、サーフィン文化を象徴する浜 [公式サイト](https://www.waverley.nsw.gov.au/explore-waverley/our-beaches-and-ocean-pools/our-beaches)
+- バイロン・ベイ｜Byron Bay：【11〜4月】ニューサウスウェールズ州の、豪州本土の最東端に近いサーフィンと自然派の町 [公式観光サイト](https://www.visitnsw.com/destinations/north-coast/byron-bay-area/byron-bay/attractions/main-beach-byron-bay)
+- ハイアムズ・ビーチ｜Hyams Beach：【11〜4月】シドニーの南、ジャービス湾の、砂の白さで知られる浜 [公式観光サイト](https://www.visitnsw.com/articles/best-beaches-south-coast-nsw)
+- サーファーズ・パラダイス｜Surfers Paradise：【9〜5月】クイーンズランド州ゴールドコーストの、高層ビルの前に広がる長い浜 [公式サイト](https://www.goldcoast.qld.gov.au/Things-to-do/Gold-Coast-beaches/Beach-locations/Surfers-Paradise)
+- 75マイル・ビーチ（ガリ）｜75 Mile Beach (K'gari)：【4〜10月】世界遺産の砂の島ガリ（旧フレーザー島）の、四輪駆動車で走れる長い浜。海での遊泳は危険 [公式サイト](https://parks.qld.gov.au/parks/kgari-fraser/visiting-safely/staying-safe)
+- ザ・ベイスン（ロットネスト島）｜The Basin (Rottnest Island)：【11〜4月】パース沖の、クオッカの暮らす島にある天然プールのような入り江 [公式サイト](https://www.rottnestisland.com/see-do/beaches-water-activities/the-basin)
+- ベイ・オブ・ファイヤーズ｜Bay of Fires：【12〜3月】タスマニア州北東部の、オレンジ色の地衣類に覆われた岩と白砂の海岸 [公式サイト](https://parks.tas.gov.au/explore-our-parks/bay-of-fires-conservation-area)
 
 ## new-zealand
 - カセドラル・コーブ｜Cathedral Cove (Mautohe)：【12〜3月】北島コロマンデル半島の、巨大な岩のアーチがある浜。地盤が不安定で、大雨の後などは道が閉まる [公式サイト](https://www.doc.govt.nz/cathedralcove)
@@ -376,7 +376,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 
 ## fiji
 - イースト・ビーチ（ヴォモ島）｜East Beach (Vomo Island)：【5〜10月】1島1リゾートの島にある、サンゴ礁に囲まれた静かな浜（🏆5位） [公式サイト](https://vomofiji.com/the-island/faqs/)
-- ブルー・ラグーン｜Blue Lagoon：【5〜10月】ヤサワ諸島の、映画『青い珊瑚礁』の舞台となった海（🏆36位）
+- ブルー・ラグーン｜Blue Lagoon：【5〜10月】ヤサワ諸島の、映画『青い珊瑚礁』の舞台となった海（🏆36位） [公式観光サイト](https://www.fiji.travel/places-to-go/yasawa-islands/locations/ultimate-guide-to-the-yasawa-islands)
 - ナタドラ・ビーチ｜Natadola Beach：【5〜10月】本島ビチレブ島で随一といわれる白砂の浜 [公式観光サイト](https://www.fiji.travel/places-to-go/coral-coast/places/natadola-beach)
 
 ## samoa
@@ -390,7 +390,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - ポート・オルリー｜Port Olry：【5〜10月】シャンパン・ビーチのすぐ北、漁村の前に広がる白砂と青緑の浅い海 [公式観光サイト](https://www.vanuatu.travel/en/things-to-do/beaches)
 
 ## palau
-- ロング・ビーチ（オメカン島）｜Long Beach (Omekang)：【11〜4月】世界遺産ロックアイランドの、干潮時だけ島々を結ぶ白い砂の道。訪問には許可証が必要
+- ロング・ビーチ（オメカン島）｜Long Beach (Omekang)：【11〜4月】世界遺産ロックアイランドの、干潮時だけ島々を結ぶ白い砂の道。訪問には許可証が必要 [公式観光サイト](https://pristineparadisepalau.com/seven-days-in-palau-travel-itinerary/)
 
 ## new-caledonia
 - ムリ・ビーチ｜Mouli Beach：【9〜12月、4〜5月】「天国にいちばん近い島」ウベア島の、約25km続く真っ白な砂浜 [公式観光サイト](https://www.newcaledonia.travel/destination/the-islands/ouvea-guide/)
@@ -400,7 +400,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 ## french-polynesia
 - PK9ビーチ｜PK 9 Beach：【5〜10月】生物圏保存地域ファカラバ環礁の、ヤシの木と浅い海だけの静かな浜（🏆16位） [公式観光サイト](https://www.tahititourisme.com/natural-heritage/plage-pk-9/)
 - マティラ・ビーチ｜Matira Beach：【5〜10月】ボラボラ島で随一の公共ビーチ。遠浅のラグーンに夕日が沈む [公式観光サイト](https://www.tahititourisme.com/natural-heritage/matira-beach/)
-- ティケハウのピンクの砂浜｜Pink Sand Beaches of Tikehau：【5〜10月】ツアモツ諸島の環礁にある、淡いピンク色の砂の浜
+- ティケハウのピンクの砂浜｜Pink Sand Beaches of Tikehau：【5〜10月】ツアモツ諸島の環礁にある、淡いピンク色の砂の浜 [公式観光サイト](https://www.tahititourisme.com/the-best-pink-sand-beaches-in-the-islands-of-tahiti/)
 - テマエ・ビーチ｜Temae Beach：【5〜10月】モーレア島の、タヒチ島を望む公共の白砂の浜 [公式観光サイト](https://www.tahititourisme.com/top-10-most-beautiful-beaches-in-the-islands-of-tahiti/)
 
 ## guam
@@ -419,14 +419,14 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - グレーネン（スケーエン）｜Grenen (Skagen)：【6〜8月】ユトランド半島の最北端、2つの海の波がぶつかり合う砂の岬。流れが危険なため遊泳は禁止 [公式観光サイト](https://www.visitdenmark.com/denmark/plan-your-trip/grenen-in-skagen-gdk640520)
 
 ## argentina
-- マル・デル・プラタ｜Mar del Plata：【12〜3月】ブエノスアイレスの南約400km、国内を代表する海のリゾート都市。夏は長い砂浜が家族連れでにぎわう
-- カリロ｜Cariló：【12〜3月】ピナマールの隣、松林の中に別荘や小さなホテルが点在する上品な保養地
-- マル・デ・ラス・パンパス｜Mar de las Pampas：【12〜3月】ビジャ・ヘセル近くの、砂丘と森に囲まれた静かな海辺の村
-- モンテ・エルモソ｜Monte Hermoso：【12〜3月】ブエノスアイレス州南部の、南向きの海岸。海から昇る朝日と海に沈む夕日の両方が見られる
-- ラス・グルータス｜Las Grutas：【12〜3月】パタゴニア北部リオ・ネグロ州の、崖の下に洞窟が並ぶ浜。アルゼンチンの海の中では水温が高いことで知られる
-- プンタ・ペルディセス｜Punta Perdices：【12〜3月】ラス・グルータスに近い、貝殻でできた白い浜と青緑の浅い海
-- プエルト・ピラミデス｜Puerto Pirámides：【12〜3月】世界遺産バルデス半島でただ一つの村の浜。6〜12月ごろは沖にミナミセミクジラが来る
-- エル・ドラディージョ｜El Doradillo：【6〜9月】プエルト・マドリン近くの、岸のすぐ近くまで来るクジラを砂浜から眺められる海岸
+- マル・デル・プラタ｜Mar del Plata：【12〜3月】ブエノスアイレスの南約400km、国内を代表する海のリゾート都市。夏は長い砂浜が家族連れでにぎわう [公式観光サイト](https://www.argentina.travel/actividades/mar-del-plata)
+- カリロ｜Cariló：【12〜3月】ピナマールの隣、松林の中に別荘や小さなホテルが点在する上品な保養地 [公式観光サイト](https://www.argentina.travel/en/news/10-seaside-beaches-to-enjoy-summer-in-argentina)
+- マル・デ・ラス・パンパス｜Mar de las Pampas：【12〜3月】ビジャ・ヘセル近くの、砂丘と森に囲まれた静かな海辺の村 [公式観光サイト](https://www.argentina.travel/en/news/10-seaside-beaches-to-enjoy-summer-in-argentina)
+- モンテ・エルモソ｜Monte Hermoso：【12〜3月】ブエノスアイレス州南部の、南向きの海岸。海から昇る朝日と海に沈む夕日の両方が見られる [公式観光サイト](https://www.argentina.travel/en/news/10-seaside-beaches-to-enjoy-summer-in-argentina)
+- ラス・グルータス｜Las Grutas：【12〜3月】パタゴニア北部リオ・ネグロ州の、崖の下に洞窟が並ぶ浜。アルゼンチンの海の中では水温が高いことで知られる [公式観光サイト](https://www.argentina.travel/en/news/10-seaside-beaches-to-enjoy-summer-in-argentina)
+- プンタ・ペルディセス｜Punta Perdices：【12〜3月】ラス・グルータスから約65km、貝殻に覆われた白い浜と青緑の浅い海 [公式観光サイト](https://argentina.travel/en/news/eight-patagonian-beaches-to-discover-this-summer)
+- プエルト・ピラミデス｜Puerto Pirámides：【12〜3月】世界遺産バルデス半島でただ一つの村の浜。6〜12月ごろは沖にミナミセミクジラが来る [公式観光サイト](https://www.argentina.travel/en/news/southern-right-whale-in-argentina-when-and-where-to-see-them-in-their-natural-habitat)
+- エル・ドラディージョ｜El Doradillo：【6〜9月】プエルト・マドリン近くの、岸のすぐ近くまで来るクジラを砂浜から眺められる海岸 [公式観光サイト](https://www.argentina.travel/en/news/southern-right-whale-in-argentina-when-and-where-to-see-them-in-their-natural-habitat)
 
 ## + 🇹🇿 タンザニア（ザンジバル）｜Tanzania (Zanzibar)
 - パジェ・ビーチ｜Paje Beach：【6〜10月、12〜2月】ザンジバル島東岸の、潮が引くと遠くまで浅瀬が続く浜。カイトサーフィンが盛ん（🏆47位）
@@ -434,13 +434,13 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 ※ ザンジバルに入る外国人は、指定の旅行保険（大人44ドル）への加入が義務です。
 
 ## + 🇸🇨 セーシェル｜Seychelles
-- アンス・スース・ダルジャン｜Anse Source d'Argent：【4〜10月】ラ・ディーグ島の、丸みを帯びた花こう岩の巨岩と遠浅の海（🏆24位）
+- アンス・スース・ダルジャン｜Anse Source d'Argent：【4〜10月】ラ・ディーグ島の、丸みを帯びた花こう岩の巨岩と遠浅の海（🏆24位） [公式観光サイト](https://www.seychelles.com/listingdetails/5fc5e2a47d35d21730f781d3)
 - アンス・ラジオ｜Anse Lazio：【4〜10月】プララン島の、緑の丘と巨岩に囲まれた白砂の浜 [公式観光サイト](https://www.seychelles.com/listingdetails/60de95f2d0b8fb49b720b7ab)
-- グランド・アンス（ラ・ディーグ島）｜Grand Anse (La Digue)：【4〜10月】島の南東側の、巨岩に挟まれた広く豪快な白砂の浜。流れが強く、泳ぐのは危険
+- グランド・アンス（ラ・ディーグ島）｜Grand Anse (La Digue)：【4〜10月】島の南東側の、巨岩に挟まれた広く豪快な白砂の浜。流れが強く、泳ぐのは危険 [公式観光サイト](https://www.seychelles.com/listingdetails/5fc5e2a47d35d21730f781d3)
 
 ## + 🇲🇺 モーリシャス｜Mauritius
 - ル・モーン・ビーチ｜Le Morne Beach：【5〜12月】世界遺産の岩山ル・モーンのふもとの浜。沖に見える「海の中の滝」のような地形は空から眺められる（🏆40位） [公式観光サイト](https://mauritiusnow.com/blog/things-to-do/le-morne-beach/)
-- トゥルー・オ・ビッシュ｜Trou aux Biches：【5〜12月】北西岸の、サンゴ礁に守られた浅く穏やかな白砂の浜
+- トゥルー・オ・ビッシュ｜Trou aux Biches：【5〜12月】北西岸の、サンゴ礁に守られた浅く穏やかな白砂の浜 [公式観光サイト](https://mauritiusnow.com/blog/things-to-do/trou-aux-biches-beach/)
 
 ## + 🇦🇮 アンギラ｜Anguilla
 - ショール・ベイ・イースト｜Shoal Bay East：【12〜4月】カリブ海の小さな英領の島にある、白い粉砂の浜（🏆6位） [公式観光サイト](https://ivisitanguilla.com/explore-our-island/)
@@ -478,11 +478,11 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 
 ## + 🇧🇸 バハマ｜Bahamas
 - ピンク・サンズ・ビーチ｜Pink Sands Beach：【12〜4月】ハーバー島の、淡いピンク色の砂が約5km続く浜 [公式観光サイト](https://www.bahamas.com/islands/eleuthera-harbour-island/pink-sands-beach)
-- エグズーマ諸島｜The Exumas：【12〜4月】青の濃淡が美しい浅い海に、多くの小島が連なる。泳ぐブタで有名なビッグ・メジャー島もここにある
+- エグズーマ諸島｜The Exumas：【12〜4月】青の濃淡が美しい浅い海に、多くの小島が連なる。泳ぐブタで有名なビッグ・メジャー島もここにある [公式観光サイト](https://www.bahamas.com/islands/the-exumas)
 
 ## + 🇨🇰 クック諸島｜Cook Islands
 - ワンフット島｜One Foot Island (Tapuaetai)：【5〜10月】アイツタキ環礁に浮かぶ無人島。足形のスタンプをパスポートに押してもらえることで有名（🏆13位） [公式観光サイト](https://cookislands.travel/blog/aitutaki-travel-guide)
-- ムリ・ビーチ（ラロトンガ島）｜Muri Beach (Rarotonga)：【5〜10月】沖の小島を望む浅いラグーン。カヤックやシュノーケリングに向く
+- ムリ・ビーチ（ラロトンガ島）｜Muri Beach (Rarotonga)：【5〜10月】沖の小島を望む浅いラグーン。カヤックやシュノーケリングに向く [公式観光サイト](https://cookislands.travel/experiences/water/snorkelling)
 
 ## + 🇦🇸 アメリカ領サモア｜American Samoa
 - オフ・ビーチ｜Ofu Beach：【6〜9月】国立公園のサンゴ礁と険しい山に挟まれた、人の少ない約3kmの浜（🏆38位） [公式サイト](https://www.nps.gov/npsa/planyourvisit/visiting-ofu-and-ta-u-islands.htm)
@@ -491,16 +491,16 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - ニッシ・ビーチ｜Nissi Beach：【5〜10月】アヤ・ナパの、砂州で小島とつながる遠浅の白砂の浜 [公式観光サイト](https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/nissi-beach-blue-flag/)
 
 ## + 🇨🇷 コスタリカ｜Costa Rica
-- マヌエル・アントニオ｜Manuel Antonio：【12〜4月】太平洋側の国立公園の、熱帯雨林に囲まれた白砂の浜。サルやナマケモノに会える
+- マヌエル・アントニオ｜Manuel Antonio：【12〜4月】太平洋側の国立公園の、熱帯雨林に囲まれた白砂の浜。サルやナマケモノに会える。月曜休園で、入場券は事前にオンラインで買う [公式観光サイト](https://www.visitcostarica.com/where-to-go/protected-areas/manuel-antonio-national-park)
 
 ## + 🇧🇧 バルバドス｜Barbados
-- クレーン・ビーチ｜Crane Beach：【12〜4月】南東岸の、崖の下に淡いピンク色を帯びた砂が広がる浜。波は高め
+- クレーン・ビーチ｜Crane Beach：【12〜4月】南東岸の、崖の下に淡いピンク色を帯びた砂が広がる浜。波は高め [公式観光サイト](https://www.visitbarbados.org/things-to-do/parishes/saint-philip)
 
 ## + 🇻🇮 米領ヴァージン諸島｜U.S. Virgin Islands
-- トランク・ベイ｜Trunk Bay：【12〜4月】セント・ジョン島の国立公園の、海中の案内板をたどるシュノーケリングコースで有名な浜
+- トランク・ベイ｜Trunk Bay：【12〜4月】セント・ジョン島の国立公園の、海中の案内板をたどるシュノーケリングコースで有名な浜 [公式サイト](https://www.nps.gov/places/trunk-bay.htm)
 
 ## + 🇸🇽 シント・マールテン｜Sint Maarten
 - マホ・ビーチ｜Maho Beach：【12〜4月】空港の滑走路の端にあり、着陸する飛行機が頭上すぐを通る浜。ジェット噴流に注意
 
 ## + 🇱🇨 セントルシア｜Saint Lucia
-- アンス・シャスタネ｜Anse Chastanet：【12〜4月】世界遺産ピトン山を望む、火山由来の黒っぽい砂の浜。岸からサンゴ礁に潜れる
+- アンス・シャスタネ｜Anse Chastanet：【12〜4月】世界遺産ピトン山を望む、火山由来の黒っぽい砂の浜。岸からサンゴ礁に潜れる [公式観光サイト](https://stlucia.org/en/places-to-visit/anse-chastanet-anse-mamin/)
