@@ -551,9 +551,6 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - ディッケンソン・ベイ｜Dickenson Bay：【12〜4月】アンティグア島北西岸の、遠浅で穏やかな海。ホテルや水上スポーツがそろう [公式観光サイト](https://www.visitantiguabarbuda.com/destinations/dickenson-bay/)
 ### 🇬🇵 グアドループ Guadeloupe
 - グランド・アンス（デエー）｜Grande Anse (Deshaies)：【12〜4月】バステール島の、ヤシの並ぶ約2kmの金色の浜。監視員がいないので波の高い日は注意 [公式観光サイト](https://www.lesilesdeguadeloupe.com/en/explore/the-beaches-of-guadeloupe/grande-anse-beach-deshaies/)
-### 🇩🇲 ドミニカ国 Dominica
-- シャンパン・リーフ｜Champagne Reef：【12〜4月】海底の火山の熱で、シャンパンのように泡が立ちのぼるシュノーケリングの名所。黒砂と岩の浜 [公式観光サイト](https://legacy.discoverdominica.com/en/places/76/champagne-reef)
-- バティブー・ビーチ｜Batibou Beach：【12〜4月】背の高いヤシの森に囲まれた、北東岸の金色の浜 [公式観光サイト](https://legacy.discoverdominica.com/en/lists/29/beaches)
 ### 🇲🇶 マルティニーク Martinique
 - サリーヌ・ビーチ（サン・タンヌ）｜Plage des Salines：【12〜4月】島の南端にある、ヤシの木に縁どられた長い白砂の浜。週末は地元の人でにぎわう [公式観光サイト](https://www.martinique.org/en/things-to-do/public-natural-sites/plage-des-salines)
 ### 🇱🇨 セントルシア Saint Lucia
