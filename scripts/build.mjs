@@ -83,6 +83,10 @@ function md(body) {
   return html;
 }
 
+// 国・島（地域）を選ぶボタン（動きは site/assets/search.js）。ボタンの文字からは英語名を省く
+const areaPicker = areas => `<div class="picker" role="group" aria-label="国・島を選ぶ"><button type="button" data-area="" aria-pressed="true">すべて</button>${areas.map(a =>
+  `<button type="button" data-area="${esc(a)}" aria-pressed="false">${esc(a.replace(/\s+[A-Za-z].*$/, ''))}</button>`).join('')}</div>`;
+
 // ---------- 共通の枠 ----------
 const ver = f => { let h = 0; for (const x of fs.readFileSync(path.join(ROOT, 'site/assets', f))) h = (h * 31 + x) >>> 0; return h.toString(36); };
 const V = { css: ver('style.css'), js: ver('search.js') };
@@ -132,7 +136,10 @@ function countryPage(slug, c) {
   const facts = FACTS.filter(([k]) => m[k]).map(([k, ic]) =>
     `<div class="fact"><dt>${ic} ${esc(k)}</dt><dd>${inline(m[k])}</dd></div>`).join('\n');
   const toc = c.sections.map((s, i) => `<a href="#s${i}">${SECTION_ICON[s.heading] || '•'} ${esc(s.heading)}</a>`).join('');
-  const secs = c.sections.map((s, i) => `<section id="s${i}" class="sec"><h2>${SECTION_ICON[s.heading] || ''} ${esc(s.heading)}</h2>\n${md(s.body)}</section>`).join('\n');
+  // 先頭に「地域ボタン: 節の名前」と書いた国は、その節に「#### 地域名」を選ぶボタンを付ける
+  const areas = c.sections.flatMap(s => [...s.body.matchAll(/^####\s+(.+?)\s*$/gm)].map(x => x[1]));
+  const secBody = s => s.heading === m['地域ボタン'] ? md(s.body).replace('<div class="spot">', () => areaPicker(areas) + '<div class="spot">') : md(s.body);
+  const secs = c.sections.map((s, i) => `<section id="s${i}" class="sec"><h2>${SECTION_ICON[s.heading] || ''} ${esc(s.heading)}</h2>\n${secBody(s)}</section>`).join('\n');
   // 同じ地域の国
   const near = c.region.countries.filter(([s]) => s !== slug).map(([s, n, f]) =>
     countries.has(s) ? `<a href="../${s}/">${f} ${esc(n)}</a>` : `<span class="soon">${f} ${esc(n)}</span>`).join('');
@@ -154,7 +161,7 @@ ${c.extra ? '' : `<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_bla
 // ---------- テーマ別ページ ----------
 // content/themes/<slug>.md … 「## 国のスラッグ」の下に「- 名前｜英語名：説明」（【時期】で始めると時期を強調表示）を並べる
 // 行末に「[公式サイト](URL)」を付けると、説明の下に公式リンクとして表示する
-// 国の見出しの下に「@折りたたみ」と書くと、その国の一覧をまとめてタップで開閉できる
+// 国の見出しの下に「@折りたたみ」と書くと、その国の一覧をまとめてタップで開閉でき、開くと「### 地域名」を選ぶボタンが並ぶ
 // このサイトに国ページがない国・地域は「## + 国旗 名前｜英語名」と書くと、最後の「そのほかの国・地域」に並ぶ
 const THEMES = [ // トップページに並ぶ順
   { slug: 'food', icon: '🍽️', name: '世界の食事', sub: '各国の代表的な料理・食べ物', unit: '品', anchor: '食べ物・名物', ph: '料理名・国名で探す（英語でもOK）' },
@@ -200,7 +207,7 @@ function themeCard({ name, en, flag, items, href, unit = '件' }) {
   const who = `<span class="f">${flag}</span>${esc(name)}${en ? ` <small class="en">${esc(en)}</small>` : ''}`;
   return `<li><div class="dishes" data-name="${esc([name, en, ...new Set(items.map(x => x.area).filter(Boolean)), ...items.flatMap(x => [x.name, x.en, x.desc])].join(' '))}">
 ${href ? `<a class="who" href="${href}">${who}</a>` : `<span class="who">${who}</span>`}
-${items.fold ? `<details class="fold"><summary><span>一覧を見る</span><span class="num">${items.length}${esc(unit)}</span></summary>${list}</details>` : list}${items.notes.map(n => `<p class="note">${inline(n)}</p>`).join('')}</div></li>`;
+${items.fold ? `<details class="fold"><summary><span>一覧を見る</span><span class="num">${items.length}${esc(unit)}</span></summary>${areaPicker([...new Set(items.map(x => x.area))])}${list}</details>` : list}${items.notes.map(n => `<p class="note">${inline(n)}</p>`).join('')}</div></li>`;
 }
 
 function themePage(t) {
