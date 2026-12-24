@@ -62,6 +62,7 @@
       d.open = !!v;
       // 検索中は国・島のボタンを隠し、選択は「すべて」に戻す
       var picker = d.querySelector('.picker');
+      if (!picker) return;
       picker.style.display = v ? 'none' : '';
       pressArea(picker, picker.firstElementChild);
     });
