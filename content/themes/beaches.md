@@ -492,12 +492,42 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 ## ecuador
 ### ガラパゴス諸島
 - トルトゥーガ・ベイ｜Tortuga Bay：【12〜5月】ガラパゴス諸島サンタ・クルス島の白砂の浜。ウミイグアナが歩く。流れの速い区域は遊泳禁止で、隣の穏やかな入り江で泳ぐ [公式観光サイト](https://ecuador.travel/lugares-turisticos-de-galapagos/)
+- プエルト・ビジャミル｜Puerto Villamil Beach：【12〜5月】ガラパゴス諸島イサベラ島の、町から歩いて行ける長い白砂の浜。ウミイグアナの姿も見られる
+- ガードナー湾｜Gardner Bay：【12〜5月】ガラパゴス諸島エスパニョーラ島の、アシカの群れが寝そべる長い白砂の浜。おもにクルーズ船で訪れる
+- セロ・ブルホ｜Cerro Brujo：【12〜5月】ガラパゴス諸島サン・クリストバル島の、アシカやカツオドリのいる遠浅の白砂の浜。クルーズか日帰りツアーで行く
+### エスメラルダス県
+- モンピチェ｜Mompiche：【12〜5月】マングローブと森に近い静かな村の、火山性の砂の長い浜。力強い波を求めてサーファーが集まる [公式観光サイト](https://ecuador.travel/playas-del-ecuador/)
+### マナビ県
+- カノア｜Canoa：【12〜5月】約20kmの砂浜が続くのどかな町。サーフィンやパラグライダーが楽しめる
+- ロス・フライレス｜Playa Los Frailes：【12〜5月】マチャリージャ国立公園の中にある、建物のない自然のままの入り江。プエルト・ロペスから車で約15分 [公式観光サイト](https://ecuador.travel/playas-del-ecuador/)
+- アヤンペ｜Ayampe：【12〜5月】長い浜のある静かな小さな村。サーフィンの練習やヨガの滞在で人気
+### サンタ・エレナ県
+- オロン｜Olón：【12〜5月】モンタニータから約5分の、広くて落ち着いた浜。穏やかな波でサーフィンもしやすい [公式観光サイト](https://ecuador.travel/playas-del-ecuador/)
+- モンタニータ｜Montañita：【12〜5月】国内でいちばん有名なサーフィンの町。バーや音楽でにぎやかな夜も名物。グアヤキルから約2時間半 [公式観光サイト](https://ecuador.travel/playas-del-ecuador/)
+- サリナス｜Salinas：【12〜5月】海辺の遊歩道にホテルやレストランが並ぶ、波の穏やかな家族向けのリゾート [公式観光サイト](https://ecuador.travel/playas-del-ecuador/)
+※ ガラパゴス県を除く全土に、レベル1以上の危険情報が出ています。グアヤキル市やエスメラルダス県北部はレベル2（不要不急の渡航は止めてください）、コロンビア国境に近いエスメラルダス県北東部などはレベル3（渡航は止めてください）です（2024年6月3日発出、2026年12月に確認）。ここで紹介した本土の浜はレベル1（十分注意してください）の地域ですが、行き帰りの経路も含めて[外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_243.html)で確認してください。
 
 ## chile
+### 最北部（アリカ・イキケ）
+- チンチョロ・ビーチ（アリカ）｜Playa Chinchorro (Arica)：【12〜3月】ペルー国境に近い町アリカの、海水浴やサーフィンを楽しめる浜。本土ではいちばん海が温かい地域 [公式観光サイト](https://chile.travel/en/destinations/arica/)
+- カバンチャ・ビーチ（イキケ）｜Playa Cavancha (Iquique)：【12〜3月】ヤシの並ぶ遊歩道とレストランに囲まれた、街なかの金色の砂の浜。波が穏やかで泳ぎやすい [公式観光サイト](https://chile.travel/en/destinations/iquique-prueba/)
 ### 北部（アタカマ州）
 - バイア・イングレサ｜Bahía Inglesa：【12〜3月】北部アタカマ州の、砂漠のそばにある白砂と青緑の静かな湾 [公式観光サイト](https://chile.travel/en/attractions/beaches-of-bahia-inglesa/)
+- ラ・ビルヘン・ビーチ｜Playa La Virgen：【12〜3月】コピアポから約70km、砂丘の先にある小さな湾。白砂と青緑の穏やかな海が美しい [公式観光サイト](https://chile.travel/blog/tour-de-sol-y-playas-en-la-region-de-atacama/)
+### コキンボ州（ラ・セレナ周辺）
+- ラ・セレナの海岸｜La Serena (Avenida del Mar)：【12〜3月】灯台から6km以上続く海岸通り沿いの広い浜。自転車道や海鮮料理、夕日も楽しみ [公式観光サイト](https://chile.travel/en/attractions/beaches-of-la-serena-and-coquimbo/)
+- トトラリージョ｜Playa Totoralillo：【12〜3月】コキンボの南にある、岩に囲まれた透明な入り江。穏やかで海水浴やシュノーケリングに向く [公式観光サイト](https://chile.travel/en/attractions/beaches-of-la-serena-and-coquimbo/)
+### バルパライソ州（サンティアゴから近い海岸）
+- サパジャール｜Zapallar：【12〜3月】サンティアゴから約2時間。海岸の散歩道が延びる、波の穏やかな小さな湾の高級保養地 [公式観光サイト](https://chile.travel/destinos/maitencillo-zapallar-y-papudo/)
+- マイテンシージョ｜Maitencillo：【12〜3月】サーフィンやカイトサーフィン、海を見下ろすパラグライダーが盛んな浜 [公式観光サイト](https://chile.travel/destinos/maitencillo-zapallar-y-papudo/)
+- レニャカ（ビーニャ・デル・マール）｜Reñaca (Viña del Mar)：【12〜3月】斜面に階段状の建物が並ぶ、若者に人気のにぎやかな浜 [公式観光サイト](https://chile.travel/destinos/vina-del-mar-y-renaca/)
+### オイギンス州
+- マタンサス｜Matanzas：【12〜3月】崖と砂丘のある海辺の町。ほぼ一年中風が強く、ウィンドサーフィンとカイトサーフィンの名所 [公式観光サイト](https://chile.travel/destinos/matanzas/)
+- プンタ・デ・ロボス（ピチレム）｜Punta de Lobos (Pichilemu)：【通年】世界サーフィン保護区に選ばれた、大きな波で知られる岬の浜。海は一年中冷たい [公式観光サイト](https://chile.travel/en/destinations/pichilemu/)
 ### イースター島
 - アナケナ・ビーチ｜Anakena Beach：【11〜4月】イースター島の、モアイ像が背を向けて立つ白砂の浜 [公式観光サイト](https://chile.travel/en/attractions/anakena/)
+- オバヘ・ビーチ｜Ovahe Beach：【11〜4月】イースター島の、赤い火山岩の崖の下にあるピンク色の砂の小さな浜。遊泳には適さないとされ、落石にも注意。景色を楽しむ場所
+※ 全土に危険情報レベル1（十分注意してください）が出ています（2025年4月21日発出、2026年12月に確認）。本土の海は夏でも冷たく、流れの速い浜もあります。緑の旗は遊泳できる、赤い旗は遊泳できないという合図です。
 
 ## uruguay
 ### マルドナド県
