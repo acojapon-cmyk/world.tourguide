@@ -41,40 +41,25 @@
   });
 })();
 
-// 折りたたみのある一覧：検索に合うものだけを開いて見せる（テーマ別ページ）・まとめて開閉する（国ページ）
+// 折りたたみのある国：検索に合うものだけを開いて見せる（テーマ別ページ）
 (function () {
-  document.querySelectorAll('button[data-fold]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      b.closest('section').querySelectorAll('details.fold').forEach(function (d) { d.open = b.getAttribute('data-fold') === 'open'; });
-    });
-  });
   var q = document.getElementById('q');
-  var all = document.querySelectorAll('details.fold-all');
+  var all = document.querySelectorAll('details.fold');
   if (!q || !all.length) return;
   q.addEventListener('input', function () {
     var v = q.value.trim().toLowerCase();
-    function has(text) { return text.toLowerCase().indexOf(v) >= 0; }
-    all.forEach(function (box) {
-      var total = 0;
-      var areas = box.querySelectorAll('details.fold');
-      areas.forEach(function (d) {
-        // 島や国の名前に合うときはその中をすべて、そうでなければ合うものだけを出す
-        var byArea = !v || has(d.getAttribute('data-area'));
-        var hit = 0;
-        d.querySelectorAll('[data-item]').forEach(function (li) {
-          var ok = byArea || has(li.getAttribute('data-item'));
-          li.style.display = ok ? '' : 'none';
-          if (ok) hit++;
-        });
-        d.style.display = hit ? '' : 'none';
-        d.open = !!v && hit > 0;
-        total += hit;
+    all.forEach(function (d) {
+      var items = [].slice.call(d.querySelectorAll('[data-item]'));
+      var hits = items.filter(function (li) { return li.getAttribute('data-item').toLowerCase().indexOf(v) >= 0; });
+      if (!hits.length) hits = items; // 国名だけに合うときは全部見せる
+      items.forEach(function (li) { li.style.display = hits.indexOf(li) >= 0 ? '' : 'none'; });
+      // 合うものがない地域の見出しは隠す
+      d.querySelectorAll('li.area').forEach(function (h) {
+        var shown = false;
+        for (var li = h.nextElementSibling; li && !li.classList.contains('area'); li = li.nextElementSibling) if (li.style.display !== 'none') shown = true;
+        h.style.display = shown ? '' : 'none';
       });
-      if (!total) areas.forEach(function (d) { // 「カリブ」のように見出しの名前だけに合うときは、全部の島を閉じたまま並べる
-        d.style.display = '';
-        d.querySelectorAll('[data-item]').forEach(function (li) { li.style.display = ''; });
-      });
-      box.open = !!v;
+      d.open = !!v;
     });
   });
 })();
