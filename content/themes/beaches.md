@@ -446,6 +446,142 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 - イスラ・パシオン｜Isla Pasión：【12〜4月】コスメル島の北に浮かぶ小島。船のツアーで訪れる
 ※ カリブ海側では、春から秋にかけて海藻（サルガッサム）が大量に流れ着くことがあり、2026年は記録的な量でした。
 
+## costa-rica
+### グアナカステとニコヤ半島
+- タマリンド｜Playa Tamarindo：【12〜4月】金色の長い砂浜と、にぎやかな町が一つになったサーフィンの人気地。夕日の船旅も楽しめる [公式観光サイト](https://www.visitcostarica.com/things-to-do/beaches-and-relaxation/best-beaches)
+- コンチャル｜Playa Conchal：【12〜4月】細かい貝殻のかけらでできた浜と、透き通った海。ブルーフラッグの認証を受けている [公式観光サイト](https://www.visitcostarica.com/where-to-go/guanacaste/tourist-attractions-10-in-guanacaste)
+- サマラ｜Playa Sámara：【12〜4月】湾に守られた波の穏やかな三日月形の浜。家族連れに向く [公式観光サイト](https://www.visitcostarica.com/where-to-go/guanacaste/tourist-attractions-10-in-guanacaste)
+- サンタ・テレサ｜Playa Santa Teresa：【12〜4月】ニコヤ半島の先にある、初心者から上級者まで楽しめるサーフィンの村。プンタレナス州 [公式観光サイト](https://www.visitcostarica.com/faq/html/attractions/santa-teresa-mal-pais.html)
+### 太平洋岸の中部・南部
+- マヌエル・アントニオ｜Manuel Antonio：【12〜4月】太平洋側の国立公園の、熱帯雨林に囲まれた白砂の浜。サルやナマケモノに会える。火曜休園で、入場券は事前にオンラインで買う（日時指定） [公式観光サイト](https://www.visitcostarica.com/where-to-go/protected-areas/manuel-antonio-national-park)
+- ハコ｜Playa Jacó：【12〜4月】首都から行きやすい、火山性の砂の浜。サーフィンと夜のにぎわいで人気 [公式観光サイト](https://www.visitcostarica.com/things-to-do/beaches-and-relaxation/best-beaches)
+- ウビタ（マリノ・バジェナ国立公園）｜Playa Uvita (Marino Ballena)：【12〜4月、7〜10月】干潮のときにクジラの尾の形の砂州が現れる浜。7〜10月はザトウクジラが来る [公式観光サイト](https://www.visitcostarica.com/where-to-go/protected-areas/ballena-national-marine-park)
+### カリブ海側（リモン州）
+- プラヤ・ブランカ（カウイタ国立公園）｜Playa Blanca (Cahuita)：【2〜3月、9〜10月】白砂の浜に沿って森の道が続く国立公園。国内有数のサンゴ礁がある [公式観光サイト](https://www.visitcostarica.com/where-to-go/protected-areas/cahuita-national-park)
+- プラヤ・コクレス（プエルト・ビエホ）｜Playa Cocles (Puerto Viejo)：【2〜3月、9〜10月】プエルト・ビエホ近くの、長く広いサーフィンの浜。波は強め [公式観光サイト](https://www.visitcostarica.com/where-to-go/caribbean/tourist-atractions-in-caribbean)
+- プンタ・ウバ｜Punta Uva：【2〜3月、9〜10月】ヤシと森に囲まれた、サンゴ礁のある静かな浜 [公式観光サイト](https://www.visitcostarica.com/where-to-go/caribbean/tourist-atractions-in-caribbean)
+※ プンタレナス州とリモン州の全域に、レベル1（十分注意してください）の危険情報が出ています（2025年2月10日発出、2026年12月に確認）。離岸流の強い浜が多いので、遊泳は現地の表示に従ってください。
+
+## panama
+### ボカス・デル・トーロ諸島
+- カヨ・サパティージャ｜Cayo Zapatilla：【2〜4月、9〜10月】ボカス・デル・トーロ諸島の、海洋国立公園にある2つの無人島（🏆30位） [公式観光サイト](https://www.tourismpanama.com/outdoors-and-nature/nature-parks/national-parks/bastimentos-island/)
+- レッド・フロッグ・ビーチ｜Red Frog Beach：【2〜4月、9〜10月】バスティメントス島の、赤い小さなカエルにちなんだ名前の浜。店や体験ツアーがそろう [公式観光サイト](https://www.tourismpanama.com/places-to-visit/bocas-del-toro/things-to-do/watersports-beaches/beaches/)
+- プラヤ・ブラフ｜Playa Bluff：【2〜4月、9〜10月】コロン島の4km以上続く金色の浜。波が強くサーフィン向きで、ウミガメの産卵地でもある [公式観光サイト](https://www.tourismpanama.com/places-to-visit/bocas-del-toro/things-to-do/watersports-beaches/playa-bluff-adventure-and-nature-in-bocas-del-toro/)
+### カリブ海沿岸（サン・ブラス、コロン県）
+- サン・ブラス諸島（グナ・ヤラ）｜San Blas Islands (Guna Yala)：【12〜4月】先住民グナの自治区に、ヤシと白砂の小島が300以上浮かぶ。大きなホテルはなく、小屋に泊まる [公式観光サイト](https://www.tourismpanama.com/outdoors-and-nature/beaches-islands/beaches-in-the-caribbean/san-blas-islands/)
+- イスラ・マメイ｜Isla Mamey：【12〜4月】ポルトベロに近いプエルト・リンドから船で5〜10分の無人島。白砂とシュノーケリングが楽しめる。支払いは現金のみ [公式観光サイト](https://www.tourismpanama.com/outdoors-and-nature/beaches-islands/beaches-in-the-caribbean/isla-mamey/)
+### 太平洋側
+- コンタドーラ島（ラス・ペルラス諸島）｜Isla Contadora (Pearl Islands)：【12〜4月】10以上の浜がある、パナマ市から船で行ける島 [公式観光サイト](https://es.tourismpanama.com/lugares-para-visitar/panama/archipielago-de-las-perlas/)
+- プラヤ・ベナオ｜Playa Venao：【12〜4月】アスエロ半島の、初心者も楽しめるサーフィンの浜。10〜12月は子ガメの放流に参加できる [公式観光サイト](https://www.tourismpanama.com/outdoors-and-nature/beaches-islands/beaches-in-the-pacific/playa-venao/)
+- サンタ・カタリナ｜Santa Catalina：【12〜4月】国際大会も開かれたサーフィンの村。世界遺産コイバ国立公園への船の玄関口 [公式観光サイト](https://www.tourismpanama.com/outdoors-and-nature/beaches-islands/beaches-in-the-pacific/santa-catalina/)
+※ グナ・ヤラ自治区の南部（コロンビア国境側）とダリエン県の中部・南部などは、レベル3（渡航は止めてください）です（2024年10月18日発出、2026年12月に確認）。
+
+## cuba
+### ハバナと西部
+- バラデロ｜Varadero：【11〜4月】細長い半島に約20kmの白砂が続く、国内最大のリゾート [公式観光サイト](https://www.cuba.travel/en/what-to-do/beaches-of-cuba)
+- サンタ・マリア・デル・マル（ハバナ）｜Playa Santa María del Mar：【11〜4月】ハバナの東に連なる「プラヤス・デル・エステ」の中心の浜。市内から車で約30分
+- カヨ・レビサ｜Cayo Levisa：【11〜4月】ピナール・デル・リオ県の北の沖にある、船で渡る静かな小島 [公式観光サイト](https://www.cuba.travel/en/what-to-do/beaches-of-cuba)
+### 北岸の島々（カヨ）
+- カヨ・サンタ・マリア｜Cayo Santa María：【11〜4月】約10kmの遠浅の浜。フラミンゴの群れもすむ [公式観光サイト](https://www.cuba.travel/en/what-to-do/beaches-of-cuba)
+- カヨ・ココ｜Cayo Coco：【11〜4月】約22kmの浜とサンゴ礁に恵まれたリゾートの島 [公式観光サイト](https://www.cuba.travel/en/what-to-do/beaches-of-cuba)
+- プラヤ・ピラール（カヨ・ギジェルモ）｜Playa Pilar (Cayo Guillermo)：【11〜4月】大きな砂丘に守られた、手つかずに近い浜。ヘミングウェイの船の名前にちなむ [公式観光サイト](https://www.cuba.travel/en/what-to-do/beaches-of-cuba)
+### 中部・南岸
+- プラヤ・アンコン（トリニダ）｜Playa Ancón：【11〜4月】世界遺産の町トリニダから約10kmの、カリブ海側の浜 [公式観光サイト](https://www.cuba.travel/en/what-to-do/beaches-of-cuba)
+- プラヤ・シレナ（カヨ・ラルゴ・デル・スル）｜Playa Sirena (Cayo Largo del Sur)：【11〜4月】カリブ海に浮かぶ島の、白く細かい砂の浜 [公式観光サイト](https://www.cuba.travel/en/what-to-do/beaches-of-cuba)
+### 東部（オルギン県）
+- グアルダラバカ｜Guardalavaca：【11〜4月】白砂とエメラルド色の海。約900m沖のサンゴ礁はダイビングで人気 [公式観光サイト](https://www.cuba.travel/en/what-to-do/beaches-of-cuba)
+※ キューバは全土がレベル1（十分注意してください）です（2026年6月24日発出、12月に確認）。燃料不足と長い停電のため、多くのホテルが休業し、航空便も減っています。VisaとMastercardは使えません。行く前に、[キューバのページ](https://acojapon-cmyk.github.io/world.tourguide/countries/cuba/)と最新の情報を確認してください。
+
+## dominican-republic
+### プンタ・カーナ
+- バーバロ・ビーチ｜Bávaro Beach：【12〜4月】オールインクルーシブのホテルが並ぶ、プンタ・カーナの長い浜 [公式観光サイト](https://www.godominicanrepublic.com/things-to-do/playa-bavaro)
+- フアニージョ｜Playa Juanillo：【12〜4月】背の高いヤシと明るい青の海が美しい、レストランもそろう浜 [公式観光サイト](https://www.godominicanrepublic.com/things-to-do/playa-juanillo)
+### バヤイベとサオナ島
+- カント・デ・ラ・プラヤ｜Canto de la Playa：【12〜4月】国立公園のサオナ島にある、ヤシの木と静かな海の浜（🏆20位） [公式観光サイト](https://www.godominicanrepublic.com/blog/post/idyllic-rest-in-the-dominican-republic-beaches-and-natural-paradises)
+- バヤイベ｜Playa Bayahibe：【12〜4月】サオナ島への船が出る漁村の、小さく落ち着いた白砂の浜。夕日の時間がにぎやか [公式観光サイト](https://www.godominicanrepublic.com/things-to-do/playa-bayahibe)
+### サマナ半島
+- プラヤ・リンコン｜Playa Rincón：【12〜4月】ヤシの森に沿って約5km続く、開発されていない白砂の浜 [公式観光サイト](https://www.godominicanrepublic.com/things-to-do/playa-rincon)
+- プラヤ・ボニータ（ラス・テレナス）｜Playa Bonita (Las Terrenas)：【12〜4月】ヨーロッパからの移住者も多い町の近くにある、ヤシ並木の静かな浜
+### 北海岸
+- カバレテ｜Playa Cabarete：【12〜4月、6〜8月】カイトサーフィンとウィンドサーフィンの国際大会が開かれる、風の浜 [公式観光サイト](https://www.godominicanrepublic.com/things-to-do/playa-cabarete)
+- プラヤ・グランデ｜Playa Grande：【5〜9月】リオ・サン・フアンに近い、約2kmの金色の浜。冬は引き波が強い [公式観光サイト](https://www.godominicanrepublic.com/things-to-do/playa-grande)
+### 南西部
+- バイーア・デ・ラス・アギラス｜Bahía de las Águilas：【12〜4月】ハラグア国立公園の、建物のない約8kmの白砂の浜。日陰がない。ハイチ国境に近いのでツアーが安心 [公式観光サイト](https://www.godominicanrepublic.com/things-to-do/bahia-de-las-guilas)
+※ 全土がレベル1（十分注意してください）です（2025年2月12日発出、2026年12月に確認）。春から秋は、東海岸に海藻（サルガッサム）が流れ着くことがあります。
+
+## caribbean
+### 🇧🇸 バハマ Bahamas
+- ピンク・サンズ・ビーチ｜Pink Sands Beach：【12〜4月】ハーバー島の、淡いピンク色の砂が約5km続く浜 [公式観光サイト](https://www.bahamas.com/islands/eleuthera-harbour-island/pink-sands-beach)
+- エグズーマ諸島｜The Exumas：【12〜4月】青の濃淡が美しい浅い海に、多くの小島が連なる。泳ぐブタで有名なビッグ・メジャー島もここにある [公式観光サイト](https://www.bahamas.com/islands/the-exumas)
+- ケーブル・ビーチ（ナッソー）｜Cable Beach：【12〜4月】首都ナッソーの西に約4km続く、大型リゾートとカジノの並ぶ浜 [公式観光サイト](https://www.bahamas.com/natural-wonders/cable-beach)
+- ゴールド・ロック・ビーチ｜Gold Rock Beach：【12〜4月】グランド・バハマ島の国立公園の浜。干潮になると、砂地が沖まで広がる [公式観光サイト](https://www.bahamas.com/natural-wonders/gold-rock-beach)
+### 🇹🇨 タークス・カイコス諸島 Turks and Caicos Islands
+- グレース・ベイ｜Grace Bay：【12〜4月】プロビデンシアレス島の、沖のサンゴ礁に守られた穏やかな白砂の浜（🏆17位） [公式観光サイト](https://www.visitturksandcaicos.com/turks-caicos-islands/providenciales)
+### 🇰🇾 ケイマン諸島 Cayman Islands
+- セブンマイル・ビーチ｜Seven Mile Beach：【12〜4月】グランド・ケイマン島の、高級ホテルが並ぶ穏やかな浜（🏆26位） [公式観光サイト](https://www.visitcaymanislands.com/en-us/things-to-do/beaches/seven-mile-beach)
+- ラム・ポイント｜Rum Point：【12〜4月】グランド・ケイマン島北側の、木陰にハンモックが揺れる遠浅の浜 [公式観光サイト](https://www.visitcaymanislands.com/en-us/things-to-do/beaches/rum-point)
+### 🇯🇲 ジャマイカ Jamaica
+- セブンマイル・ビーチ（ネグリル）｜Seven Mile Beach (Negril)：【12〜4月】夕日で名高い、島でいちばん長い白砂の浜。リンク先は浜の一部の公園 [公式観光サイト](https://www.visitjamaica.com/listing/long-bay-beach-park/2324/)
+- ドクターズ・ケーブ・ビーチ（モンテゴ・ベイ）｜Doctor's Cave Beach：【12〜4月】モンテゴ・ベイの中心にある、澄んだ穏やかな海の有料の浜
+- フレンチマンズ・コーブ（ポート・アントニオ）｜Frenchman's Cove：【12〜4月】冷たい川と海が出会う、森に囲まれた小さな入り江。有料で、9〜17時 [公式サイト](https://frenchmanscove.com/world-famous-beach/)
+- ボストン・ベイ（ポート・アントニオ）｜Boston Bay Beach：【12〜4月、6〜7月】ジャークチキン発祥の地といわれる、サーフィンの浜 [公式観光サイト](https://www.visitjamaica.com/blog/post/a-day-at-the-beach-in-port-antonio/)
+### 🇵🇷 プエルトリコ Puerto Rico
+- フラメンコ・ビーチ｜Flamenco Beach：【12〜4月】クレブラ島の馬てい形の湾。落書きされた古い戦車が残る（🏆41位） [公式観光サイト](https://www.discoverpuertorico.com/profile/flamenco-beach/8942)
+- イスラ・ベルデ（サンフアン近郊）｜Isla Verde Beach：【12〜4月】サンフアンの空港に近い、ヤシとホテルの並ぶ金色の浜 [公式観光サイト](https://www.discoverpuertorico.com/profile/isla-verde-beach/9457)
+### 🇻🇮 米領ヴァージン諸島 U.S. Virgin Islands
+- トランク・ベイ｜Trunk Bay：【12〜4月】セント・ジョン島の国立公園の、海中の案内板をたどるシュノーケリングコースで有名な浜 [公式サイト](https://www.nps.gov/places/trunk-bay.htm)
+- マゲンズ・ベイ｜Magens Bay Beach：【12〜4月】セント・トーマス島の、馬てい形の湾の穏やかな白砂の浜。入場料は7ドル [公式観光サイト](https://www.visitusvi.com/experience/magens-bay-beach/)
+### 🇻🇬 英領ヴァージン諸島 British Virgin Islands
+- ザ・バス｜The Baths：【12〜4月】ヴァージン・ゴルダ島の、巨岩の間に潮だまりと洞窟ができた浜（🏆31位） [公式観光サイト](https://www.bvitourism.com/baths-national-park)
+- ホワイト・ベイ｜White Bay：【12〜4月】ヨスト・ヴァン・ダイク島の、浜辺のバーで知られる白砂の湾
+### 🇦🇮 アンギラ Anguilla
+- ショール・ベイ・イースト｜Shoal Bay East：【12〜4月】カリブ海の小さな英領の島にある、白い粉砂の浜（🏆6位） [公式観光サイト](https://ivisitanguilla.com/explore-our-island/)
+### 🇸🇽 シント・マールテン Sint Maarten
+- マホ・ビーチ｜Maho Beach：【12〜4月】空港の滑走路の端にあり、着陸する飛行機が頭上すぐを通る浜。ジェット噴流に注意
+### 🇧🇱 サン・バルテルミー Saint Barthélemy
+- サリーヌ・ビーチ（グランド・サリーヌ）｜Grande Saline Beach：【12〜4月】塩田の跡から砂の道を約10分歩いた先にある、砂丘に囲まれた自然のままの浜 [公式観光サイト](https://www.saintbarth-tourisme.com/locations/grande-saline)
+### 🇰🇳 セントクリストファー・ネーヴィス Saint Kitts and Nevis
+- コックルシェル・ベイ｜Cockleshell Bay：【12〜4月】セントキッツ島の南端の、海の向こうにネーヴィス島の火山を望む浜
+- ピニーズ・ビーチ｜Pinney's Beach：【12〜4月】ネーヴィス島西岸の、ヤシの木が続く長く穏やかな浜
+### 🇦🇬 アンティグア・バーブーダ Antigua and Barbuda
+- プリンセス・ダイアナ・ビーチ｜Princess Diana Beach：【12〜4月】ダイアナ元妃が愛した、バーブーダ島の静かな浜（🏆14位） [公式観光サイト](https://www.visitantiguabarbuda.com/destinations/princess-diana-beach/)
+- ハーフムーン・ベイ｜Half Moon Bay：【12〜4月】アンティグア島の、名前どおり半月形をした白砂の湾 [公式観光サイト](https://www.visitantiguabarbuda.com/things-to-do/halfmoon-bay/)
+- ディッケンソン・ベイ｜Dickenson Bay：【12〜4月】アンティグア島北西岸の、遠浅で穏やかな海。ホテルや水上スポーツがそろう [公式観光サイト](https://www.visitantiguabarbuda.com/destinations/dickenson-bay/)
+### 🇬🇵 グアドループ Guadeloupe
+- グランド・アンス（デエー）｜Grande Anse (Deshaies)：【12〜4月】バステール島の、ヤシの並ぶ約2kmの金色の浜。監視員がいないので波の高い日は注意 [公式観光サイト](https://www.lesilesdeguadeloupe.com/en/explore/the-beaches-of-guadeloupe/grande-anse-beach-deshaies/)
+### 🇩🇲 ドミニカ国 Dominica
+- シャンパン・リーフ｜Champagne Reef：【12〜4月】海底の火山の熱で、シャンパンのように泡が立ちのぼるシュノーケリングの名所。黒砂と岩の浜 [公式観光サイト](https://legacy.discoverdominica.com/en/places/76/champagne-reef)
+- バティブー・ビーチ｜Batibou Beach：【12〜4月】背の高いヤシの森に囲まれた、北東岸の金色の浜 [公式観光サイト](https://legacy.discoverdominica.com/en/lists/29/beaches)
+### 🇲🇶 マルティニーク Martinique
+- サリーヌ・ビーチ（サン・タンヌ）｜Plage des Salines：【12〜4月】島の南端にある、ヤシの木に縁どられた長い白砂の浜。週末は地元の人でにぎわう [公式観光サイト](https://www.martinique.org/en/things-to-do/public-natural-sites/plage-des-salines)
+### 🇱🇨 セントルシア Saint Lucia
+- アンス・シャスタネ｜Anse Chastanet：【12〜4月】世界遺産ピトン山を望む、火山由来の黒っぽい砂の浜。岸からサンゴ礁に潜れる [公式観光サイト](https://stlucia.org/en/places-to-visit/anse-chastanet-anse-mamin/)
+- シュガー・ビーチ｜Sugar Beach：【12〜4月】世界遺産の双子の山、グロ・ピトンとプチ・ピトンの間にある白砂の浜 [公式観光サイト](https://stlucia.org/en/places-to-visit/saint-lucia-best-beaches/)
+- レデュイ・ビーチ（ロドニー・ベイ）｜Reduit Beach：【12〜4月】島の北部の、レストランや水上スポーツのそろう長く穏やかな浜 [公式観光サイト](https://stlucia.org/en/places-to-visit/saint-lucia-best-beaches/)
+### 🇻🇨 セントビンセント・グレナディーン諸島 Saint Vincent and the Grenadines
+- トバゴ・ケイズ｜Tobago Cays：【12〜5月】サンゴ礁に守られた5つの無人島。ウミガメと泳げる
+- プリンセス・マーガレット・ビーチ（ベキア島）｜Princess Margaret Beach (Bequia)：【12〜5月】イギリスのマーガレット王女が泳いだことにちなむ、森に囲まれた静かな浜
+### 🇧🇧 バルバドス Barbados
+- クレーン・ビーチ｜Crane Beach：【12〜4月】南東岸の、崖の下に淡いピンク色を帯びた砂が広がる浜。波は高め [公式観光サイト](https://www.visitbarbados.org/things-to-do/parishes/saint-philip)
+- ボトム・ベイ｜Bottom Bay：【12〜4月】サンゴの崖とヤシの木に囲まれた、絵はがきのような入り江。波がとても強く、泳ぐのには向かない [公式観光サイト](https://www.visitbarbados.org/bottom-bay)
+### 🇬🇩 グレナダ Grenada
+- グランド・アンス｜Grand Anse：【1〜5月】「スパイスの島」の首都近くに約3km続く白砂の浜（🏆42位） [公式観光サイト](https://www.puregrenada.com/grand-anse-beach/)
+### 🇹🇹 トリニダード・トバゴ Trinidad and Tobago
+- マラカス・ベイ（トリニダード島）｜Maracas Bay：【1〜5月】首都から山道を車で約30分の、ヤシに囲まれた浜。魚のフライを挟んだ「ベイク・アンド・シャーク」が名物。波は強め [公式観光サイト](https://visittrinidad.tt/?p=2216)
+- ピジョン・ポイント（トバゴ島）｜Pigeon Point Beach：【1〜5月】草ぶき屋根の桟橋で知られる、島を代表する白砂の浜。入場は有料 [公式観光サイト](https://visittobago.gov.tt/sea-beaches/pigeon-point-beach)
+- イングリッシュマンズ・ベイ（トバゴ島）｜Englishman's Bay：【1〜5月】熱帯雨林がすぐ後ろに迫る、静かな入り江 [公式観光サイト](https://visittobago.gov.tt/sea-beaches/englishmans-bay)
+- パイレーツ・ベイ（トバゴ島）｜Pirate's Bay：【1〜5月】かつて海賊が隠れたといわれる、船か階段で行く自然のままの浜 [公式観光サイト](https://visittobago.gov.tt/sea-beaches/pirates-bay)
+### 🇦🇼 アルバ Aruba
+- イーグル・ビーチ｜Eagle Beach：【1〜9月】風に曲がったフォフォティの木で知られる、広い白砂の浜 [公式観光サイト](https://www.aruba.com/us/explore/eagle-beach)
+- ベイビー・ビーチ｜Baby Beach：【1〜9月】島の南端の、半月形の浅い潟。小さな子ども連れに人気 [公式観光サイト](https://www.aruba.com/us/explore/baby-beach)
+### 🇨🇼 キュラソー Curaçao
+- カス・アバオ｜Cas Abao Beach：【1〜9月】浜からすぐにサンゴ礁の海が楽しめる、設備の整った浜（🏆49位） [公式サイト](https://casabaobeach.com/)
+- プラヤ・ケネパ（グロテ・クニップ）｜Playa Kenepa (Grote Knip)：【1〜9月】島の西部の、白砂と鮮やかな青い海の小さな入り江 [公式観光サイト](https://www.curacao.com/en/activity/playa-kenepa-playa-grandi)
+### 🇧🇶 ボネール Bonaire
+- ノー・ネーム・ビーチ（クライン・ボネール島）｜No Name Beach (Klein Bonaire)：【1〜9月】水上タクシーで渡る無人島の、サンゴ礁に囲まれた白砂の浜。海に入るには自然保護料が必要 [公式観光サイト](https://bonaireisland.com/experiences/beaches/sites/no-name-beach/)
+※ ジャマイカは、セブンマイル・ビーチのあるウェストモアランド県と、モンテゴ・ベイのあるセント・ジェームズ県などがレベル2（不要不急の渡航は止めてください）、ポート・アントニオなどそのほかの地域はレベル1（十分注意してください）です（2026年5月22日発出）。トリニダード・トバゴは全土がレベル1です（2026年5月25日発出）。
+※ ハイチは全土がレベル4（退避勧告）のため、浜を載せていません。
+
 ## peru
 ### 北部（ピウラ県）
 - マンコラ｜Máncora：【12〜4月】北部の、一年を通して暖かい海辺の町。サーフィンと魚介料理が楽しめる [公式観光サイト](https://www.ytuqueplanes.com/blog-viajero/piura/que-hacer-en-mancora-5-planes-para-el-fin-de-semana-de-su-aniversario)
@@ -660,58 +796,6 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 ### 南西部
 - ル・モーン・ビーチ｜Le Morne Beach：【5〜12月】世界遺産の岩山ル・モーンのふもとの浜。沖に見える「海の中の滝」のような地形は空から眺められる（🏆40位） [公式観光サイト](https://mauritiusnow.com/blog/things-to-do/le-morne-beach/)
 
-## + 🇦🇮 アンギラ｜Anguilla
-### 島の北東部
-- ショール・ベイ・イースト｜Shoal Bay East：【12〜4月】カリブ海の小さな英領の島にある、白い粉砂の浜（🏆6位） [公式観光サイト](https://ivisitanguilla.com/explore-our-island/)
-
-## + 🇦🇬 アンティグア・バーブーダ｜Antigua and Barbuda
-### バーブーダ島
-- プリンセス・ダイアナ・ビーチ｜Princess Diana Beach：【12〜4月】ダイアナ元妃が愛した、バーブーダ島の静かな浜（🏆14位） [公式観光サイト](https://www.visitantiguabarbuda.com/destinations/princess-diana-beach/)
-
-## + 🇹🇨 タークス・カイコス諸島｜Turks and Caicos Islands
-### プロビデンシアレス島
-- グレース・ベイ｜Grace Bay：【12〜4月】プロビデンシアレス島の、沖のサンゴ礁に守られた穏やかな白砂の浜（🏆17位） [公式観光サイト](https://www.visitturksandcaicos.com/turks-caicos-islands/providenciales)
-
-## + 🇩🇴 ドミニカ共和国｜Dominican Republic
-### プンタ・カーナ
-- バーバロ・ビーチ｜Bávaro Beach：【12〜4月】オールインクルーシブのホテルが並ぶ、プンタ・カーナの長い浜 [公式観光サイト](https://www.godominicanrepublic.com/things-to-do/playa-bavaro)
-### サオナ島
-- カント・デ・ラ・プラヤ｜Canto de la Playa：【12〜4月】国立公園のサオナ島にある、ヤシの木と静かな海の浜（🏆20位） [公式観光サイト](https://www.godominicanrepublic.com/blog/post/idyllic-rest-in-the-dominican-republic-beaches-and-natural-paradises)
-
-## + 🇰🇾 ケイマン諸島｜Cayman Islands
-### グランド・ケイマン島
-- セブンマイル・ビーチ｜Seven Mile Beach：【12〜4月】グランド・ケイマン島の、高級ホテルが並ぶ穏やかな浜（🏆26位） [公式観光サイト](https://www.visitcaymanislands.com/en-us/things-to-do/beaches/seven-mile-beach)
-
-## + 🇵🇦 パナマ｜Panama
-### ボカス・デル・トーロ諸島
-- カヨ・サパティージャ｜Cayo Zapatilla：【2〜4月、9〜10月】ボカス・デル・トーロ諸島の、海洋国立公園にある2つの無人島（🏆30位） [公式観光サイト](https://www.tourismpanama.com/outdoors-and-nature/nature-parks/national-parks/bastimentos-island/)
-
-## + 🇻🇬 英領ヴァージン諸島｜British Virgin Islands
-### ヴァージン・ゴルダ島
-- ザ・バス｜The Baths：【12〜4月】ヴァージン・ゴルダ島の、巨岩の間に潮だまりと洞窟ができた浜（🏆31位） [公式観光サイト](https://www.bvitourism.com/baths-national-park)
-
-## + 🇵🇷 プエルトリコ｜Puerto Rico
-### クレブラ島
-- フラメンコ・ビーチ｜Flamenco Beach：【12〜4月】クレブラ島の馬てい形の湾。落書きされた古い戦車が残る（🏆41位） [公式観光サイト](https://www.discoverpuertorico.com/profile/flamenco-beach/8942)
-
-## + 🇬🇩 グレナダ｜Grenada
-### 首都セントジョージズの南
-- グランド・アンス｜Grand Anse：【1〜5月】「スパイスの島」の首都近くに約3km続く白砂の浜（🏆42位） [公式観光サイト](https://www.puregrenada.com/grand-anse-beach/)
-
-## + 🇨🇼 キュラソー｜Curaçao
-### 島の西岸
-- カス・アバオ｜Cas Abao Beach：【1〜9月】浜からすぐにサンゴ礁の海が楽しめる、設備の整った浜（🏆49位） [公式サイト](https://casabaobeach.com/)
-
-## + 🇦🇼 アルバ｜Aruba
-### 島の北西岸
-- イーグル・ビーチ｜Eagle Beach：【1〜9月】風に曲がったフォフォティの木で知られる、広い白砂の浜 [公式観光サイト](https://www.aruba.com/us/explore/eagle-beach)
-
-## + 🇧🇸 バハマ｜Bahamas
-### ハーバー島
-- ピンク・サンズ・ビーチ｜Pink Sands Beach：【12〜4月】ハーバー島の、淡いピンク色の砂が約5km続く浜 [公式観光サイト](https://www.bahamas.com/islands/eleuthera-harbour-island/pink-sands-beach)
-### エグズーマ諸島
-- エグズーマ諸島｜The Exumas：【12〜4月】青の濃淡が美しい浅い海に、多くの小島が連なる。泳ぐブタで有名なビッグ・メジャー島もここにある [公式観光サイト](https://www.bahamas.com/islands/the-exumas)
-
 ## + 🇨🇰 クック諸島｜Cook Islands
 ### ラロトンガ島
 - ムリ・ビーチ（ラロトンガ島）｜Muri Beach (Rarotonga)：【5〜10月】沖の小島を望む浅いラグーン。カヤックやシュノーケリングに向く [公式観光サイト](https://cookislands.travel/experiences/water/snorkelling)
@@ -725,23 +809,3 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 ## + 🇨🇾 キプロス｜Cyprus
 ### アヤ・ナパ
 - ニッシ・ビーチ｜Nissi Beach：【5〜10月】アヤ・ナパの、砂州で小島とつながる遠浅の白砂の浜 [公式観光サイト](https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/nissi-beach-blue-flag/)
-
-## + 🇨🇷 コスタリカ｜Costa Rica
-### 太平洋岸中部
-- マヌエル・アントニオ｜Manuel Antonio：【12〜4月】太平洋側の国立公園の、熱帯雨林に囲まれた白砂の浜。サルやナマケモノに会える。月曜休園で、入場券は事前にオンラインで買う [公式観光サイト](https://www.visitcostarica.com/where-to-go/protected-areas/manuel-antonio-national-park)
-
-## + 🇧🇧 バルバドス｜Barbados
-### 南東岸
-- クレーン・ビーチ｜Crane Beach：【12〜4月】南東岸の、崖の下に淡いピンク色を帯びた砂が広がる浜。波は高め [公式観光サイト](https://www.visitbarbados.org/things-to-do/parishes/saint-philip)
-
-## + 🇻🇮 米領ヴァージン諸島｜U.S. Virgin Islands
-### セント・ジョン島
-- トランク・ベイ｜Trunk Bay：【12〜4月】セント・ジョン島の国立公園の、海中の案内板をたどるシュノーケリングコースで有名な浜 [公式サイト](https://www.nps.gov/places/trunk-bay.htm)
-
-## + 🇸🇽 シント・マールテン｜Sint Maarten
-### 島の西側（空港そば）
-- マホ・ビーチ｜Maho Beach：【12〜4月】空港の滑走路の端にあり、着陸する飛行機が頭上すぐを通る浜。ジェット噴流に注意
-
-## + 🇱🇨 セントルシア｜Saint Lucia
-### スフリエール周辺
-- アンス・シャスタネ｜Anse Chastanet：【12〜4月】世界遺産ピトン山を望む、火山由来の黒っぽい砂の浜。岸からサンゴ礁に潜れる [公式観光サイト](https://stlucia.org/en/places-to-visit/anse-chastanet-anse-mamin/)

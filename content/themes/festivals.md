@@ -692,6 +692,43 @@ lead: 各国・地域の代表的なお祭り・フェスティバルを集め�
 - セルバンティーノ国際芸術祭｜Festival Internacional Cervantino：【10月】グアナファトの芸術祭
 - 独立記念日｜Independence Day：【9月15〜16日】「ビバ・メヒコ！」の叫びと花火
 
+## costa-rica
+- 独立記念日｜Independence Day：【9月15日】前夜に子どもたちが手作りのちょうちんを持って歩く
+- 牛飼いの日のパレード（デスフィレ・デ・ボジェーロス）｜National Oxcart Drivers' Day (Escazú)：【3月】色鮮やかに塗った牛車の行列
+- 天使の聖母の巡礼（ロメリア）｜Romería to Our Lady of the Angels：【8月2日】カルタゴの大聖堂を目指して歩く国内最大の巡礼
+- リモンのカーニバル｜Limón Carnival：【10月】カリブ海側の港町の仮装と音楽の祭り
+
+## panama
+- カーニバル｜Panama Carnival：【2〜3月】ラス・タブラスの二つの街区の女王が、豪華さを競う
+- メホラナ祭り｜Festival Nacional de la Mejorana：【9月】グアラレの民族音楽と踊りの祭り
+- 黒いキリストの祭り｜Festival of the Black Christ：【10月21日】ポルトベロに紫の衣の巡礼者が集まる
+- 祖国の月（独立記念日）｜Fiestas Patrias：【11月3日】コロンビアからの独立を祝う太鼓の行進
+
+## cuba
+- サンティアゴ・デ・クーバのカーニバル｜Santiago de Cuba Carnival：【7月】太鼓とコンガの行列が続く国内最大のカーニバル
+- レメディオスのパランダ｜Parrandas de Remedios：【12月24日】二つの地区が山車と花火を競う（ユネスコ無形文化遺産）
+- ハバナ国際ジャズ・フェスティバル｜Havana International Jazz Festival：【1月】国内外の音楽家が集まる
+- メーデー｜International Workers' Day：【5月1日】革命広場などで大きな行進が行われる
+※ 2026年は燃料不足などで行事の中止や縮小が起きています。最新の情報を確認してください。
+
+## dominican-republic
+- ドミニカ・カーニバル｜Dominican Carnival：【2月】ラ・ベガなどで、角のある悪魔の仮面が練り歩く
+- 独立記念日｜Independence Day：【2月27日】サント・ドミンゴのパレードとカーニバルの締めくくり
+- メレンゲ・フェスティバル｜Merengue Festival：【夏】国の音楽と踊りの祭り（メレンゲはユネスコ無形文化遺産）
+- アルタグラシアの聖母の日｜Our Lady of Altagracia Day：【1月21日】イグエイの大聖堂に巡礼者が集まる
+
+## caribbean
+- トリニダード・トバゴのカーニバル｜Trinidad and Tobago Carnival：【2〜3月】スチールパンと羽根飾りの衣装の、カリブ海最大の祭り
+- クロップ・オーバー｜Crop Over：【7〜8月】バルバドス。サトウキビの収穫を祝う祭りが起源
+- ジャンカヌー｜Junkanoo：【12月26日・1月1日】バハマ。紙の衣装と牛の鈴、太鼓の行列
+- レゲエ・サムフェスト｜Reggae Sumfest：【7月】ジャマイカ。モンテゴ・ベイの大きなレゲエの祭典
+- アンティグア・カーニバル｜Antigua Carnival：【7〜8月】奴隷解放を記念する夏の祭り
+- スパイスマス｜Spicemas：【8月】グレナダ。体に黒い油を塗った「ジャブ・ジャブ」が歩く
+- セントルシア・ジャズ＆アート・フェスティバル｜Saint Lucia Jazz & Arts Festival：【4〜5月】海辺の公園などで開かれる音楽祭
+- ワールド・クレオール・ミュージック・フェスティバル｜World Creole Music Festival：【10月】ドミニカ国。クレオール音楽の三日間
+- キュラソー・カーニバル｜Curaçao Carnival：【1〜3月】ウィレムスタッドの大行列
+- サン・セバスティアン通り祭り｜Fiestas de la Calle San Sebastián：【1月】プエルトリコ。サンフアン旧市街を埋めつくす祭り
+
 ## peru
 - インティ・ライミ（太陽の祭り）｜Inti Raymi：【6月24日】クスコでインカの太陽神をたたえる儀式を再現
 - カンデラリア祭｜Virgen de la Candelaria：【2月】プーノの民族舞踊の大祭（ユネスコ無形文化遺産）

@@ -1,6 +1,6 @@
 # 世界を旅しよう ／ 世界の国々 旅行ガイド
 
-「[世界史を知ろう（近現代）](https://acojapon-cmyk.github.io/world.history/modern.html)」に載っている国々を中心に、オセアニアなども加えた 114 の国と地域について、
+「[世界史を知ろう（近現代）](https://acojapon-cmyk.github.io/world.history/modern.html)」に載っている国々を中心に、オセアニアやカリブ海の国なども加えた 132 の国と地域について、
 観光スポット・通貨・宗教・ビザ・マナーなど、旅行に必要な情報をまとめるサイトです（日本語）。
 
 - 公開ページ（GitHub Pages 設定後）: https://acojapon-cmyk.github.io/world.tourguide/
