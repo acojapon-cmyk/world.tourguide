@@ -460,6 +460,7 @@ lead: 世界の美しいビーチと海辺のリゾートを、国・地域ご�
 ### リオデジャネイロ州
 - コパカバーナとイパネマ｜Copacabana and Ipanema：【12〜4月】リオデジャネイロの、山と街に挟まれた世界的に有名な浜 [公式観光サイト](https://riotur.rio/en/que_fazer/rio-beaches)
 - ポンタル・ド・アタライア｜Pontal do Atalaia：【12〜4月】リオデジャネイロ州アライアル・ド・カボの、長い階段の先に広がる白砂と青い海（🏆44位） [公式観光サイト](https://www.visitbrasil.com/attractions/pontal-do-atalaia-beach.html)
+- ラボラトリオ・ビーチ（アングラ・ドス・レイス）｜Praia do Laboratório (Angra dos Reis)：【4〜9月】リオデジャネイロ州の、緑に囲まれた透明な海の入り江。隣の原子力発電所が冷却に使った海水で水が温かく、放水口の近くは夏に38〜39℃になることもある。電力会社や専門家は放射能の影響はないと説明。市の中心部から車で約43km、入口に警備があり標識はないので、入れるかを事前に確認 [公式観光サイト](https://visite.angra.rj.gov.br/ponto-turistico/praia-do-laboratorio)
 
 ## colombia
 ### カリブ海沿岸（カルタヘナ・サンタマルタ）
