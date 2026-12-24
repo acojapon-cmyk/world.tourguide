@@ -161,7 +161,7 @@ ${c.extra ? '' : `<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_bla
 // ---------- テーマ別ページ ----------
 // content/themes/<slug>.md … 「## 国のスラッグ」の下に「- 名前｜英語名：説明」（【時期】で始めると時期を強調表示）を並べる
 // 行末に「[公式サイト](URL)」を付けると、説明の下に公式リンクとして表示する
-// 国の見出しの下に「@折りたたみ」と書くと、その国の一覧をまとめてタップで開閉でき、開くと「### 地域名」を選ぶボタンが並ぶ
+// 国の見出しの下に「@折りたたみ」と書くと、その国の一覧をまとめてタップで開閉できる。「@地域ボタン」も書くと、開いた中に「### 地域名」を選ぶボタンが並ぶ
 // このサイトに国ページがない国・地域は「## + 国旗 名前｜英語名」と書くと、最後の「そのほかの国・地域」に並ぶ
 const THEMES = [ // トップページに並ぶ順
   { slug: 'food', icon: '🍽️', name: '世界の食事', sub: '各国の代表的な料理・食べ物', unit: '品', anchor: '食べ物・名物', ph: '料理名・国名で探す（英語でもOK）' },
@@ -192,6 +192,7 @@ const themes = THEMES.filter(t => fs.existsSync(path.join(ROOT, 'content/themes'
     });
     items.notes = s.body.split('\n').map(l => l.trim()).filter(l => l.startsWith('※'));
     items.fold = /^@折りたたみ\s*$/m.test(s.body);
+    items.pick = /^@地域ボタン\s*$/m.test(s.body);
     if (other) others.push({ flag: other[1], name: other[2], en: other[3] || '', items });
     else bySlug.set(s.heading, items);
   }
@@ -207,7 +208,7 @@ function themeCard({ name, en, flag, items, href, unit = '件' }) {
   const who = `<span class="f">${flag}</span>${esc(name)}${en ? ` <small class="en">${esc(en)}</small>` : ''}`;
   return `<li><div class="dishes" data-name="${esc([name, en, ...new Set(items.map(x => x.area).filter(Boolean)), ...items.flatMap(x => [x.name, x.en, x.desc])].join(' '))}">
 ${href ? `<a class="who" href="${href}">${who}</a>` : `<span class="who">${who}</span>`}
-${items.fold ? `<details class="fold"><summary><span>一覧を見る</span><span class="num">${items.length}${esc(unit)}</span></summary>${areaPicker([...new Set(items.map(x => x.area))])}${list}</details>` : list}${items.notes.map(n => `<p class="note">${inline(n)}</p>`).join('')}</div></li>`;
+${items.fold ? `<details class="fold"><summary><span>一覧を見る</span><span class="num">${items.length}${esc(unit)}</span></summary>${items.pick ? areaPicker([...new Set(items.map(x => x.area))]) : ''}${list}</details>` : list}${items.notes.map(n => `<p class="note">${inline(n)}</p>`).join('')}</div></li>`;
 }
 
 function themePage(t) {
