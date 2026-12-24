@@ -83,6 +83,18 @@ function md(body) {
   return html;
 }
 
+// 「#### 地域名」ごとのまとまりを、タップで開閉できるようにする（国ページの先頭に「折りたたみ: 地域」と書いた国だけ）
+function foldAreas(html) {
+  const [lead, ...areas] = html.split('<div class="area">');
+  if (!areas.length) return html;
+  const folds = areas.map(a => {
+    const m = a.match(/^<h3>(.*?)<\/h3>([\s\S]*?)<\/div>([\s\S]*)$/);
+    const n = (m[3].match(/<div class="spot">/g) || []).length;
+    return `<details class="fold"><summary><h3>${m[1]}</h3><span class="num">${n}件</span></summary>${m[2].trim() ? `<div class="fold-lead">${m[2]}</div>` : ''}${m[3]}</details>`;
+  });
+  return `${lead}<p class="wh-tools"><button type="button" data-fold="open">すべて開く</button><button type="button" data-fold="close">すべて閉じる</button></p>\n${folds.join('\n')}`;
+}
+
 // ---------- 共通の枠 ----------
 const ver = f => { let h = 0; for (const x of fs.readFileSync(path.join(ROOT, 'site/assets', f))) h = (h * 31 + x) >>> 0; return h.toString(36); };
 const V = { css: ver('style.css'), js: ver('search.js') };
@@ -132,7 +144,7 @@ function countryPage(slug, c) {
   const facts = FACTS.filter(([k]) => m[k]).map(([k, ic]) =>
     `<div class="fact"><dt>${ic} ${esc(k)}</dt><dd>${inline(m[k])}</dd></div>`).join('\n');
   const toc = c.sections.map((s, i) => `<a href="#s${i}">${SECTION_ICON[s.heading] || '•'} ${esc(s.heading)}</a>`).join('');
-  const secs = c.sections.map((s, i) => `<section id="s${i}" class="sec"><h2>${SECTION_ICON[s.heading] || ''} ${esc(s.heading)}</h2>\n${md(s.body)}</section>`).join('\n');
+  const secs = c.sections.map((s, i) => `<section id="s${i}" class="sec"><h2>${SECTION_ICON[s.heading] || ''} ${esc(s.heading)}</h2>\n${m['折りたたみ'] === '地域' ? foldAreas(md(s.body)) : md(s.body)}</section>`).join('\n');
   // 同じ地域の国
   const near = c.region.countries.filter(([s]) => s !== slug).map(([s, n, f]) =>
     countries.has(s) ? `<a href="../${s}/">${f} ${esc(n)}</a>` : `<span class="soon">${f} ${esc(n)}</span>`).join('');
@@ -154,6 +166,7 @@ ${c.extra ? '' : `<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_bla
 // ---------- テーマ別ページ ----------
 // content/themes/<slug>.md … 「## 国のスラッグ」の下に「- 名前｜英語名：説明」（【時期】で始めると時期を強調表示）を並べる
 // 行末に「[公式サイト](URL)」を付けると、説明の下に公式リンクとして表示する
+// 国の見出しの下に「@折りたたみ」と書くと、その国の一覧を「### 地域名」ごとにタップで開閉できる
 // このサイトに国ページがない国・地域は「## + 国旗 名前｜英語名」と書くと、最後の「そのほかの国・地域」に並ぶ
 const THEMES = [ // トップページに並ぶ順
   { slug: 'food', icon: '🍽️', name: '世界の食事', sub: '各国の代表的な料理・食べ物', unit: '品', anchor: '食べ物・名物', ph: '料理名・国名で探す（英語でもOK）' },
@@ -183,18 +196,29 @@ const themes = THEMES.filter(t => fs.existsSync(path.join(ROOT, 'content/themes'
       return { name, en, area, desc: link ? desc.slice(0, link.index) : desc, link: link && { label: link[1], url: link[2] } };
     });
     items.notes = s.body.split('\n').map(l => l.trim()).filter(l => l.startsWith('※'));
+    items.fold = /^@折りたたみ\s*$/m.test(s.body);
     if (other) others.push({ flag: other[1], name: other[2], en: other[3] || '', items });
     else bySlug.set(s.heading, items);
   }
   return { ...t, meta: doc?.meta || {}, bySlug, others };
 });
 
+// カードの中の1件
+const themeItem = x => `<li data-item="${esc(`${x.name} ${x.en} ${x.desc}`)}"><b>${inline(x.name)}${x.en ? ` <i class="en">${inline(x.en)}</i>` : ''}</b>${x.desc ? `<span>${inline(x.desc).replace(/^【(.+?)】/, '<em class="when">$1</em>')}</span>` : ''}${x.link ? `<a class="official" href="${esc(x.link.url)}" target="_blank" rel="noopener" aria-label="${esc(`${x.name}の${x.link.label}`)}">🔗 ${esc(x.link.label)}</a>` : ''}</li>`;
+
+// 「@折りたたみ」の国の一覧：全体と地域ごとの2段で開閉する
+function foldedList(items, unit) {
+  const areas = [...new Set(items.map(x => x.area))];
+  return `<details class="fold-all"><summary><span>${areas.length} の国・地域を見る</span><span class="num">${items.length}${esc(unit)}</span></summary>
+${areas.map(a => { const list = items.filter(x => x.area === a); return `<details class="fold" data-area="${esc(a)}"><summary><span>${esc(a)}</span><span class="num">${list.length}</span></summary><ul>${list.map(themeItem).join('')}</ul></details>`; }).join('\n')}</details>`;
+}
+
 // 1か国分のカード（href がなければ国名はリンクにしない）
-function themeCard({ name, en, flag, items, href }) {
+function themeCard({ name, en, flag, items, href, unit = '件' }) {
   const who = `<span class="f">${flag}</span>${esc(name)}${en ? ` <small class="en">${esc(en)}</small>` : ''}`;
   return `<li><div class="dishes" data-name="${esc([name, en, ...new Set(items.map(x => x.area).filter(Boolean)), ...items.flatMap(x => [x.name, x.en, x.desc])].join(' '))}">
 ${href ? `<a class="who" href="${href}">${who}</a>` : `<span class="who">${who}</span>`}
-<ul>${items.map((x, i) => `${x.area && x.area !== items[i - 1]?.area ? `<li class="area">📍 ${esc(x.area)}</li>` : ''}<li><b>${inline(x.name)}${x.en ? ` <i class="en">${inline(x.en)}</i>` : ''}</b>${x.desc ? `<span>${inline(x.desc).replace(/^【(.+?)】/, '<em class="when">$1</em>')}</span>` : ''}${x.link ? `<a class="official" href="${esc(x.link.url)}" target="_blank" rel="noopener" aria-label="${esc(`${x.name}の${x.link.label}`)}">🔗 ${esc(x.link.label)}</a>` : ''}</li>`).join('')}</ul>${items.notes.map(n => `<p class="note">${inline(n)}</p>`).join('')}</div></li>`;
+${items.fold ? foldedList(items, unit) : `<ul>${items.map((x, i) => `${x.area && x.area !== items[i - 1]?.area ? `<li class="area">📍 ${esc(x.area)}</li>` : ''}${themeItem(x)}`).join('')}</ul>`}${items.notes.map(n => `<p class="note">${inline(n)}</p>`).join('')}</div></li>`;
 }
 
 function themePage(t) {
@@ -202,7 +226,7 @@ function themePage(t) {
     cards: r.countries.filter(([s]) => t.bySlug.has(s)).map(([s, name, flag]) => {
       const c = countries.get(s);
       const sec = t.anchor ? c.sections.findIndex(x => x.heading === t.anchor) : -1;
-      return themeCard({ name, flag, en: c.meta.name_en || '', items: t.bySlug.get(s), href: `../../countries/${s}/${sec >= 0 ? '#s' + sec : ''}` });
+      return themeCard({ name, flag, en: c.meta.name_en || '', items: t.bySlug.get(s), unit: t.unit, href: `../../countries/${s}/${sec >= 0 ? '#s' + sec : ''}` });
     }) }));
   groups.push({ id: 'others', icon: '🗺️', name: 'そのほかの国・地域', cards: t.others.map(themeCard) });
   const shown = groups.filter(g => g.cards.length);
