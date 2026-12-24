@@ -40,3 +40,26 @@
     });
   });
 })();
+
+// 折りたたみのある国：検索に合うものだけを開いて見せる（テーマ別ページ）
+(function () {
+  var q = document.getElementById('q');
+  var all = document.querySelectorAll('details.fold');
+  if (!q || !all.length) return;
+  q.addEventListener('input', function () {
+    var v = q.value.trim().toLowerCase();
+    all.forEach(function (d) {
+      var items = [].slice.call(d.querySelectorAll('[data-item]'));
+      var hits = items.filter(function (li) { return li.getAttribute('data-item').toLowerCase().indexOf(v) >= 0; });
+      if (!hits.length) hits = items; // 国名だけに合うときは全部見せる
+      items.forEach(function (li) { li.style.display = hits.indexOf(li) >= 0 ? '' : 'none'; });
+      // 合うものがない地域の見出しは隠す
+      d.querySelectorAll('li.area').forEach(function (h) {
+        var shown = false;
+        for (var li = h.nextElementSibling; li && !li.classList.contains('area'); li = li.nextElementSibling) if (li.style.display !== 'none') shown = true;
+        h.style.display = shown ? '' : 'none';
+      });
+      d.open = !!v;
+    });
+  });
+})();
