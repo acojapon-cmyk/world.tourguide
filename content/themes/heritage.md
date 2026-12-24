@@ -1254,6 +1254,46 @@ lead: 各国・地域のユネスコ世界遺産を、地域別・国別にま�
 - テワカン＝クイカトラン渓谷｜Tehuacán-Cuicatlán Valley: originary habitat of Mesoamerica：【複合・2018】柱サボテンの森と古代の農業
 - ウィリクタへ至るウィシャリカの聖地の道｜Wixárika Route through Sacred Sites to Wirikuta (Tatehuarí Huajuyé)：【文化・2025】先住民が歩き継ぐ約500kmの巡礼路
 
+## costa-rica
+- タラマンカ地方－ラ・アミスター保護区群／ラ・アミスター国立公園｜Talamanca Range-La Amistad Reserves / La Amistad National Park：【自然・1983】国境をまたぐ中米有数の原生林（パナマと共同）
+- ココ島国立公園｜Cocos Island National Park：【自然・1997】サメの大群が集まる太平洋の無人島
+- グアナカステ保全地域｜Area de Conservación Guanacaste：【自然・1999】乾燥林から海までつながり、ウミガメの大群が産卵に来る
+- ディキスの石球のある先コロンブス期の首長制集落群｜Precolumbian Chiefdom Settlements with Stone Spheres of the Diquís：【文化・2014】ほぼ完全な丸い石が残るなぞの遺跡
+
+## panama
+- パナマのカリブ海沿岸の要塞群：ポルトベロとサン・ロレンソ｜Fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo：【文化・1980】海賊から財宝を守ったスペインの要塞（危機遺産）
+- ダリエン国立公園｜Darien National Park：【自然・1981】コロンビア国境の熱帯雨林（危険のため観光では行けない）
+- タラマンカ地方－ラ・アミスター保護区群／ラ・アミスター国立公園｜Talamanca Range-La Amistad Reserves / La Amistad National Park：【自然・1990】ケツァールのすむ雲霧林（コスタリカと共同）
+- コイバ国立公園とその海洋保護特別地帯｜Coiba National Park and its Special Zone of Marine Protection：【自然・2005】刑務所の島だったため自然が残ったダイビングの名所
+- パナマの植民地時代の地峡横断ルート｜The Colonial Transisthmian Route of Panamá：【文化・2025】2つの海を結んだ道と旧市街カスコ・ビエホ
+※ 1997年に登録されたパナマ・ビエホとパナマの歴史地区は、2025年登録の「地峡横断ルート」に含まれるようになりました。
+
+## cuba
+- ハバナ旧市街とその要塞群｜Old Havana and its Fortification System：【文化・1982】クラシックカーの走る植民地時代の街
+- トリニダとロス・インヘニオス渓谷｜Trinidad and the Valley de los Ingenios：【文化・1988】砂糖で栄えたパステルカラーの町
+- サンティアゴ・デ・クーバのサン・ペドロ・デ・ラ・ロカ城｜San Pedro de la Roca Castle, Santiago de Cuba：【文化・1997】カリブ海を見下ろす崖の要塞
+- グランマ号上陸記念国立公園｜Desembarco del Granma National Park：【自然・1999】海から段々に上がる石灰岩の台地と崖
+- ビニャーレス渓谷｜Viñales Valley：【文化・1999】丸い岩山が立つタバコの産地
+- キューバ南東部の最初のコーヒー農園の考古学的景観｜Archaeological Landscape of the First Coffee Plantations in the South-East of Cuba：【文化・2000】山の中に残る19世紀の農園跡
+- アレハンドロ・デ・フンボルト国立公園｜Alejandro de Humboldt National Park：【自然・2001】固有の動植物が多い熱帯雨林
+- シエンフエゴスの都市歴史地区｜Urban Historic Centre of Cienfuegos：【文化・2005】フランス系移民が築いた「南の真珠」
+- カマグエイの歴史地区｜Historic Centre of Camagüey：【文化・2008】迷路のような道の古い町
+
+## dominican-republic
+- サント・ドミンゴの植民都市｜Colonial City of Santo Domingo：【文化・1990】新大陸で最初のヨーロッパ人の街
+
+## caribbean
+- 国立歴史公園－シタデル、サン・スーシ、ラミエ｜National History Park – Citadel, Sans Souci, Ramiers：【文化・1982】ハイチ。独立の象徴の巨大な要塞と宮殿跡（現在は渡航できない）
+- モーン・トロワ・ピトン国立公園｜Morne Trois Pitons National Park：【自然・1997】ドミニカ国。煮えたぎる湖と滝の火山地帯
+- ウィレムスタッド歴史地域｜Historic Area of Willemstad, Inner City and Harbour, Curaçao：【文化・1997】キュラソー。パステルカラーのオランダ風の港町（オランダの遺産として登録）
+- ブリムストーン・ヒル要塞国立公園｜Brimstone Hill Fortress National Park：【文化・1999】セントクリストファー・ネーヴィス。丘の上のイギリス軍の要塞
+- ピトン管理地域｜Pitons Management Area：【自然・2004】セントルシア。海からそびえる双子の山
+- ブリッジタウン歴史地区とその要塞｜Historic Bridgetown and its Garrison：【文化・2011】バルバドス。イギリス植民地時代の港町と駐屯地
+- ブルー・アンド・ジョン・クロウ・マウンテンズ｜Blue and John Crow Mountains：【複合・2015】ジャマイカ。逃亡奴隷マルーンが隠れ住んだ山
+- アンティグア海軍造船所と関連考古遺跡群｜Antigua Naval Dockyard and Related Archaeological Sites：【文化・2016】アンティグア・バーブーダ。今も使われる18世紀の造船所
+- ポート・ロイヤルの17世紀の考古遺産群｜The Archaeological Ensemble of 17th Century Port Royal：【文化・2025】ジャマイカ。地震で海に沈んだ海賊の港
+※ プエルトリコの要塞はアメリカ合衆国、マルティニークの火山・森林群はフランスの一覧に載せています。
+
 ## peru
 - クスコ市街｜City of Cuzco：【文化・1983】インカの石組みの上にスペインの町が建つ古都
 - マチュ・ピチュの歴史保護区｜Historic Sanctuary of Machu Picchu：【複合・1983】山の尾根に残るインカの「空中都市」
