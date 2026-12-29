@@ -32,7 +32,7 @@ name_en: Italy
 ### バチカン市国｜Vatican City
 場所：ローマ市内（テヴェレ川西岸）。イタリアとは別の独立国です
 ローマ市内にある世界最小の国（国全体が世界遺産ですが、バチカンの登録なのでイタリアの件数には含みません）。サン・ピエトロ大聖堂とバチカン美術館（ミケランジェロの「最後の審判」があるシスティーナ礼拝堂）は必見です。
-公式：[バチカン美術館](https://www.museivaticani.va/content/museivaticani/en.html)／[サン・ピエトロ大聖堂](https://www.basilicasanpietro.va/en/)
+公式：[バチカン市国](https://vaticanstate.va/en/)／[バチカン美術館](https://www.museivaticani.va/content/museivaticani/en.html)／[サン・ピエトロ大聖堂](https://www.basilicasanpietro.va/en/)
 
 ### ★ アッピア街道｜Via Appia Antica
 場所：ローマ市南部のサン・セバスティアーノ門から南東へ
@@ -50,7 +50,7 @@ name_en: Italy
 ### ★ フィレンツェ｜Florence
 場所：トスカーナ州フィレンツェ（ローマから高速鉄道で約1.5時間）
 ドゥオモ（大聖堂）、ウフィツィ美術館（ボッティチェリ「ヴィーナスの誕生」）、ミケランジェロの「ダビデ像」があるアカデミア美術館など、ルネサンス芸術の中心地です。ドゥオモのクーポラ（丸屋根）は予約制で上れます。
-公式：[ドゥオモ](https://duomo.firenze.it/en/home)／[ウフィツィ美術館](https://www.uffizi.it/en)／[アカデミア美術館](https://www.galleriaaccademiafirenze.it/en/)
+公式：[フィレンツェ観光（イタリア政府観光サイト）](https://www.italia.it/en/tuscany/florence)／[ドゥオモ](https://duomo.firenze.it/en/home)／[ウフィツィ美術館](https://www.uffizi.it/en)／[アカデミア美術館](https://www.galleriaaccademiafirenze.it/en/)
 
 ### ★ ピサ、シエナ、サン・ジミニャーノ｜Pisa, Siena and San Gimignano
 場所：トスカーナ州ピサ、シエナ、サン・ジミニャーノ（いずれもフィレンツェから電車やバスで約1〜1.5時間）
