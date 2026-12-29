@@ -17,6 +17,7 @@ name_en: Greece
 
 ## 概要
 民主政治や哲学、オリンピックが生まれた古代ギリシャ文明の地です。アテネのパルテノン神殿、神託で知られたデルフィ、宙に浮かぶような修道院群メテオラ、そして青と白の街並みが美しいサントリーニ島などエーゲ海の島々が人気です。
+公式：[ギリシャ政府観光局](https://www.visitgreece.gr/)
 
 ## 主な観光スポット
 ギリシャには2026年時点で21件のユネスコ世界遺産があります（下の★印）。2025年に「ミノア文明の宮殿群」、2026年に「オリンポス山とその周辺」が登録されました。
@@ -27,28 +28,34 @@ name_en: Greece
 ### ★ アクロポリス｜Acropolis
 場所：アッティカ地方アテネ
 丘の上に建つパルテノン神殿は古代ギリシャ建築の最高傑作。ふもとのアクロポリス博物館もあわせて見学しましょう。夏は朝一番がおすすめで、入場は時間指定のチケット制です。
+公式：[アクロポリス博物館](https://www.theacropolismuseum.gr/en)
 
 ### アテネ市内｜Athens City
 場所：アテネ市中心部（シンタグマ広場周辺）
 古代アゴラ、国立考古学博物館、国会議事堂前の衛兵交代、プラカ地区の路地やリカヴィトスの丘からの夜景など。
+公式：[アテネ観光](https://www.thisisathens.org/)／[国立考古学博物館](https://www.namuseum.gr/en/)
 
 ### スニオン岬のポセイドン神殿｜Temple of Poseidon at Cape Sounion
 場所：アッティカ地方スニオン（アテネから約70km、車で約1.5時間）
 エーゲ海を見下ろす岬に建つ神殿。夕日の名所で、アテネから半日ツアーで行けます。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/en/mainland/Attika/Sounio)
 
 ### ★ ダフニ修道院、オシオス・ルカス修道院、ヒオス島のネア・モニ修道院｜Monasteries of Daphni, Hosios Loukas and Nea Moni of Chios
 場所：アテネ西郊ハイダリ（ダフニ）、ボイオティア地方（オシオス・ルカス）、ヒオス島（ネア・モニ）
 金色のモザイクで飾られたビザンティン時代の修道院群です。
+公式：[世界遺産の一覧（ギリシャ政府観光局）](https://www.visitgreece.gr/experiences/culture/archaeological-sites-and-monuments/unesco-world-heritage-sites/)
 
 #### 中部ギリシャ
 
 ### ★ デルフィ遺跡｜Archaeological Site of Delphi
 場所：中部ギリシャ地方デルフィ（アテネからバスで約3時間）
 アポロンの神託所があった聖地。山の斜面に神殿、劇場、競技場が残ります。アテネから日帰りできます。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/experiences/culture/archaeological-sites-and-monuments/archaeological-site-of-delphi/)
 
 ### ★ メテオラ｜Meteora
 場所：テッサリア地方カランバカ（アテネから電車で約4〜5時間）
 切り立った奇岩の頂上に修道院が建つ驚きの景観。修道院は曜日ごとに休みが異なるので、事前に確認しましょう。
+公式：[世界遺産の一覧（ギリシャ政府観光局）](https://www.visitgreece.gr/experiences/culture/archaeological-sites-and-monuments/unesco-world-heritage-sites/)
 
 #### ペロポネソス半島
 アテネから南西へ。古代遺跡が多く、車で回るのが便利です。
@@ -56,26 +63,32 @@ name_en: Greece
 ### ナフプリオ｜Nafplio
 場所：ペロポネソス地方ナフプリオ（アテネからバスで約2.5時間）
 近代ギリシャ最初の首都で、ベネチア時代の要塞と美しい旧市街がある港町。ペロポネソス半島観光の拠点になります。
+公式：[ナフプリオ市](https://www.nafplio.gr/en/)
 
 ### ★ ミケーネとティリンス｜Mycenae and Tiryns
 場所：ペロポネソス地方ミキネス（ナフプリオから約25km）、ティリンス（ナフプリオから約4km）
 トロイ戦争の伝説のアガメムノン王の都ミケーネ。獅子の門や円形墓が残ります。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/experiences/culture/archaeological-sites-and-monuments/archaeological-site-of-mycenae/)
 
 ### ★ エピダウロスの古代劇場｜Ancient Theatre of Epidaurus
 場所：ペロポネソス地方リゴリオ（ナフプリオから約30km）
 音響効果が抜群で、舞台でコインを落とした音が最上段まで聞こえるといわれます。夏には古代劇の公演も行われます。
+公式：[ペロポネソスの世界遺産（ギリシャ政府観光局）](https://www.visitgreece.gr/en/inspirations/unesco-monuments-in-the-peloponnese)
 
 ### ★ ミストラ｜Mystras
 場所：ペロポネソス地方スパルタ近郊（スパルタから約6km）
 山の斜面にビザンティン帝国末期の教会や宮殿の廃墟が広がる城塞都市です。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/experiences/culture/archaeological-sites-and-monuments/archaeological-site-of-mystra/)
 
 ### ★ オリンピア遺跡｜Archaeological Site of Olympia
 場所：西ギリシャ地方アルハエア・オリンピア（アテネから車で約3.5時間）
 古代オリンピック発祥の地。オリンピックの聖火の採火式が行われる場所です。
+公式：[ペロポネソスの世界遺産（ギリシャ政府観光局）](https://www.visitgreece.gr/en/inspirations/unesco-monuments-in-the-peloponnese)
 
 ### ★ バッサイのアポロン・エピクリオス神殿｜Temple of Apollo Epicurius at Bassae
 場所：ペロポネソス地方アンダリツェナ近郊の山中（オリンピアから車で約1.5時間）
 ペロポネソス半島の山中に建つ神殿で、ギリシャで最初に世界遺産に登録されました。保護のためテントで覆われています。
+公式：[世界遺産の一覧（ギリシャ政府観光局）](https://www.visitgreece.gr/experiences/culture/archaeological-sites-and-monuments/unesco-world-heritage-sites/)
 
 #### 北部ギリシャ
 第2の都市テッサロニキが拠点。アテネから電車で約4時間20分です。
@@ -83,10 +96,12 @@ name_en: Greece
 ### ★ テッサロニキ｜Thessaloniki
 場所：中央マケドニア地方テッサロニキ
 ギリシャ第2の都市。ローマ時代のガレリウスの凱旋門や、初期キリスト教・ビザンティン時代の教会群が世界遺産です。
+公式：[マケドニア地方（ギリシャ政府観光局）](https://www.visitgreece.gr/en/mainland/macedonia)
 
 ### ★ ヴェルギナ（古代アイガイ）とフィリッピ｜Vergina (Aigai) and Philippi
 場所：中央マケドニア地方ヴェルギナ（テッサロニキから約75km）、東マケドニア地方フィリッピ（カヴァラから約15km）
 アレクサンドロス大王の父フィリッポス2世の墓がある古代マケドニア王国の都と、使徒パウロが訪れた古代都市の遺跡です。
+公式：[世界遺産の一覧（ギリシャ政府観光局）](https://www.visitgreece.gr/experiences/culture/archaeological-sites-and-monuments/unesco-world-heritage-sites/)
 
 ### ★ オリンポス山｜Mount Olympus
 場所：中央マケドニア地方・テッサリア地方（拠点はリトホロ。テッサロニキから約90km）
@@ -95,6 +110,7 @@ name_en: Greece
 ### ★ ザゴリの文化的景観｜Zagori Cultural Landscape
 場所：イピロス地方ザゴリ（ヨアニナから約30〜50km）
 北部の山岳地帯に石造りの村と石橋が点在する地域。ヴィコス渓谷のハイキングが人気です。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/en/mainland/epirus/zagori)
 
 ### ★ アトス山｜Mount Athos
 場所：中央マケドニア地方ハルキディキ半島（ウラノポリから船で。入山は男性のみ・要許可）
@@ -106,36 +122,44 @@ name_en: Greece
 ### サントリーニ島｜Santorini
 場所：キクラデス諸島サントリーニ島（アテネから飛行機で約45分、フェリーで約5〜8時間）
 断崖に白い家と青いドームの教会が並び、イアの夕日は世界的に有名です。クルーズ船の寄港日は非常に混雑します。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/islands/cyclades/santorini/)／[サントリーニ市（ギリシャ語）](https://www.thira.gov.gr/)
 
 ### ミコノス島｜Mykonos
 場所：キクラデス諸島ミコノス島（アテネから飛行機で約40分、フェリーで約2.5〜5時間）
 風車と白い街並み、リトル・ヴェニスの夕日、にぎやかなビーチで知られる島です。
+公式：[ミコノス市](https://mykonos.gr/en/)
 
 ### ★ デロス島｜Delos
 場所：キクラデス諸島デロス島（ミコノス島から船で約30分）
 ミコノス島から船で約30分。アポロンとアルテミスの生誕地とされる聖地で、島全体が遺跡になっています。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/islands/cyclades/delos/)
 
 ### ★ パトモス島｜Patmos
 場所：ドデカネス諸島パトモス島（アテネからフェリーで約7〜8時間）
 使徒ヨハネが「ヨハネの黙示録」を書いたとされる洞窟と、聖ヨハネ修道院がある島です。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/islands/dodecanese/patmos/)
 
 ### ★ ロードス島｜Rhodes
 場所：ドデカネス諸島ロードス島（アテネから飛行機で約1時間）
 聖ヨハネ騎士団が築いた中世の城壁都市が残る島。白い家並みのリンドスも美しいです。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/islands/dodecanese/rhodes/)
 
 ### ★ サモス島｜Samos
 場所：北エーゲ諸島サモス島（アテネから飛行機で約50分）
 数学者ピタゴラスの生誕地。古代の港町ピタゴリオとヘラ神殿の遺跡が世界遺産です。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/islands/northeastern-aegean-islands/samos/)
 
 ### ★ クレタ島｜Crete
 場所：クレタ島（イラクリオン、ハニアなど。アテネから飛行機で約50分）
 ギリシャ最大の島。2025年に「ミノア文明の宮殿群」として世界遺産に登録された、クノッソス宮殿、ファイストス、マリアなどの遺跡があります。ピンク色の砂のエラフォニシ・ビーチや、サマリア渓谷のハイキングも人気です。
+公式：[クレタ島観光](https://www.incrediblecrete.gr/en/)／[イラクリオン考古学博物館](https://www.heraklionmuseum.gr/en/)
 
 #### イオニア海の島
 
 ### ★ コルフ島｜Corfu
 場所：イオニア諸島コルフ島（ケルキラ。アテネから飛行機で約1時間）
 イオニア海に浮かぶ緑豊かな島。ベネチアやイギリスの影響を受けた旧市街が世界遺産です。
+公式：[ギリシャ政府観光局の紹介](https://www.visitgreece.gr/islands/ionian-islands/corfu/)
 
 ## お祭り
 ギリシャ正教の祭りが一年の中心で、特に復活祭はクリスマス以上に大切にされます。夏には村ごとに守護聖人の祭り「パニギリ」が開かれ、夜通しの音楽と踊り、料理で誰でも歓迎してくれます。日程は年によって変わり、正教会の復活祭はカトリックの復活祭と日付がずれることが多いので、旅行前に必ず確認してください。
@@ -165,20 +189,24 @@ name_en: Greece
 ### アテネ・エピダウロス・フェスティバル｜Athens Epidaurus Festival
 場所：アテネのアクロポリスのふもとのヘロディス・アッティコス音楽堂、ペロポネソス半島のエピダウロス古代劇場
 6〜8月。約2000年前の劇場で、古代ギリシャ悲劇やオペラ、コンサートが上演されます。満天の星の下での観劇は格別です。
+公式：[アテネ・エピダウロス祭](https://aefestival.gr/?lang=en)
 
 #### ペロポネソス半島・中部
 ### パトラ・カーニバル｜Patras Carnival
 場所：ペロポネソス半島北部パトラ
 1月下旬〜2・3月（清浄の月曜日の前日が最終日）。ギリシャ最大のカーニバルで、巨大な山車と数万人の仮装パレード、最終夜のカーニバルの王の人形を燃やす儀式が見どころです。
+公式：[パトラ・カーニバル](https://www.carnivalpatras.gr/en/)
 
 ### カラマタ国際ダンス・フェスティバル｜Kalamata International Dance Festival
 場所：ペロポネソス半島南部カラマタ
 7月。現代ダンスの国際的な祭典です。カラマタはオリーブで有名な町です。
+公式：[カラマタ国際ダンスフェスティバル](https://kalamatadancefestival.gr/en/)
 
 #### 北部ギリシャ
 ### テッサロニキ国際映画祭とディミトリア祭｜Thessaloniki International Film Festival and Dimitria
 場所：テッサロニキ
 11月の映画祭は南東ヨーロッパ有数の規模。10月26日は町の守護聖人、聖ディミトリオスの日で、9〜10月には芸術祭「ディミトリア」が開かれます。
+公式：[テッサロニキ国際映画祭](https://www.filmfestival.gr/en/)
 
 ### アナステナリア（火渡り）｜Anastenaria
 場所：中央マケドニア地方セレス県アギア・エレニ村、ランガダス など
@@ -204,11 +232,13 @@ name_en: Greece
 ### クレタ島のレシムノ・カーニバル｜Rethymno Carnival
 場所：クレタ島レシムノ
 2〜3月。クレタ島最大のカーニバルで、ヴェネツィア時代の旧市街で宝探しゲームやパレードが行われます。クレタ島では夏に村ごとのワイン祭りやパニギリも開かれ、伝統楽器リラの音楽と踊りが楽しめます。
+公式：[レシムノ観光](https://www.rethymno.gr/en/)
 
 #### イオニア海の島
 ### コルフ島の復活祭｜Easter in Corfu
 場所：イオニア諸島コルフ島（ケルキラ旧市街）
 4〜5月の聖週間。ギリシャで最も華やかな復活祭といわれ、楽団の行進と、聖土曜日の朝11時に旧市街の窓から一斉に素焼きの壺を投げ落とす「ボティデス」が見どころです。島の守護聖人・聖スピリドンの遺体を運ぶ行列も年に4回行われます。
+公式：[ギリシャ政府観光局の紹介（コルフ島）](https://www.visitgreece.gr/islands/ionian-islands/corfu/)
 
 ## 知っておくべきこと
 - 主要遺跡では入場者数を時間帯で管理する仕組みがあり、オンライン予約が便利です。
