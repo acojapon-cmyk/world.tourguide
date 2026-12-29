@@ -262,7 +262,7 @@ function heritagePage(t) {
   const total = num['文化'] + num['自然'] + num['複合'];
   const body = `
 <nav class="crumbs"><a href="../../">トップ</a> › テーマ別 › ${esc(t.name)}</nav>
-<div class="intro theme"><h1>${t.icon} ${esc(t.meta.title || t.name)}</h1><p>${inline(t.meta.lead || '')}</p><p class="small-w">${t.bySlug.size} の国と地域 ／ のべ ${total} 件（文化遺産 ${num['文化']}・自然遺産 ${num['自然']}・複合遺産 ${num['複合']}）。2026年の新規登録まで反映しています。複数の国で共同登録された遺産は、それぞれの国に載せています。年は、その国での登録年です。</p><a class="intro-link" href="https://whc.unesco.org/en/list/" target="_blank" rel="noopener">🔗 ユネスコ公式 世界遺産リスト（英語）</a></div>
+<div class="intro theme"><h1>${t.icon} ${esc(t.meta.title || t.name)}</h1><p>${inline(t.meta.lead || '')}</p><p class="small-w">${t.bySlug.size} の国と地域 ／ のべ ${total} 件（文化遺産 ${num['文化']}・自然遺産 ${num['自然']}・複合遺産 ${num['複合']}）。2026年の新規登録まで反映しています。複数の国で共同登録された遺産は、それぞれの国に載せています。年は、その国での登録年です。</p><p class="intro-links"><a class="intro-link" href="https://whc.unesco.org/en/list/" target="_blank" rel="noopener">🔗 ユネスコ公式 世界遺産リスト（英語）</a><a class="intro-link" href="https://pamon.sekaken.jp" target="_blank" rel="noopener">🔗 世界遺産ナビ pamon（日本語）</a></p></div>
 <div class="search"><input type="search" id="q" placeholder="${esc(t.ph)}" aria-label="${esc(t.ph)}"></div>
 <nav class="regions-nav">${shown.map(({ r }) => `<a href="#${r.id}">${r.icon} ${esc(r.name)}</a>`).join('')}</nav>
 <p class="wh-tools"><button type="button" id="wh-open">すべて開く</button><button type="button" id="wh-close">すべて閉じる</button></p>
