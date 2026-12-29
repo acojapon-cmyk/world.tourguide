@@ -65,6 +65,8 @@ function md(body) {
     }
     const loc = t.match(/^場所[：:]\s*(.+)$/);
     if (loc) { flush(); out.push(`<p class="loc">📍 ${inline(loc[1])}</p>`); continue; }
+    const site = t.match(/^公式[：:]\s*(\[.+)$/); // 「公式：[名前](URL)／[名前](URL)」→ カードの下に公式サイトのリンクを並べる
+    if (site) { flush(); out.push(`<p class="official">🔗 公式サイト：${inline(site[1])}</p>`); continue; }
     const h3 = t.match(/^###\s+(.+)$/);
     if (h3) { // 「### 名称｜English name」→ 英語名を小さく併記
       flush();
