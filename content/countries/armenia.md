@@ -17,6 +17,7 @@ name_en: Armenia
 
 ## 概要
 コーカサス地方の内陸国で、ノアの方舟が流れ着いたとされるアララト山を望む国です。西暦301年にキリスト教を国教とし、山あいに古い修道院が数多く残ります。首都エレバンは「ピンクの街」と呼ばれる凝灰岩の建物が並ぶ街です。
+公式：[アルメニア観光公式サイト](https://armenia.travel/)
 
 ## 主な観光スポット
 アルメニアには2026年時点で3件のユネスコ世界遺産があります（下の★印）。
@@ -27,24 +28,29 @@ name_en: Armenia
 ### エレバン｜Yerevan
 場所：エレバン（首都）
 「ピンクの町」と呼ばれる首都。巨大な階段の芸術施設カスケード、ブランデー工場、古文書館マテナダラン、虐殺記念館があります。晴れた日には市内からアララト山が見えます。
+公式：[エレバン観光](https://visityerevan.am/en)
 
 ### ★ エチミアジンの大聖堂と教会群、及びズヴァルトノツの考古遺跡｜Cathedral and Churches of Echmiatsin and the Archaeological Site of Zvartnots
 場所：アルマヴィル地方ヴァガルシャパト（エレバンから約20km）
 世界で初めてキリスト教を国教にしたアルメニアの、使徒教会の総本山エチミアジン大聖堂と、7世紀の円形大聖堂の遺跡ズヴァルトノツが含まれます。エレバンから近いです。
+公式：[エチミアジン大聖堂（アルメニア使徒教会）](https://www.armenianchurch.org/en)
 
 ### ★ ゲガルド修道院とアザト川上流域｜Monastery of Geghard and the Upper Azat Valley
 場所：コタイク地方ゴガルド近郊（エレバンから約40km、ガルニ神殿の先）
 岩山をくり抜いて造られた修道院。近くの1世紀のギリシャ風神殿ガルニ神殿とセットで日帰りするのが定番です。
+公式：[教会と修道院（アルメニア観光委員会）](https://armenia.travel/places-to-go/top-churches-monasteries/)
 
 ### ホル・ヴィラップ修道院｜Khor Virap Monastery
 場所：アララト地方ルサラト近郊（エレバンから約45km）
 アララト山を背景に建つ修道院で、アルメニアを代表する景色です。
+公式：[教会と修道院（アルメニア観光委員会）](https://armenia.travel/places-to-go/top-churches-monasteries/)
 
 #### 北部
 
 ### セヴァン湖｜Lake Sevan
 場所：ゲガルクニク地方セヴァン（エレバンから約65km）
 標高約1,900mにある湖で、半島に建つセヴァン修道院からの眺めが美しいです。
+公式：[アルメニアの絶景（観光公式サイト）](https://armenia.travel/articles/armenias-11-most-beautiful-landscapes/)
 
 ### ディリジャン｜Dilijan
 場所：タヴシュ地方ディリジャン（エレバンから約100km）
@@ -53,16 +59,19 @@ name_en: Armenia
 ### ★ ハフパットとサナヒンの修道院群｜Monasteries of Haghpat and Sanahin
 場所：ロリ地方アラヴェルディ近郊（エレバンから車で約3時間）
 北部のデベド川の渓谷にある10〜13世紀の修道院群。石の十字架「ハチュカル」が多く残ります。
+公式：[教会と修道院（アルメニア観光委員会）](https://armenia.travel/places-to-go/top-churches-monasteries/)
 
 #### 南部
 
 ### ノラヴァンク修道院｜Noravank Monastery
 場所：ヴァヨツ・ゾル地方アレニ近郊（エレバンから約120km）
 赤い岩山の渓谷に建つ修道院で、外階段のある2階建ての聖堂が独特です。
+公式：[教会と修道院（アルメニア観光委員会）](https://armenia.travel/places-to-go/top-churches-monasteries/)
 
 ### タテヴ修道院｜Tatev Monastery
 場所：シュニク地方タテヴ（エレバンから車で約4.5時間）
 深い渓谷の崖の上に建つ修道院で、世界最長級のロープウェー「タテヴの翼」で向かいます。
+公式：[タテヴの翼（ロープウェイ）](https://www.tatever.am/en)
 
 ## 知っておくべきこと
 - アゼルバイジャンとの国境付近には近づかないでください。

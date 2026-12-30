@@ -17,6 +17,7 @@ name_en: Hungary
 
 ## 概要
 アジア系の遊牧民マジャル人が建てた国で、ヨーロッパの中で独特の言語と文化を持ちます。ドナウ川をはさむブダとペストからなる首都ブダペストは「ドナウの真珠」と呼ばれ、夜景の美しさは格別です。温泉大国としても知られます。
+公式：[ハンガリー観光](https://visithungary.com/)
 
 ## 主な観光スポット
 ハンガリーには2026年時点で8件のユネスコ世界遺産があります（下の★印）。
@@ -27,10 +28,12 @@ name_en: Hungary
 ### ★ ブダペスト（ドナウ河岸、ブダ城地区、アンドラーシ通り）｜Budapest (Banks of the Danube, Buda Castle Quarter, Andrássy Avenue)
 場所：ブダペスト（首都）
 ドナウ川をはさむ「ドナウの真珠」。ブダ城と漁夫の砦、くさり橋、ネオゴシック様式の国会議事堂、ヨーロッパ大陸初の地下鉄が走るアンドラーシ通りが登録範囲です。夜景は特に美しいです。
+公式：[ブダペスト観光](https://www.budapestinfo.hu/en/)
 
 ### セーチェーニ温泉・ゲッレールト温泉｜Széchenyi and Gellért Baths
 場所：ブダペスト市内（セーチェーニは市民公園、ゲッレールトはドナウ川西岸）
 ブダペストは「温泉の都」。黄色い宮殿のようなセーチェーニ温泉の屋外プールや、アールヌーボー様式のゲッレールト温泉が人気です。水着を持って行きましょう。
+公式：[セーチェーニ温泉](https://www.szechenyibath.hu/)／[ブダペスト温泉公社](https://www.budapestgyogyfurdoi.hu/en)
 
 ### ドナウベンド｜Danube Bend
 場所：ペシュト県センテンドレ、ヴィシェグラード、コマーロム・エステルゴム県エステルゴム（ブダペストから約20〜50km）
@@ -39,20 +42,24 @@ name_en: Hungary
 ### ローマ帝国の国境線―ドナウのリメス（西部分）｜Frontiers of the Roman Empire – The Danube Limes (Western Segment)
 場所：ドナウ川沿い（ブダペストのアクインクム遺跡など）
 ドナウ川沿いに残るローマ帝国の国境の砦跡で、ブダペストのアクインクム遺跡などが含まれます。
+公式：[ハンガリーの世界遺産（ハンガリー政府観光局）](https://visithungary.com/en/places-to-go/world-heritage-sites)
 
 ### ★ ホッローケー｜Hollókő
 場所：ノーグラード県ホッローケー（ブダペストから約100km）
 伝統的な白壁の農家が残るパローツ人の村。復活祭の祭りでは民族衣装の人々でにぎわいます。
+公式：[ハンガリーの世界遺産（ハンガリー政府観光局）](https://visithungary.com/en/places-to-go/world-heritage-sites)
 
 #### 西部
 
 ### ★ パンノンハルマの千年の歴史をもつベネディクト会修道院｜Millenary Benedictine Abbey of Pannonhalma
 場所：ジェール・モション・ショプロン県パンノンハルマ（ジェールから約20km）
 996年創設の修道院で、今も修道士が暮らします。図書館と自家製ワインが有名です。
+公式：[パンノンハルマ修道院](https://pannonhalmifoapatsag.hu/en/)
 
 ### ★ フェルトゥー湖／ノイジードラー湖の文化的景観｜Fertő / Neusiedlersee Cultural Landscape
 場所：ジェール・モション・ショプロン県（ショプロン近郊のフェルトゥード）
 オーストリアとまたがる湖とその周辺の景観。近くにエステルハージ宮殿があります。
+公式：[ハンガリーの世界遺産（ハンガリー政府観光局）](https://visithungary.com/en/places-to-go/world-heritage-sites)
 
 ### バラトン湖｜Lake Balaton
 場所：ヴェスプレーム県・ショモジ県など（ブダペストから電車で約1.5〜2時間）
@@ -61,6 +68,7 @@ name_en: Hungary
 ### ★ ペーチ（ソピアナエ）の初期キリスト教墓所｜Early Christian Necropolis of Pécs (Sopianae)
 場所：バラニャ県ペーチ（ブダペストから電車で約3時間）
 ローマ時代の4世紀の地下墓所群。ペーチはモスクを改装した教会やジョルナイ陶器でも知られる町です。
+公式：[ペーチの世界遺産](https://www.vilagoroksegpecs.hu/en)
 
 #### 東部
 大平原（プスタ）とワイン産地の地域です。
@@ -68,18 +76,22 @@ name_en: Hungary
 ### エゲル｜Eger
 場所：ヘヴェシュ県エゲル（ブダペストから電車で約2時間）
 エゲル城とミナレット、「エグリ・ビカヴェール（雄牛の血）」という赤ワインで有名な町です。
+公式：[エゲル観光](https://visiteger.com/en)
 
 ### ★ アグテレク・カルストとスロバキア・カルストの洞窟群｜Caves of Aggtelek Karst and Slovak Karst
 場所：ボルショド・アバウーイ・ゼンプレーン県アグテレク（ブダペストから車で約3時間）
 スロバキアとまたがる鍾乳洞群。中でもバラドラ洞窟は全長25km以上で、内部でコンサートが開かれることもあります。
+公式：[ハンガリーの世界遺産（ハンガリー政府観光局）](https://visithungary.com/en/places-to-go/world-heritage-sites)
 
 ### ★ トカイワイン産地の歴史的文化的景観｜Tokaj Wine Region Historic Cultural Landscape
 場所：ボルショド・アバウーイ・ゼンプレーン県トカイ（ブダペストから電車で約2.5〜3時間）
 貴腐ワイン「トカイ・アスー」の産地。ワイン貯蔵の地下セラーを見学できます。
+公式：[ハンガリーの世界遺産（ハンガリー政府観光局）](https://visithungary.com/en/places-to-go/world-heritage-sites)
 
 ### ★ ホルトバージ国立公園－プスタ｜Hortobágy National Park – the Puszta
 場所：ハイドゥー・ビハール県ホルトバージ（デブレツェンから約40km）
 大平原「プスタ」の牧畜文化が残る地。馬術ショーや灰色牛、らせん角の羊ラツカを見られます。
+公式：[ホルトバージ国立公園](https://www.hnp.hu/en)
 
 ## 知っておくべきこと
 - 公共交通は乗る前に切符の打刻が必要です。抜き打ち検札があります。

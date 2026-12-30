@@ -156,7 +156,7 @@ ${c.extra ? '' : `<a class="btn" href="${HISTORY_BASE}${slug}.html" target="_bla
 <a class="btn alt" href="${MOFA}" target="_blank" rel="noopener">⚠️ 外務省 海外安全ホームページ</a>
 </section>
 <section class="near"><h2>${c.region.icon} ${esc(c.region.name)}のほかの国</h2><div class="chips">${near}</div></section>`;
-  const summary = (c.sections.find(s => s.heading === '概要')?.body || '').replace(/\s+/g, '').slice(0, 110);
+  const summary = (c.sections.find(s => s.heading === '概要')?.body || '').replace(/^公式[：:].*$/gm, '').replace(/\s+/g, '').slice(0, 110);
   return page({ title: `${c.name}の旅行ガイド｜${SITE_NAME}`, base: '../../', body, desc: summary });
 }
 

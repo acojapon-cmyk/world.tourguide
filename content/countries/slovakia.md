@@ -17,6 +17,7 @@ name_en: Slovakia
 
 ## 概要
 1993年にチェコと分かれて独立した国で、国土の多くを山と森が占めます。ドナウ川沿いのコンパクトな首都ブラチスラバ、中欧最大級の城跡スピシュ城、高山の景色が美しいタトラ山地など、自然と古城の旅が楽しめます。
+公式：[スロバキア観光（観光スポーツ省）](https://slovakia.travel/en)
 
 ## 主な観光スポット
 スロバキアには2026年時点で8件のユネスコ世界遺産があります（下の★印）。
@@ -27,6 +28,7 @@ name_en: Slovakia
 ### ブラチスラバ｜Bratislava
 場所：ブラチスラバ（首都）
 ドナウ川沿いのコンパクトな首都。白い四角いブラチスラバ城、旧市街の銅像めぐり（マンホールから顔を出す「チュミル」像など）、UFO橋の展望台が見どころ。ウィーンから電車やバスで約1時間です。
+公式：[ブラチスラバ観光](https://www.visitbratislava.com/)
 
 ### ★ ローマ帝国の国境線―ドナウのリメス（西部分）｜Frontiers of the Roman Empire – The Danube Limes (Western Segment)
 場所：ブラチスラバ市ルソフツェ（ゲルラータ）、コマールノ近郊のイジャ
@@ -37,14 +39,17 @@ name_en: Slovakia
 ### ボイニツェ城｜Bojnice Castle
 場所：トレンチーン県ボイニツェ（ブラチスラバから車で約2時間）
 おとぎ話のような尖塔をもつ城で、毎春に「幽霊の祭り」が開かれます。
+公式：[ボイニツェ城](https://www.bojnicecastle.sk/en/)
 
 ### ★ バンスカー・シュティアヴニツァ歴史都市と近隣の技術的建造物｜Historic Town of Banská Štiavnica and the Technical Monuments in its Vicinity
 場所：バンスカー・ビストリツァ県バンスカー・シュティアヴニツァ（ブラチスラバから車で約2.5時間）
 中世に銀の採掘で栄えた鉱山都市。山あいの斜面に家々が並び、旧鉱山や採鉱用のため池も残ります。
+公式：[スロバキアの世界遺産（スロバキア観光局）](https://slovakia.travel/en/unesco-cultural-heritage)
 
 ### ★ ヴルコリニェツ｜Vlkolínec
 場所：ジリナ県ルジョンベロク近郊（ルジョンベロクから約7km）
 丸太造りのカラフルな民家が45軒ほど残る山村。今も人が暮らしています。
+公式：[スロバキアの世界遺産（スロバキア観光局）](https://slovakia.travel/en/unesco-cultural-heritage)
 
 #### 東部（タトラ山地・スピシュ地方）
 山岳リゾートと中世の町が集まる地域。ポプラト・タトリへはブラチスラバから電車で約4時間です。
@@ -52,30 +57,37 @@ name_en: Slovakia
 ### 高タトラ山地｜High Tatras
 場所：プレショウ県（拠点はポプラト、スターリー・スモコヴェツ）
 スロバキアとポーランドにまたがる険しい山岳地帯で、ハイキングやスキーの名所。氷河湖シュトルブスケー・プレソやロムニツキー峰へのロープウェーが人気です。
+公式：[高タトラ地方観光](https://www.regiontatry.sk/en/)／[タトラのロープウェー（TMR）](https://www.vt.sk/en/)
 
 ### スロバキア・パラダイス国立公園｜Slovak Paradise National Park
 場所：コシツェ県・プレショウ県（拠点はポドレスォク、ポプラトから約20km）
 渓谷を、はしごや鎖をつたって滝沿いに登る冒険的なハイキングで知られます。
+公式：[スロバキア・パラダイス国立公園](https://npslovenskyraj.sk/en/)
 
 ### ★ レヴォチャ、スピシュ城と関連する文化財｜Levoča, Spišský Hrad and the Associated Cultural Monuments
 場所：プレショウ県レヴォチャ、スピシュスケー・ポドフラジエ（ポプラトから約30〜45km）
 中欧最大級の城跡スピシュ城と、世界一高い木造ゴシック祭壇（18.6m）がある聖ヤコブ教会のあるレヴォチャの町が含まれます。
+公式：[スロバキアの世界遺産（スロバキア観光局）](https://slovakia.travel/en/unesco-cultural-heritage)
 
 ### ★ バルデヨフ市街保護区｜Bardejov Town Conservation Reserve
 場所：プレショウ県バルデヨフ（プレショウから約45km）
 ゴシックやルネサンスの家々が広場を囲む中世の町。ユダヤ人地区の遺構も残ります。
+公式：[スロバキアの世界遺産（スロバキア観光局）](https://slovakia.travel/en/unesco-cultural-heritage)
 
 ### ★ カルパティア山地のスロバキア領の木造教会群｜Wooden Churches of the Slovak Part of the Carpathian Mountain Area
 場所：プレショウ県・コシツェ県などの8か所（ボドルジャル、フロンセクなど）
 カトリック、プロテスタント、ギリシャ・カトリックの木造教会8つ。釘を使わない独特の建築です。
+公式：[スロバキアの世界遺産（スロバキア観光局）](https://slovakia.travel/en/unesco-cultural-heritage)
 
 ### ★ カルパティア山脈とヨーロッパ各地の古代及び原生ブナ林｜Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe
 場所：プレショウ県ポロニニ国立公園など（ポーランド・ウクライナ国境近く）
 東部ポロニニ国立公園などのブナ林が含まれます。
+公式：[世界遺産のブナ林](https://www.europeanbeechforests.org/)
 
 ### ★ アグテレク・カルストとスロバキア・カルストの洞窟群｜Caves of Aggtelek Karst and Slovak Karst
 場所：コシツェ県・バンスカー・ビストリツァ県のスロバキア・カルスト（ドブシナ氷穴はポプラトから約40km）
 ハンガリーとまたがる洞窟群。氷の洞窟ドブシンスカー（ドブシナ氷穴）も近くにあり、夏でも氷が見られます。
+公式：[スロバキア洞窟管理局](http://www.ssj.sk/en)
 
 ## 知っておくべきこと
 - 都市間の移動は鉄道とバスが便利です。

@@ -27,10 +27,12 @@ name_en: Russia
 ### ★ モスクワのクレムリンと赤の広場｜Kremlin and Red Square, Moscow
 場所：モスクワ市中心部
 赤い城壁の中に大聖堂や武器庫博物館が並ぶクレムリンと、色とりどりの玉ねぎ屋根をもつ聖ワシリイ大聖堂が建つ赤の広場。
+公式：[モスクワ・クレムリン博物館群](https://www.kreml.ru/en-Us/museums-moscow-kremlin/)
 
 ### ボリショイ劇場とモスクワの地下鉄｜Bolshoi Theatre and the Moscow Metro
 場所：モスクワ市中心部（劇場広場。地下鉄は市内全域）
 バレエの殿堂ボリショイ劇場と、宮殿のような装飾の地下鉄駅めぐりもモスクワの名物です。
+公式：[ボリショイ劇場](https://bolshoi.ru/en)
 
 ### ★ ノヴォデヴィチ修道院群｜Ensemble of the Novodevichy Convent
 場所：モスクワ市南西部（中心部から地下鉄で約15分）
@@ -39,10 +41,12 @@ name_en: Russia
 ### ★ コローメンスコエの主の昇天教会｜Church of the Ascension, Kolomenskoye
 場所：モスクワ市南部（中心部から地下鉄で約20分）
 モスクワ市内の公園にある、石造りのテント屋根の教会です。
+公式：[コローメンスコエ博物館](https://mgomz.ru/en)
 
 ### ★ セルギエフ・ポサードの至聖三者聖セルギイ大修道院｜Trinity Lavra of St. Sergius in Sergiev Posad
 場所：モスクワ州セルギエフ・ポサード（モスクワから電車で約1〜1.5時間）
 ロシア正教の中心的な修道院。青と金の玉ねぎ屋根が美しく、モスクワから日帰りできます。
+公式：[至聖三者聖セルギイ大修道院（ロシア語）](https://stsl.ru/)
 
 #### 黄金の環
 モスクワの北東に点在する古都の総称です。
@@ -50,6 +54,7 @@ name_en: Russia
 ### ★ ウラジーミルとスーズダリの白い建造物群｜White Monuments of Vladimir and Suzdal
 場所：ウラジーミル州ウラジーミル（モスクワから高速列車で約1時間40分）、スーズダリ（ウラジーミルから約35km）
 「黄金の環」と呼ばれる古都群の代表。白い石の聖堂と、木造建築博物館のあるのどかなスーズダリが魅力です。
+公式：[ウラジーミル・スーズダリ博物館（ロシア語）](https://vladmuseum.ru/)
 
 ### ★ ヤロスラヴリ歴史地区｜Historical Centre of the City of Yaroslavl
 場所：ヤロスラヴリ州ヤロスラヴリ（モスクワから電車で約3.5時間）
@@ -61,14 +66,17 @@ name_en: Russia
 ### ★ サンクトペテルブルク歴史地区と関連建造物群｜Historic Centre of Saint Petersburg and Related Groups of Monuments
 場所：サンクトペテルブルク
 運河が巡る「北のヴェネツィア」。世界三大美術館の一つエルミタージュ美術館（冬宮）、噴水庭園で有名なペテルゴフ、エカテリーナ宮殿（琥珀の間）が含まれます。6〜7月は夜も明るい「白夜」の季節です。
+公式：[エルミタージュ美術館](https://www.hermitagemuseum.org/)
 
 ### ★ ノヴゴロドと周辺の歴史的建造物群｜Historic Monuments of Novgorod and Surroundings
 場所：ノヴゴロド州ヴェリーキー・ノヴゴロド（サンクトペテルブルクから約190km）
 ロシア最古級の町の一つで、聖ソフィア大聖堂やクレムリンが残ります。
+公式：[ノヴゴロド博物館（ロシア語）](https://novgorodmuseum.ru/)
 
 ### ★ プスコフ派の建築による聖堂群｜Churches of the Pskov School of Architecture
 場所：プスコフ州プスコフ（サンクトペテルブルクから約290km）
 白い漆喰の素朴な聖堂群で、プスコフの町に残ります。
+公式：[プスコフ博物館（ロシア語）](https://museumpskov.ru/)
 
 ### ★ シュトルーヴェの測地弧｜Struve Geodetic Arc
 場所：ロシア国内はフィンランド湾のゴーグランド島の2地点
@@ -77,6 +85,7 @@ name_en: Russia
 ### ★ キジ島の木造教会｜Kizhi Pogost
 場所：カレリア共和国オネガ湖キジ島（ペトロザヴォーツクから高速船で約1.5時間）
 オネガ湖の島に建つ、22の玉ねぎ屋根をもつ木造の主の変容教会が有名です。
+公式：[キジ島博物館（ロシア語）](https://kizhi.karelia.ru/)
 
 ### ★ オネガ湖と白海の岩絵群｜Petroglyphs of Lake Onega and the White Sea
 場所：カレリア共和国オネガ湖東岸、白海沿岸のベロモルスク周辺
@@ -85,10 +94,12 @@ name_en: Russia
 ### ★ ソロヴェツキー諸島の文化と歴史遺産群｜Cultural and Historic Ensemble of the Solovetsky Islands
 場所：アルハンゲリスク州ソロヴェツキー諸島（カレリア共和国ケミから船で約2時間）
 白海に浮かぶ島の修道院。ソ連時代には強制収容所としても使われました。
+公式：[ソロヴェツキー博物館（ロシア語）](https://www.solovky.ru/)
 
 ### ★ ケノゼロ湖の文化的景観｜Kenozero Lake Cultural Landscape
 場所：アルハンゲリスク州ケノゼロ国立公園
 北部の湖のほとりに木造の礼拝堂や村が点在する景観で、2024年に世界遺産になりました。
+公式：[ケノゼロ国立公園（ロシア語）](https://kenozero.ru/)
 
 ### ★ フェラポントフ修道院群｜Ensemble of the Ferapontov Monastery
 場所：ヴォログダ州キリロフ近郊
@@ -101,6 +112,7 @@ name_en: Russia
 ### ★ クルシュー砂州｜Curonian Spit
 場所：カリーニングラード州（リトアニアとの国境にまたがる）
 リトアニアとまたがる砂丘の砂州です。
+公式：[クルシュー砂州国立公園（ロシア語）](https://park-kosa.ru/)
 
 #### ヴォルガ川流域とウラル
 タタールスタン共和国の首都カザンが拠点。モスクワから飛行機で約1.5時間です。
@@ -108,6 +120,7 @@ name_en: Russia
 ### ★ カザンのクレムリン｜Kazan Kremlin
 場所：タタールスタン共和国カザン
 タタールスタン共和国の首都カザンにある城塞。モスクと正教会が並んで建ち、イスラムとキリスト教の共存を象徴します。
+公式：[カザン・クレムリン](https://kazan-kremlin.ru/en/)
 
 ### ★ カザン連邦大学の天文台群｜Astronomical Observatories of Kazan Federal University
 場所：カザン市内と郊外のエンゲリガルト天文台
@@ -130,6 +143,7 @@ name_en: Russia
 ### ★ 西コーカサス｜Western Caucasus
 場所：クラスノダール地方・アディゲ共和国など（ソチの北東）
 ソチ近くの山岳地帯で、手つかずの自然が残ります。
+公式：[コーカサス自然保護区（ロシア語）](https://kavkazzapoved.ru/)
 
 ### ★ デルベントの城塞、古代都市、要塞建築物群｜Citadel, Ancient City and Fortress Buildings of Derbent
 場所：ダゲスタン共和国デルベント（カスピ海沿岸）
@@ -153,6 +167,7 @@ name_en: Russia
 ### ★ バイカル湖｜Lake Baikal
 場所：イルクーツク州・ブリヤート共和国（イルクーツクから約70km）
 世界で最も深く、最も古い湖。冬は湖面が凍り、透き通った氷を見るツアーが人気です。
+公式：[バイカル湖東岸の自然保護区（ロシア語）](https://zapovednoe-podlemorye.ru/)
 
 ### ★ ダウリアの景観群｜Landscapes of Dauria
 場所：ザバイカリエ地方（モンゴル国境）
@@ -175,6 +190,7 @@ name_en: Russia
 ### ★ カムチャツカ火山群｜Volcanoes of Kamchatka
 場所：カムチャツカ地方（拠点はペトロパブロフスク・カムチャツキー）
 活火山が連なる半島で、ヒグマやサケの遡上が見られます。
+公式：[クロノツキー自然保護区（ロシア語）](https://kronoki.ru/)
 
 ### ★ ウランゲリ島保護区の自然体系｜Natural System of Wrangel Island Reserve
 場所：チュクチ自治管区ウランゲリ島（北極海）

@@ -42,6 +42,7 @@ name_en: Romania
 ### ペレシュ城｜Peleș Castle
 場所：プラホヴァ県シナイア（ブカレストから電車で約1.5〜2時間）
 19世紀に建てられた王家の夏の離宮で、内装の豪華さはルーマニア随一です。
+公式：[ペレシュ城](https://peles.ro/en/)
 
 ### ブラショフ｜Brașov
 場所：ブラショフ県ブラショフ
@@ -50,6 +51,7 @@ name_en: Romania
 ### ブラン城｜Bran Castle
 場所：ブラショフ県ブラン（ブラショフから約30km）
 「ドラキュラ城」として知られる断崖の城。ブラショフからバスで約40分です。
+公式：[ブラン城](https://bran-castle.com/)
 
 ### ★ シギショアラ歴史地区｜Historic Centre of Sighişoara
 場所：ムレシュ県シギショアラ（ブラショフから電車で約2時間）
@@ -58,10 +60,12 @@ name_en: Romania
 ### ★ トランシルヴァニア地方の要塞教会群のある村落｜Villages with Fortified Churches in Transylvania
 場所：ブラショフ県・シビウ県・ムレシュ県の村々（ビエルタン、プレジュメルなど）
 ドイツ系住民（ザクセン人）が敵の襲撃に備えて城壁で囲んだ教会群。ビエルタンの要塞教会が代表格です。
+公式：[要塞教会財団](https://kirchenburgen.org/en/)
 
 ### シビウ｜Sibiu
 場所：シビウ県シビウ（ブラショフから電車で約2.5時間）
 「町の家々の目」と呼ばれる屋根窓が特徴の美しい旧市街。近くに野外民族博物館があります。
+公式：[シビウ県観光（ルーマニア語）](https://www.sibiu-turism.ro/)
 
 ### トランスファガラシャン道路｜Transfăgărășan Road
 場所：シビウ県〜アルジェシュ県（ファガラシュ山脈越え、例年7〜10月のみ通行可）
@@ -70,6 +74,7 @@ name_en: Romania
 ### ★ オラシュチエ山脈のダキア人の要塞群｜Dacian Fortresses of the Orastie Mountains
 場所：フネドアラ県（サルミゼゲトゥサ・レギアなど）
 ローマに征服される前のダキア王国の要塞跡。首都サルミゼゲトゥサ・レギアが中心です。
+公式：[ダキア・ローマ文明博物館（ルーマニア語）](https://www.mcdr.ro/)
 
 ### ★ ロシア・モンタナの鉱山景観｜Roșia Montană Mining Landscape
 場所：アルバ県ロシア・モンタナ（アルバ・ユリアから約80km）
@@ -78,6 +83,7 @@ name_en: Romania
 ### トゥルダ岩塩坑｜Salina Turda Salt Mine
 場所：クルジュ県トゥルダ（クルジュ＝ナポカから約30km）
 地下に観覧車やボートの池がある、テーマパークのような岩塩坑です。
+公式：[トゥルダ岩塩坑](https://salinaturda.eu/en/)
 
 ### ★ ローマ帝国の国境線―ダキア｜Frontiers of the Roman Empire – Dacia
 場所：トランシルヴァニア地方を中心とするローマ時代の国境沿い
@@ -104,6 +110,7 @@ name_en: Romania
 ### ★ カルパティア山脈とヨーロッパ各地の古代及び原生ブナ林｜Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe
 場所：ドムログレド国立公園など国内12か所
 ドムログレド国立公園など12か所のブナ林が含まれます。
+公式：[世界遺産のブナ林](https://www.europeanbeechforests.org/)
 
 ## 知っておくべきこと
 - 「ドラキュラ」のイメージは観光用で、地元ではヴラド3世は英雄とされています。

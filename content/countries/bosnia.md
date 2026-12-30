@@ -27,10 +27,12 @@ name_en: Bosnia and Herzegovina
 ### サラエボ旧市街｜Sarajevo Old Town
 場所：サラエボ（首都）
 オスマン帝国時代の職人街で、銅細工の店やボスニア・コーヒーの店が並びます。モスク、正教会、カトリック教会、シナゴーグが近くにある「ヨーロッパのエルサレム」です。
+公式：[サラエボ観光](https://visitsarajevo.ba/en)
 
 ### ラテン橋とサラエボ事件の現場｜Latin Bridge and the Site of the Sarajevo Assassination
 場所：サラエボ旧市街（ミリャツカ川沿い）
 第一次世界大戦のきっかけとなったオーストリア皇太子暗殺事件（1914年）の現場。橋のたもとに博物館があります。
+公式：[サラエボ博物館](https://muzejsarajeva.ba/en/)
 
 ### トンネル博物館｜Tunnel Museum
 場所：サラエボ市ブトミル地区（空港の近く）
@@ -41,14 +43,17 @@ name_en: Bosnia and Herzegovina
 ### ★ モスタル旧市街の古橋地区｜Old Bridge Area of the Old City of Mostar
 場所：ヘルツェゴヴィナ・ネレトヴァ県モスタル（サラエボから電車で約2時間）
 ネレトヴァ川にかかるオスマン帝国時代の石橋スターリ・モスト。紛争で壊されたあと再建されました。夏には橋から川に飛び込むダイバーが見られます。
+公式：[ヘルツェゴビナ・ネレトヴァ県観光](https://www.hercegovina.ba/en)
 
 ### クラヴィツェの滝｜Kravica Waterfall
 場所：西ヘルツェゴヴィナ県リュブシュキ近郊（モスタルから約40km）
 モスタル近郊の滝で、夏は滝つぼで泳げます。
+公式：[クラヴィツェの滝](https://kravica.ba/en/)
 
 ### ポチテリ｜Počitelj
 場所：ヘルツェゴヴィナ・ネレトヴァ県ポチテリ（モスタルから約30km）
 ネレトヴァ川沿いの斜面に石造りの家々と塔が残る小さな村です。
+公式：[ヘルツェゴビナ・ネレトヴァ県観光](https://www.hercegovina.ba/en)
 
 ### ★ 中世墓碑ステチュツィの墓所｜Stećci Medieval Tombstone Graveyards
 場所：ストラツ近郊のラディムリャなど国内各地
@@ -63,10 +68,12 @@ name_en: Bosnia and Herzegovina
 ### ヤイツェ｜Jajce
 場所：中央ボスニア県ヤイツェ（サラエボから車で約2.5時間）
 町の中心にプリヴァ川の滝が流れ落ちる古都です。
+公式：[ヤイツェ遺産・観光局](https://agencija-jajce.ba/en/)
 
 ### ★ カルパティア山脈とヨーロッパ各地の古代及び原生ブナ林｜Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe
 場所：スルプスカ共和国シポヴォ近郊のヤニ
 ヤニ原生林が含まれます。
+公式：[世界遺産のブナ林](https://www.europeanbeechforests.org/)
 
 ### ★ ヴィシェグラードのメフメト・パシャ・ソコロヴィッチ橋｜Mehmed Paša Sokolović Bridge in Višegrad
 場所：スルプスカ共和国ヴィシェグラード（サラエボから車で約2時間）
