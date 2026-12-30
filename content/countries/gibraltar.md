@@ -30,6 +30,7 @@ name_en: Gibraltar
 ### バーバリーマカク（野生の猿）｜Barbary Macaques
 場所：岩山の上部（アッパー・ロック自然保護区、エイプス・デン周辺）
 ヨーロッパで唯一野生の猿が暮らす場所。岩山の上にいますが、えさを与えるのは禁止で罰金の対象です。バッグや食べ物を奪われないよう気をつけましょう。
+公式：[バーバリーマカク（観光局）](https://www.visitgibraltar.gi/barbarymacaques)
 
 ### スカイウォークと吊り橋｜Skywalk and Windsor Suspension Bridge
 場所：アッパー・ロック自然保護区
@@ -55,6 +56,7 @@ name_en: Gibraltar
 ### ドルフィン・ウォッチング｜Dolphin Watching
 場所：ジブラルタル湾（マリーナ・ベイから出航）
 ジブラルタル湾では、ほぼ一年中野生のイルカを見るボートツアーが出ています。
+公式：[自然と野生動物（観光局）](https://www.visitgibraltar.gi/index.php/see-and-do/nature-and-wildlife)
 
 ### メインストリート｜Main Street
 場所：旧市街の中心部

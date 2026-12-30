@@ -17,6 +17,7 @@ name_en: Slovenia
 
 ## 概要
 アルプスとアドリア海にはさまれた小さな国で、「ヨーロッパの緑の宝石」と呼ばれます。湖に浮かぶ島の教会が絵はがきのようなブレッド湖、巨大な鍾乳洞ポストイナ、緑豊かな首都リュブリャナ、ヴェネツィア風の港町ピランなど、コンパクトに見どころが詰まっています。
+公式：[スロベニア政府観光局](https://www.slovenia.info/en)
 
 ## 主な観光スポット
 スロベニアには2026年時点で5件のユネスコ世界遺産があります（下の★印）。
@@ -27,50 +28,61 @@ name_en: Slovenia
 ### リュブリャナ｜Ljubljana
 場所：リュブリャナ（首都）
 コンパクトで歩きやすい首都。リュブリャニツァ川沿いのカフェ、竜の橋、丘の上のリュブリャナ城が見どころです。
+公式：[リュブリャナ観光](https://www.visitljubljana.com/en/)
 
 ### ★ リュブリャナのヨジェ・プレチニックの作品群｜The Works of Jože Plečnik in Ljubljana
 場所：リュブリャナ市中心部
 首都リュブリャナの三本橋、中央市場、国立大学図書館など、建築家プレチニックが手がけた町づくりが登録されています。
+公式：[スロベニアの世界遺産（スロベニア観光局）](https://www.slovenia.info/en/places-to-go/attractions/unesco-world-heritage)
 
 ### ★ アルプス山系の先史時代杭上住居跡群｜Prehistoric Pile Dwellings around the Alps
 場所：リュブリャナ湿原（イグ周辺）
 リュブリャナ湿原に残る先史時代の湖上住居跡で、アルプス周辺6か国の遺跡とともに登録されています。
+公式：[スロベニアの世界遺産（スロベニア観光局）](https://www.slovenia.info/en/places-to-go/attractions/unesco-world-heritage)
 
 ### ★ 水銀の遺産：アルマデンとイドリア｜Heritage of Mercury: Almadén and Idrija
 場所：イドリア（リュブリャナから車で約1時間）
 スペインのアルマデンとともに登録された、500年以上続いた水銀鉱山の町イドリア。手作りのレース（ボビンレース）でも有名です。
+公式：[イドリア観光](https://www.visit-idrija.si/en/)
 
 ### ★ カルパティア山脈とヨーロッパ各地の古代及び原生ブナ林｜Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe
 場所：南部コチェーヴィエ地方のクルョカ・ヴラタ、ロイシュカ・ステナ
 南部コチェーヴィエ地方の原生林などが含まれます。
+公式：[スロベニアの世界遺産（スロベニア観光局）](https://www.slovenia.info/en/places-to-go/attractions/unesco-world-heritage)／[世界遺産のブナ林](https://www.europeanbeechforests.org/)
 
 #### アルプス地方（北西部）
 
 ### ブレッド湖｜Lake Bled
 場所：ブレッド（リュブリャナからバスで約1時間15分）
 「アルプスの瞳」と呼ばれる湖。湖に浮かぶ島の教会へは手漕ぎボート「プレトナ」で渡れます。名物はクリームケーキ「クレムナ・レズィナ」です。
+公式：[ブレッド観光](https://www.bled.si/en/)
 
 ### トリグラウ国立公園・ボヒニ湖｜Triglav National Park and Lake Bohinj
 場所：ボヒニ（ブレッドから約30km）
 国内最高峰トリグラウ山を中心とする国立公園。ボヒニ湖やヴィントガル渓谷のハイキングが人気です。
+公式：[ボヒニ観光](https://www.bohinj.si/en/)／[トリグラウ国立公園](https://www.tnp.si/en/)
 
 ### ソチャ川渓谷｜Soča Valley
 場所：ボヴェツ、コバリド周辺
 エメラルド色の川でラフティングやカヤックが楽しめます。ヴルシッチ峠越えのドライブも絶景です。
+公式：[ソチャ渓谷観光](https://www.soca-valley.com/en/)
 
 #### カルスト地方・海岸（南西部）
 
 ### ポストイナ鍾乳洞｜Postojna Cave
 場所：ポストイナ（リュブリャナから電車やバスで約1時間）
 トロッコ列車で地下に入る大規模な鍾乳洞。洞窟に住む両生類「ホライモリ」も見られます。近くには断崖に建つプレッドヤマ城があります。
+公式：[ポストイナ鍾乳洞](https://www.postojnska-jama.eu/en/)
 
 ### ★ シュコツィアン洞窟群｜Škocjan Caves
 場所：ディヴァチャ近郊（ポストイナから約30km）
 地下を流れるレカ川が造った巨大な洞窟で、高さ100m以上の地下峡谷にかかる橋を渡るのが見どころです。ポストイナ鍾乳洞と組み合わせて回る人が多いです。
+公式：[シュコツィアン洞窟群公園](https://www.park-skocjanske-jame.si/en/)
 
 ### ピラン｜Piran
 場所：ピラン（リュブリャナからバスで約2時間）
 アドリア海に突き出したヴェネツィア風の港町。城壁から見下ろす赤い屋根の町並みが美しいです。
+公式：[ポルトロージュ・ピラン観光](https://www.portoroz.si/en)
 
 ## 知っておくべきこと
 - 高速道路を走るには電子式の通行券（eヴィニエット）が必要です。

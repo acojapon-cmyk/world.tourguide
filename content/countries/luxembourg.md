@@ -51,6 +51,7 @@ name_en: Luxembourg
 ### ヴィアンデン城｜Vianden Castle
 場所：ヴィアンデン（北東部、ルクセンブルク市から車で約50分）
 丘の上に建つ中世の古城。チェアリフトで上ると城と町を一望できます。文豪ヴィクトル・ユゴーゆかりの地でもあります。
+公式：[ヴィアンデン城](https://castle-vianden.lu/)
 
 ### ミュラータール（ルクセンブルクの小スイス）｜Müllerthal (Little Switzerland of Luxembourg)
 場所：エヒタナハ周辺の東部（ルクセンブルク市から車で約40分）

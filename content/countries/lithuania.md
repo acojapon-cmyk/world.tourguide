@@ -17,6 +17,7 @@ name_en: Lithuania
 
 ## 概要
 バルト三国の一番南にある国です。バロック建築の教会が並ぶ首都ヴィリニュス、湖に浮かぶトラカイ城、無数の十字架が立つ「十字架の丘」などが見どころ。第二次世界大戦中に多くのユダヤ人に「命のビザ」を発給した外交官・杉原千畝ゆかりの地として、日本とのつながりが深い国です。
+公式：[リトアニア政府観光局](https://lithuania.travel/en/)
 
 ## 主な観光スポット
 リトアニアには2026年時点で5件のユネスコ世界遺産があります（下の★印）。
@@ -27,42 +28,51 @@ name_en: Lithuania
 ### ★ ヴィリニュス歴史地区｜Vilnius Historic Centre
 場所：ヴィリニュス（首都）
 バロック様式の教会が多く並ぶ旧市街。夜明けの門、大聖堂、ヴィリニュス大学、芸術家たちが「独立宣言」をした地区ウジュピスなどが見どころです。
+公式：[ヴィリニュス歴史地区（リトアニア政府観光局）](https://lithuania.travel/en/why-lithuania/culture-and-heritage/unesco-heritage/vilnius-historic-centre)／[ヴィリニュス観光](https://www.govilnius.lt/)
 
 ### トラカイ城｜Trakai Island Castle
 場所：トラカイ（ヴィリニュスから電車やバスで約30分）
 湖に浮かぶ島に建つ赤れんがの城。ヴィリニュスから日帰りできます。名物の具入りパイ「キビナイ」も食べてみましょう。
+公式：[トラカイ歴史博物館](https://trakaimuziejus.lt/en/)
 
 ### ★ ケルナヴェ遺跡｜Kernavė Archaeological Site
 場所：シルヴィントス地区ケルナヴェ（ヴィリニュスから約35km）
 リトアニア大公国の最初の都とされる場所で、草に覆われた5つの丘の砦が並びます。
+公式：[リトアニアの世界遺産（リトアニア政府観光局）](https://lithuania.travel/en/why-lithuania/culture-and-heritage/unesco-heritage)
 
 ### ★ シュトルーヴェの測地弧｜Struve Geodetic Arc
 場所：ヴィリニュス近郊のメシュコニース、パネムネリス近郊など3地点
 19世紀に地球の大きさを測った測量点の列で、国内に3か所あります。
+公式：[リトアニアの世界遺産（リトアニア政府観光局）](https://lithuania.travel/en/why-lithuania/culture-and-heritage/unesco-heritage)
 
 #### 中部・北部
 
 ### ★ モダニズム建築都市カウナス：楽観主義の建築 1919-1939｜Modernist Kaunas: Architecture of Optimism, 1919-1939
 場所：カウナス（ヴィリニュスから電車で約1時間10分）
 戦間期に臨時首都だったカウナスの、モダニズム建築の町並み。2023年に世界遺産になりました。
+公式：[カウナス（リトアニア政府観光局）](https://lithuania.travel/en/where-to-visit/top-sites-in-lithuania/the-kaunastic-city-of-kaunas)
 
 ### 杉原記念館｜Sugihara House
 場所：カウナス市内（旧日本領事館）
 第二次世界大戦中、外交官の杉原千畝が「命のビザ」を発給した旧日本領事館。日本人ならぜひ訪ねたい場所です。
+公式：[杉原記念館](https://www.sugiharahouse.com/)
 
 ### 十字架の丘｜Hill of Crosses
 場所：シャウレイ県メシュクイチェイ近郊（シャウレイから約12km）
 10万本以上の十字架が立つ巡礼地。ソ連時代に何度撤去されても人々が十字架を立て続けた、抵抗の象徴です。
+公式：[リトアニアの名所（リトアニア政府観光局）](https://lithuania.travel/en/where-to-visit/top-sites-in-lithuania)
 
 #### 西部（バルト海沿岸）
 
 ### ★ クルシュー砂州｜Curonian Spit
 場所：クライペダ県ネリンガ（クライペダからフェリーで約5分）
 ロシア領カリーニングラードとまたがる、長さ約98kmの細長い砂州。高さ50mの砂丘と、木彫りの像が並ぶ「魔女の丘」があります。
+公式：[クルシュー砂州（リトアニア政府観光局）](https://lithuania.travel/en/where-to-visit/top-sites-in-lithuania/curonian-spit-a-kingdom-of-water-sand-and-wind)／[ネリンガ観光](https://www.visitneringa.com/en)
 
 ### パランガ｜Palanga
 場所：クライペダ県パランガ（クライペダから約25km）
 バルト海沿岸のビーチリゾートで、琥珀博物館があります。
+公式：[パランガ観光](https://visit-palanga.lt/en/)
 
 ## 知っておくべきこと
 - バスケットボールが国民的スポーツです。

@@ -17,6 +17,7 @@ name_en: Czechia
 
 ## 概要
 「百塔の街」と呼ばれる美しい首都プラハを中心に、中世の街並みがよく残る国です。おとぎ話のようなチェスキー・クルムロフ、骸骨で飾られた礼拝堂のあるクトナー・ホラ、温泉保養地カルロヴィ・ヴァリなど、小さな国土に見どころが詰まっています。ビールの消費量は世界トップクラスです。
+公式：[チェコ政府観光局](https://www.visitczechia.com/en-us)
 
 ## 主な観光スポット
 チェコには2026年時点で17件のユネスコ世界遺産があります（下の★印）。
@@ -27,54 +28,67 @@ name_en: Czechia
 ### ★ プラハ歴史地区｜Historic Centre of Prague
 場所：プラハ（首都）
 「百塔の町」と呼ばれる首都。プラハ城と聖ヴィート大聖堂、カレル橋、旧市街広場の天文時計など見どころが歩いて回れる範囲に集まっています。
+公式：[プラハ観光](https://prague.eu/en/)／[プラハ城](https://www.hrad.cz/en)
 
 ### ★ クトナー・ホラ｜Kutná Hora
 場所：中央ボヘミア州クトナー・ホラ（プラハから電車で約1時間）
 銀山で栄えた町。人骨で飾られたセドレツ納骨堂（墓地教会）と、聖バルバラ大聖堂が有名です。プラハから電車で約1時間。
+公式：[セドレツ納骨堂・聖母マリア大聖堂](https://www.sedlec.info/en/)
 
 ### ★ クラドルビ・ナト・ラベムの儀式用馬車馬の飼育・訓練の景観｜Landscape for Breeding and Training of Ceremonial Carriage Horses at Kladruby nad Labem
 場所：パルドゥビツェ州クラドルビ・ナト・ラベム（プラハから約100km）
 皇帝の馬車を引く白馬「クラドルビ馬」を育ててきた牧場の景観。今も馬を見学できます。
+公式：[チェコの世界遺産（チェコ政府観光局）](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco)
 
 ### ★ リトミシュル城｜Litomyšl Castle
 場所：パルドゥビツェ州リトミシュル（プラハから約160km）
 ルネサンス様式の城で、外壁一面のスグラフィット（掻き絵）装飾が見事です。作曲家スメタナの生地でもあります。
+公式：[リトミシュル城](https://www.zamek-litomysl.cz/en)
 
 ### ボヘミアン・スイス国立公園｜Bohemian Switzerland National Park
 場所：ウースチー州フジェンスコ周辺（プラハから車で約2時間）
 砂岩の奇岩が連なる国立公園で、ヨーロッパ最大の天然の岩の橋「プラフチツカー門」があります。
+公式：[ボヘミアン・スイス国立公園](https://www.npcs.cz/en)
 
 ### ★ カルパティア山脈とヨーロッパ各地の古代及び原生ブナ林（イゼラ山地）｜Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe (Jizera Mountains)
 場所：リベレツ州イゼラ山地（リベレツの北）
 北ボヘミアのイゼラ山地のブナ林が含まれます。
+公式：[世界遺産のブナ林](https://www.europeanbeechforests.org/)
 
 ### ★ ジャテツとザーツ・ホップの景観｜Žatec and the Landscape of Saaz Hops
 場所：ウースチー州ジャテツ（プラハから車で約1時間15分）
 世界的に有名なホップ「ザーツ」の産地。ビール好きならホップ博物館やホップの塔を訪ねてみましょう。
+公式：[チェコの世界遺産（チェコ政府観光局）](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco)
 
 ### ★ エルツ山地／クルシュネ・ホリ鉱山地域｜Erzgebirge/Krušnohoří Mining Region
 場所：カルロヴィ・ヴァリ州・ウースチー州のドイツ国境沿い（ヤーヒモフなど）
 ドイツとまたがる銀やスズの鉱山の跡で、鉱山町ヤーヒモフなどが含まれます。
+公式：[チェコの世界遺産（チェコ政府観光局）](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco)
 
 ### ★ ヨーロッパの大温泉保養都市群（カルロヴィ・ヴァリなど）｜Great Spa Towns of Europe (Karlovy Vary etc.)
 場所：カルロヴィ・ヴァリ州カルロヴィ・ヴァリ（プラハからバスで約2時間15分）、マリアーンスケー・ラーズニェ、フランチシュコヴィ・ラーズニェ
 飲む温泉で知られるカルロヴィ・ヴァリ、マリアーンスケー・ラーズニェ、フランティシュコヴィ・ラーズニェがドイツやベルギーなどの温泉地とともに登録されています。陶器のカップで温泉を飲み歩くのが名物です。
+公式：[カルロヴィ・ヴァリ観光](https://www.karlovyvary.cz/en)
 
 ### プルゼニ｜Plzeň
 場所：プルゼニ州プルゼニ（プラハから電車で約1.5時間）
 ピルスナー・ビール発祥の町。ピルスナー・ウルケル醸造所の見学ツアーが人気です。
+公式：[ピルスナー・ウルケル醸造所](https://www.prazdrojvisit.cz/en/)
 
 ### チェスケー・ブジェヨヴィツェ｜České Budějovice
 場所：南ボヘミア州チェスケー・ブジェヨヴィツェ（プラハから電車で約2.5時間）
 ビール「ブドヴァイゼル」の本場。チェスキー・クルムロフへの拠点になる町です。
+公式：[チェスケー・ブジェヨヴィツェ観光](https://www.budejce.cz/en)
 
 ### ★ ホラショヴィツェの歴史的集落｜Holašovice Historic Village
 場所：南ボヘミア州ホラショヴィツェ（チェスケー・ブジェヨヴィツェから約15km）
 「南ボヘミア農村バロック」と呼ばれる白い装飾的な切妻の農家が並ぶ村です。
+公式：[ホラショヴィツェ（チェコ政府観光局）](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco/c-holasovice-unesco)
 
 ### ★ チェスキー・クルムロフ歴史地区｜Historic Centre of Český Krumlov
 場所：南ボヘミア州チェスキー・クルムロフ（プラハからバスで約3時間）
 ヴルタヴァ川が大きく曲がる所に赤い屋根の町並みと城が広がる、おとぎ話のような町。プラハから日帰りもできますが1泊がおすすめです。
+公式：[チェスキー・クルムロフ城](https://www.zamek-ceskykrumlov.cz/en)
 
 #### モラヴィア地方（東部）
 第2の都市ブルノを中心とする、ワインと城館の地域です。
@@ -82,30 +96,37 @@ name_en: Czechia
 ### ★ テルチ歴史地区｜Historic Centre of Telč
 場所：ヴィソチナ州テルチ（ブルノから約90km）
 パステルカラーの切妻屋根の家がアーケードつきの細長い広場を囲む小さな町。ルネサンス様式の城もあります。
+公式：[テルチ城](https://www.zamek-telc.cz/en)
 
 ### ★ ゼレナー・ホラの聖ヤン・ネポムツキー巡礼教会｜Pilgrimage Church of St John of Nepomuk at Zelená Hora
 場所：ヴィソチナ州ジュジャール・ナト・サーザヴォウ
 星形の平面をもつ18世紀の独創的なバロック・ゴシック様式の教会です。
+公式：[チェコの世界遺産（チェコ政府観光局）](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco)
 
 ### ★ トシェビーチのユダヤ人地区と聖プロコピウス聖堂｜Jewish Quarter and St Procopius' Basilica in Třebíč
 場所：ヴィソチナ州トシェビーチ（ブルノから約60km）
 ユダヤ人とキリスト教徒が共存した歴史を伝える町並みです。
+公式：[チェコの世界遺産（チェコ政府観光局）](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco)
 
 ### ★ ブルノのトゥーゲントハット邸｜Tugendhat Villa in Brno
 場所：南モラヴィア州ブルノ（プラハから電車で約2.5時間）
 建築家ミース・ファン・デル・ローエ設計の近代住宅の傑作。見学は事前予約がほぼ必須です。
+公式：[トゥーゲントハット邸](https://www.vilatugendhat.cz/en/)
 
 ### ★ レドニツェとヴァルチツェの文化的景観｜Lednice-Valtice Cultural Landscape
 場所：南モラヴィア州レドニツェ、ヴァルチツェ（ブルノから約60km）
 リヒテンシュタイン家が築いた城館と広大な庭園が続く景観で、ワインの産地でもあります。
+公式：[レドニツェ城](https://www.zamek-lednice.com/en)
 
 ### ★ クロムニェジーシュの庭園と城｜Gardens and Castle at Kroměříž
 場所：ズリーン州クロムニェジーシュ（ブルノから約70km）
 大司教の城とバロック庭園。映画「アマデウス」のロケ地にもなりました。
+公式：[クロムニェジーシュ城](https://www.zamek-kromeriz.cz/en)
 
 ### ★ オロモウツの聖三位一体柱｜Holy Trinity Column in Olomouc
 場所：オロモウツ州オロモウツ（プラハから電車で約2時間10分）
 ペストの終息を記念して建てられた高さ35mのバロック様式の柱。オロモウツは学生の多い落ち着いた古都です。
+公式：[チェコの世界遺産（チェコ政府観光局）](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco)／[オロモウツ観光](https://tourism.olomouc.eu/en)
 
 ## 知っておくべきこと
 - 街中の両替所では手数料やレートが非常に悪い所があります。表示をよく確認しましょう。

@@ -17,6 +17,7 @@ name_en: Azerbaijan
 
 ## 概要
 カスピ海に面した「火の国」で、古くから石油と天然ガスで栄えてきました。城壁に囲まれた旧市街と、炎の形をした超高層ビル「フレイム・タワーズ」が並ぶ首都バクーは、古さと新しさが共存する街です。泥火山や燃え続ける丘など不思議な自然も見られます。
+公式：[アゼルバイジャン観光局](https://azerbaijan.travel/)
 
 ## 主な観光スポット
 アゼルバイジャンには2026年時点で5件のユネスコ世界遺産があります（下の★印）。
@@ -27,10 +28,12 @@ name_en: Azerbaijan
 ### ★ シルヴァンシャー宮殿と乙女の塔がある城壁都市バクー｜Walled City of Baku with the Shirvanshah's Palace and Maiden Tower
 場所：バクー旧市街イチェリシェヘル
 城壁に囲まれた旧市街「イチェリシェヘル」。謎の多い乙女の塔や、シルヴァンシャー朝の宮殿が残ります。
+公式：[城壁都市バクー保護局](https://icherisheher.gov.az/en/)
 
 ### フレイム・タワーズとヘイダル・アリエフ・センター｜Flame Towers and Heydar Aliyev Center
 場所：バクー市内（フレイム・タワーズは旧市街の西の丘、アリエフ・センターは市北部）
 炎の形をした3棟の高層ビルは夜にライトアップされます。曲線が美しいヘイダル・アリエフ・センターはザハ・ハディドの設計です。
+公式：[ヘイダル・アリエフ・センター](https://heydaraliyevcenter.az/en/)
 
 ### バクー大通り｜Baku Boulevard
 場所：バクー市中心部のカスピ海沿い
@@ -39,14 +42,17 @@ name_en: Azerbaijan
 ### ヤナル・ダグ（燃える丘）｜Yanar Dag (Burning Mountain)
 場所：アブシェロン半島メフディアバド（バクー中心部から約25km）
 地中から噴き出す天然ガスで丘が燃え続けています。夜に訪れるのがおすすめです。
+公式：[火の遺跡（アゼルバイジャン観光局）](https://azerbaijan.travel/sites-of-ancient-fire-leave-a-burning-legacy)
 
 ### アテシュギャフ（拝火教寺院）｜Ateshgah Fire Temple
 場所：アブシェロン半島スラハヌ（バクー中心部から約30km）
 天然ガスの炎が燃える、ゾロアスター教とゆかりの深い寺院です。
+公式：[火の遺跡（アゼルバイジャン観光局）](https://azerbaijan.travel/sites-of-ancient-fire-leave-a-burning-legacy)／[アテシュギャフ寺院](https://ateshgahtemple.az/en/)
 
 ### ★ ゴブスタンの岩絵の文化的景観｜Gobustan Rock Art Cultural Landscape
 場所：ゴブスタン（バクーから南へ約60km）
 数千年前の人々や動物、舟が描かれた岩絵が残る遺跡。近くの「泥火山」もあわせて見学できます。
+公式：[西部ルート（アゼルバイジャン観光局）](https://azerbaijan.travel/western-route)
 
 #### 北西部（大コーカサス山脈のふもと）
 
@@ -61,6 +67,7 @@ name_en: Azerbaijan
 ### ★ ヒナルグ人の文化的景観と「コチ・ヨル」移牧路｜Cultural Landscape of Khinalig People and "Köç Yolu" Transhumance Route
 場所：グバ地区ヒナルグ村（グバから約55km、バクーから車で約4時間）
 標高2,000m以上の山の村ヒナルグと、季節ごとに家畜を移動させる道。2023年に世界遺産になりました。
+公式：[北部ルート（アゼルバイジャン観光局）](https://azerbaijan.travel/northern-route)
 
 #### 南部
 

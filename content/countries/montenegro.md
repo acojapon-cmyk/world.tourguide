@@ -17,6 +17,7 @@ name_en: Montenegro
 
 ## 概要
 国名は「黒い山」を意味し、険しい山とアドリア海が迫る小さな国です。フィヨルドのような湾の奥にある城壁都市コトル、島全体がホテルになったスヴェティ・ステファン、ドゥルミトル国立公園の峡谷など、コンパクトな国土に絶景が詰まっています。
+公式：[モンテネグロ政府観光局](https://www.montenegro.travel/en)
 
 ## 主な観光スポット
 モンテネグロには2026年時点で4件のユネスコ世界遺産があります（下の★印）。
@@ -27,6 +28,7 @@ name_en: Montenegro
 ### ★ コトルの自然と文化－歴史地域｜Natural and Culturo-Historical Region of Kotor
 場所：コトル（ティヴァト空港から約8km）
 フィヨルドのように入り組んだコトル湾の奥にある城壁の町。背後の山の城壁を登ると湾を見下ろせます（階段が1,300段以上あります）。湾内のペラストや、海に浮かぶ「岩礁の聖母教会」も見逃せません。
+公式：[モンテネグロの旧市街（モンテネグロ政府観光局）](https://www.montenegro.travel/en/unique-montenegro/cities-of-montenegro/old-towns-of-montenegro)
 
 ### ★ 16〜17世紀のヴェネツィアの防衛施設群｜Venetian Works of Defence between the 16th and 17th Centuries
 場所：コトル旧市街の城壁
@@ -35,6 +37,7 @@ name_en: Montenegro
 ### ブドヴァ｜Budva
 場所：ブドヴァ（コトルから約25km）
 城壁に囲まれた旧市街とビーチが並ぶ、国内一のリゾート地です。
+公式：[モンテネグロの旧市街（モンテネグロ政府観光局）](https://www.montenegro.travel/en/unique-montenegro/cities-of-montenegro/old-towns-of-montenegro)
 
 ### スヴェティ・ステファン｜Sveti Stefan
 場所：ブドヴァ近郊（ブドヴァから約8km）
@@ -46,22 +49,27 @@ name_en: Montenegro
 ### ツェティニェ｜Cetinje
 場所：ツェティニェ（ブドヴァから約30km）
 かつての王国の都で、王宮や修道院が残る落ち着いた町です。
+公式：[ツェティニェ観光](https://cetinje.travel/en/)
 
 ### ロブチェン国立公園｜Lovćen National Park
 場所：ツェティニェ近郊（ツェティニェから約20km）
 山頂に詩人で君主のペタル2世の霊廟があり、コトル湾を見下ろす絶景が広がります。
+公式：[モンテネグロ国立公園公社](https://nparkovi.me/en/)
 
 ### スカダル湖国立公園｜Skadar Lake National Park
 場所：ポドゴリツァの南（ヴィルパザルが拠点）
 アルバニアとまたがるバルカン最大の湖。ボートで水鳥やスイレンの湖面をめぐれます。
+公式：[モンテネグロ国立公園公社](https://nparkovi.me/en/)
 
 ### オストログ修道院｜Ostrog Monastery
 場所：ダニロヴグラード近郊（ポドゴリツァから約50km）
 断崖の中腹に埋め込まれるように建つ白い修道院。正教会の重要な巡礼地です。
+公式：[オストログ修道院](https://manastirostrog.com/)
 
 ### ★ ドゥルミトル国立公園｜Durmitor National Park
 場所：ジャブリャク（ポドゴリツァから車で約2.5時間）
 氷河湖「黒い湖」と石灰岩の山々が広がる国立公園。ヨーロッパ最深級のタラ川渓谷ではラフティングが楽しめ、高さ約150mのジュルジェヴィチャ・タラ橋も見どころです。
+公式：[モンテネグロ国立公園公社](https://nparkovi.me/en/)
 
 ### ★ 中世墓碑ステチュツィの墓所｜Stećci Medieval Tombstone Graveyards
 場所：ジャブリャク近郊のグルチャ、プルジネ近郊のブルカ

@@ -73,6 +73,7 @@ name_en: Malta
 ### コミノ島とブルー・ラグーン｜Comino and the Blue Lagoon
 場所：マルタ島とゴゾ島の間（チルケウワ港などから船で約20分）
 透き通った海「ブルー・ラグーン」があるコミノ島。夏は非常に混むため、人数制限の予約制が導入されています。
+公式：[コミノ島とブルー・ラグーン（観光局）](https://www.visitmalta.com/en/info/comino-blue-lagoon-malta)
 
 ## 知っておくべきこと
 - 車は左側通行です。
